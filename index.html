@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="formating.css">
+    <link rel="stylesheet" href="formating.css?v=1.6.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
@@ -39,12 +39,16 @@
                 <option value="Hard">HARD</option>
             </select>
 
-            <label for="quiz-timer">Timer:</label>
+            <label for="quiz-timer">Practice Mode:</label>
             <select id="quiz-timer">
-                <option value="timed">30 SECONDS</option>
-                <option value="untimed">UNTIMED STUDY</option>
+                <option value="timed">EXAM - 30 SECONDS</option>
+                <option value="untimed">STUDY - INSTANT FEEDBACK</option>
+                <option value="revision">REVISION - MISSED QUESTIONS</option>
             </select>
+            <label for="quiz-length">Questions per session:</label>
+            <select id="quiz-length"><option value="10">10</option><option value="20">20</option><option value="50">50</option></select>
             <button id="start-quiz">Start Quiz</button>
+            <div id="learning-progress" class="learning-progress" aria-live="polite"></div>
         </section>
 
         <!-- Quiz Content -->
@@ -66,13 +70,16 @@
 
     <footer>
         <div id="version-info">
-            <p>Version: 1.5.0 (ITSM pilot)</p>
+            <p>Version: 1.6.0 (Wizard Edition)</p>
             <button id="view-changelog">View Changelog</button>
         </div>
 
         <div id="changelog" style="display: none;">
             <h3>Changelog</h3>
             <ul>
+                <li>
+                    <b>Version 1.6.0</b> - Wizard Edition: 300 ITSM questions, study and revision modes, variable session length and local progress tracking.
+                </li>
                 <li>
                     <b>Version 1.5.0</b> - ITSM pilot: 45 questions, untimed practice and answer explanations.
                 </li>
@@ -121,7 +128,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=1.6.0"></script>
 </body>
 
 </html>

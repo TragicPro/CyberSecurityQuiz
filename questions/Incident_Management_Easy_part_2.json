@@ -1,0 +1,1107 @@
+[
+  {
+    "question": "Which term best matches this description? A user asks for an agreed standard service or information.",
+    "options": [
+      "Service request",
+      "Workaround",
+      "Known error",
+      "Major incident"
+    ],
+    "answer": "Service request",
+    "explanation": "Service request: A user asks for an agreed standard service or information.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A temporary method that reduces the impact without necessarily removing the cause.",
+    "options": [
+      "Workaround",
+      "Known error",
+      "Major incident",
+      "Event"
+    ],
+    "answer": "Workaround",
+    "explanation": "Workaround: A temporary method that reduces the impact without necessarily removing the cause.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A problem that has been analysed but has not yet been resolved.",
+    "options": [
+      "Known error",
+      "Major incident",
+      "Event",
+      "Alert"
+    ],
+    "answer": "Known error",
+    "explanation": "Known error: A problem that has been analysed but has not yet been resolved.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? An incident with significant business impact requiring a coordinated response.",
+    "options": [
+      "Major incident",
+      "Event",
+      "Alert",
+      "Configuration item"
+    ],
+    "answer": "Major incident",
+    "explanation": "Major incident: An incident with significant business impact requiring a coordinated response.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A change of state that has significance for managing a service or configuration item.",
+    "options": [
+      "Event",
+      "Alert",
+      "Configuration item",
+      "Service catalogue"
+    ],
+    "answer": "Event",
+    "explanation": "Event: A change of state that has significance for managing a service or configuration item.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A notification drawing attention to a threshold, failure or other significant condition.",
+    "options": [
+      "Alert",
+      "Configuration item",
+      "Service catalogue",
+      "Knowledge article"
+    ],
+    "answer": "Alert",
+    "explanation": "Alert: A notification drawing attention to a threshold, failure or other significant condition.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A component that needs to be managed to deliver an IT service.",
+    "options": [
+      "Configuration item",
+      "Service catalogue",
+      "Knowledge article",
+      "Service desk"
+    ],
+    "answer": "Configuration item",
+    "explanation": "Configuration item: A component that needs to be managed to deliver an IT service.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Structured information about available services and offerings.",
+    "options": [
+      "Service catalogue",
+      "Knowledge article",
+      "Service desk",
+      "Service request"
+    ],
+    "answer": "Service catalogue",
+    "explanation": "Service catalogue: Structured information about available services and offerings.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A reusable record of guidance, troubleshooting or procedures.",
+    "options": [
+      "Knowledge article",
+      "Service desk",
+      "Service request",
+      "Workaround"
+    ],
+    "answer": "Knowledge article",
+    "explanation": "Knowledge article: A reusable record of guidance, troubleshooting or procedures.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The central contact point between users and the service provider.",
+    "options": [
+      "Service desk",
+      "Service request",
+      "Workaround",
+      "Known error"
+    ],
+    "answer": "Service desk",
+    "explanation": "Service desk: The central contact point between users and the service provider.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The extent of the effect on business services or users.",
+    "options": [
+      "Impact",
+      "Urgency",
+      "Priority",
+      "Functional escalation"
+    ],
+    "answer": "Impact",
+    "explanation": "Impact: The extent of the effect on business services or users.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? How quickly action is needed to prevent or reduce harm.",
+    "options": [
+      "Urgency",
+      "Priority",
+      "Functional escalation",
+      "Hierarchical escalation"
+    ],
+    "answer": "Urgency",
+    "explanation": "Urgency: How quickly action is needed to prevent or reduce harm.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The relative importance assigned to work, commonly based on impact and urgency.",
+    "options": [
+      "Priority",
+      "Functional escalation",
+      "Hierarchical escalation",
+      "Incident owner"
+    ],
+    "answer": "Priority",
+    "explanation": "Priority: The relative importance assigned to work, commonly based on impact and urgency.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Routing work to a team with appropriate specialist expertise.",
+    "options": [
+      "Functional escalation",
+      "Hierarchical escalation",
+      "Incident owner",
+      "Incident bridge"
+    ],
+    "answer": "Functional escalation",
+    "explanation": "Functional escalation: Routing work to a team with appropriate specialist expertise.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Involving higher management or authority when needed.",
+    "options": [
+      "Hierarchical escalation",
+      "Incident owner",
+      "Incident bridge",
+      "Service restoration"
+    ],
+    "answer": "Hierarchical escalation",
+    "explanation": "Hierarchical escalation: Involving higher management or authority when needed.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The person or role responsible for driving an incident through its lifecycle.",
+    "options": [
+      "Incident owner",
+      "Incident bridge",
+      "Service restoration",
+      "Post-incident review"
+    ],
+    "answer": "Incident owner",
+    "explanation": "Incident owner: The person or role responsible for driving an incident through its lifecycle.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A coordinated communication channel for teams responding to an incident.",
+    "options": [
+      "Incident bridge",
+      "Service restoration",
+      "Post-incident review",
+      "Incident timeline"
+    ],
+    "answer": "Incident bridge",
+    "explanation": "Incident bridge: A coordinated communication channel for teams responding to an incident.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Returning affected service to an acceptable operating state.",
+    "options": [
+      "Service restoration",
+      "Post-incident review",
+      "Incident timeline",
+      "Impact"
+    ],
+    "answer": "Service restoration",
+    "explanation": "Service restoration: Returning affected service to an acceptable operating state.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A structured review of an incident to learn and agree improvements.",
+    "options": [
+      "Post-incident review",
+      "Incident timeline",
+      "Impact",
+      "Urgency"
+    ],
+    "answer": "Post-incident review",
+    "explanation": "Post-incident review: A structured review of an incident to learn and agree improvements.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A chronological record of key events, decisions and actions.",
+    "options": [
+      "Incident timeline",
+      "Impact",
+      "Urgency",
+      "Priority"
+    ],
+    "answer": "Incident timeline",
+    "explanation": "Incident timeline: A chronological record of key events, decisions and actions.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? An internal agreement between teams supporting service delivery.",
+    "options": [
+      "OLA",
+      "CSAT",
+      "MTTR",
+      "ASA"
+    ],
+    "answer": "OLA",
+    "explanation": "OLA: An internal agreement between teams supporting service delivery.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A measure of customer satisfaction based on feedback.",
+    "options": [
+      "CSAT",
+      "MTTR",
+      "ASA",
+      "After-call work"
+    ],
+    "answer": "CSAT",
+    "explanation": "CSAT: A measure of customer satisfaction based on feedback.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? An abbreviation for a mean time measure, such as restore or resolve, that must be defined.",
+    "options": [
+      "MTTR",
+      "ASA",
+      "After-call work",
+      "Occupancy"
+    ],
+    "answer": "MTTR",
+    "explanation": "MTTR: An abbreviation for a mean time measure, such as restore or resolve, that must be defined.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Average waiting time before answered calls are picked up.",
+    "options": [
+      "ASA",
+      "After-call work",
+      "Occupancy",
+      "Shrinkage"
+    ],
+    "answer": "ASA",
+    "explanation": "ASA: Average waiting time before answered calls are picked up.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Tasks completed immediately after a contact, such as documenting it.",
+    "options": [
+      "After-call work",
+      "Occupancy",
+      "Shrinkage",
+      "Service level"
+    ],
+    "answer": "After-call work",
+    "explanation": "After-call work: Tasks completed immediately after a contact, such as documenting it.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The share of logged-in available plus handling time spent handling contacts, under a defined formula.",
+    "options": [
+      "Occupancy",
+      "Shrinkage",
+      "Service level",
+      "Reopen rate"
+    ],
+    "answer": "Occupancy",
+    "explanation": "Occupancy: The share of logged-in available plus handling time spent handling contacts, under a defined formula.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Paid staffing time unavailable for handling contacts, including training or absence.",
+    "options": [
+      "Shrinkage",
+      "Service level",
+      "Reopen rate",
+      "Transfer rate"
+    ],
+    "answer": "Shrinkage",
+    "explanation": "Shrinkage: Paid staffing time unavailable for handling contacts, including training or absence.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A defined target or measure of service performance, such as calls answered within a threshold.",
+    "options": [
+      "Service level",
+      "Reopen rate",
+      "Transfer rate",
+      "OLA"
+    ],
+    "answer": "Service level",
+    "explanation": "Service level: A defined target or measure of service performance, such as calls answered within a threshold.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The proportion of eligible closed or resolved tickets subsequently reopened.",
+    "options": [
+      "Reopen rate",
+      "Transfer rate",
+      "OLA",
+      "CSAT"
+    ],
+    "answer": "Reopen rate",
+    "explanation": "Reopen rate: The proportion of eligible closed or resolved tickets subsequently reopened.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The proportion of eligible contacts transferred to another agent or queue.",
+    "options": [
+      "Transfer rate",
+      "OLA",
+      "CSAT",
+      "MTTR"
+    ],
+    "answer": "Transfer rate",
+    "explanation": "Transfer rate: The proportion of eligible contacts transferred to another agent or queue.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A reference measurement used to compare later performance.",
+    "options": [
+      "Baseline",
+      "Target",
+      "Variance",
+      "Median"
+    ],
+    "answer": "Baseline",
+    "explanation": "Baseline: A reference measurement used to compare later performance.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A desired measurable level of performance.",
+    "options": [
+      "Target",
+      "Variance",
+      "Median",
+      "Percentile"
+    ],
+    "answer": "Target",
+    "explanation": "Target: A desired measurable level of performance.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The difference between an actual value and a reference or target.",
+    "options": [
+      "Variance",
+      "Median",
+      "Percentile",
+      "Denominator"
+    ],
+    "answer": "Variance",
+    "explanation": "Variance: The difference between an actual value and a reference or target.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The middle value of ordered observations, or the mean of the two middle values.",
+    "options": [
+      "Median",
+      "Percentile",
+      "Denominator",
+      "Data grain"
+    ],
+    "answer": "Median",
+    "explanation": "Median: The middle value of ordered observations, or the mean of the two middle values.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A value at or below which a specified percentage of observations fall, under a defined method.",
+    "options": [
+      "Percentile",
+      "Denominator",
+      "Data grain",
+      "Data reconciliation"
+    ],
+    "answer": "Percentile",
+    "explanation": "Percentile: A value at or below which a specified percentage of observations fall, under a defined method.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The population or total used as the divisor in a rate.",
+    "options": [
+      "Denominator",
+      "Data grain",
+      "Data reconciliation",
+      "Data completeness"
+    ],
+    "answer": "Denominator",
+    "explanation": "Denominator: The population or total used as the divisor in a rate.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? What one row in a dataset represents.",
+    "options": [
+      "Data grain",
+      "Data reconciliation",
+      "Data completeness",
+      "Data accuracy"
+    ],
+    "answer": "Data grain",
+    "explanation": "Data grain: What one row in a dataset represents.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Comparing data sources to explain and resolve differences.",
+    "options": [
+      "Data reconciliation",
+      "Data completeness",
+      "Data accuracy",
+      "Baseline"
+    ],
+    "answer": "Data reconciliation",
+    "explanation": "Data reconciliation: Comparing data sources to explain and resolve differences.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The extent to which required data is present.",
+    "options": [
+      "Data completeness",
+      "Data accuracy",
+      "Baseline",
+      "Target"
+    ],
+    "answer": "Data completeness",
+    "explanation": "Data completeness: The extent to which required data is present.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The extent to which recorded values correctly reflect what they represent.",
+    "options": [
+      "Data accuracy",
+      "Baseline",
+      "Target",
+      "Variance"
+    ],
+    "answer": "Data accuracy",
+    "explanation": "Data accuracy: The extent to which recorded values correctly reflect what they represent.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A proposed future way of working.",
+    "options": [
+      "TO-BE process",
+      "Stakeholder",
+      "Business requirement",
+      "Functional requirement"
+    ],
+    "answer": "TO-BE process",
+    "explanation": "TO-BE process: A proposed future way of working.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A person or group affected by, interested in, or able to influence a change.",
+    "options": [
+      "Stakeholder",
+      "Business requirement",
+      "Functional requirement",
+      "Non-functional requirement"
+    ],
+    "answer": "Stakeholder",
+    "explanation": "Stakeholder: A person or group affected by, interested in, or able to influence a change.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A goal or outcome explaining why a change is needed.",
+    "options": [
+      "Business requirement",
+      "Functional requirement",
+      "Non-functional requirement",
+      "Business rule"
+    ],
+    "answer": "Business requirement",
+    "explanation": "Business requirement: A goal or outcome explaining why a change is needed.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A capability or behaviour the solution must provide.",
+    "options": [
+      "Functional requirement",
+      "Non-functional requirement",
+      "Business rule",
+      "Scope"
+    ],
+    "answer": "Functional requirement",
+    "explanation": "Functional requirement: A capability or behaviour the solution must provide.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A quality attribute or constraint, such as performance or accessibility.",
+    "options": [
+      "Non-functional requirement",
+      "Business rule",
+      "Scope",
+      "Dependency"
+    ],
+    "answer": "Non-functional requirement",
+    "explanation": "Non-functional requirement: A quality attribute or constraint, such as performance or accessibility.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A condition or rule governing business decisions or behaviour.",
+    "options": [
+      "Business rule",
+      "Scope",
+      "Dependency",
+      "Assumption"
+    ],
+    "answer": "Business rule",
+    "explanation": "Business rule: A condition or rule governing business decisions or behaviour.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The boundaries of work included and excluded.",
+    "options": [
+      "Scope",
+      "Dependency",
+      "Assumption",
+      "Constraint"
+    ],
+    "answer": "Scope",
+    "explanation": "Scope: The boundaries of work included and excluded.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Something that relies on another activity, decision or resource.",
+    "options": [
+      "Dependency",
+      "Assumption",
+      "Constraint",
+      "TO-BE process"
+    ],
+    "answer": "Dependency",
+    "explanation": "Dependency: Something that relies on another activity, decision or resource.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A condition treated as true for planning but needing confirmation.",
+    "options": [
+      "Assumption",
+      "Constraint",
+      "TO-BE process",
+      "Stakeholder"
+    ],
+    "answer": "Assumption",
+    "explanation": "Assumption: A condition treated as true for planning but needing confirmation.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A limit within which a solution or project must operate.",
+    "options": [
+      "Constraint",
+      "TO-BE process",
+      "Stakeholder",
+      "Business requirement"
+    ],
+    "answer": "Constraint",
+    "explanation": "Constraint: A limit within which a solution or project must operate.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A visual representation of the activities and decisions in a workflow.",
+    "options": [
+      "Process map",
+      "Swimlane diagram",
+      "Bottleneck",
+      "Handoff"
+    ],
+    "answer": "Process map",
+    "explanation": "Process map: A visual representation of the activities and decisions in a workflow.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A workflow diagram organised by the roles or teams performing activities.",
+    "options": [
+      "Swimlane diagram",
+      "Bottleneck",
+      "Handoff",
+      "Process owner"
+    ],
+    "answer": "Swimlane diagram",
+    "explanation": "Swimlane diagram: A workflow diagram organised by the roles or teams performing activities.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A capacity or process restriction that limits overall throughput.",
+    "options": [
+      "Bottleneck",
+      "Handoff",
+      "Process owner",
+      "Version control"
+    ],
+    "answer": "Bottleneck",
+    "explanation": "Bottleneck: A capacity or process restriction that limits overall throughput.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Transfer of work or information between people or teams.",
+    "options": [
+      "Handoff",
+      "Process owner",
+      "Version control",
+      "Document review date"
+    ],
+    "answer": "Handoff",
+    "explanation": "Handoff: Transfer of work or information between people or teams.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A role accountable for maintaining and improving a process.",
+    "options": [
+      "Process owner",
+      "Version control",
+      "Document review date",
+      "Exception path"
+    ],
+    "answer": "Process owner",
+    "explanation": "Process owner: A role accountable for maintaining and improving a process.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Tracking changes to a document or other artefact over time.",
+    "options": [
+      "Version control",
+      "Document review date",
+      "Exception path",
+      "Audit trail"
+    ],
+    "answer": "Version control",
+    "explanation": "Version control: Tracking changes to a document or other artefact over time.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A planned point to check whether guidance remains accurate.",
+    "options": [
+      "Document review date",
+      "Exception path",
+      "Audit trail",
+      "Control"
+    ],
+    "answer": "Document review date",
+    "explanation": "Document review date: A planned point to check whether guidance remains accurate.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A defined route for cases that cannot follow the normal procedure.",
+    "options": [
+      "Exception path",
+      "Audit trail",
+      "Control",
+      "Process map"
+    ],
+    "answer": "Exception path",
+    "explanation": "Exception path: A defined route for cases that cannot follow the normal procedure.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A record that makes actions and changes traceable.",
+    "options": [
+      "Audit trail",
+      "Control",
+      "Process map",
+      "Swimlane diagram"
+    ],
+    "answer": "Audit trail",
+    "explanation": "Audit trail: A record that makes actions and changes traceable.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A measure designed to manage risk or support compliance.",
+    "options": [
+      "Control",
+      "Process map",
+      "Swimlane diagram",
+      "Bottleneck"
+    ],
+    "answer": "Control",
+    "explanation": "Control: A measure designed to manage risk or support compliance.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A defined set of conditions, steps and expected results used to verify behaviour.",
+    "options": [
+      "Test case",
+      "Test data",
+      "Expected result",
+      "Actual result"
+    ],
+    "answer": "Test case",
+    "explanation": "Test case: A defined set of conditions, steps and expected results used to verify behaviour.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Inputs or records prepared for executing a test.",
+    "options": [
+      "Test data",
+      "Expected result",
+      "Actual result",
+      "Defect"
+    ],
+    "answer": "Test data",
+    "explanation": "Test data: Inputs or records prepared for executing a test.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The behaviour specified as correct before a test is performed.",
+    "options": [
+      "Expected result",
+      "Actual result",
+      "Defect",
+      "Severity"
+    ],
+    "answer": "Expected result",
+    "explanation": "Expected result: The behaviour specified as correct before a test is performed.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The observed behaviour during a test.",
+    "options": [
+      "Actual result",
+      "Defect",
+      "Severity",
+      "Defect priority"
+    ],
+    "answer": "Actual result",
+    "explanation": "Actual result: The observed behaviour during a test.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A flaw in a work product or solution identified during review or testing.",
+    "options": [
+      "Defect",
+      "Severity",
+      "Defect priority",
+      "Retest"
+    ],
+    "answer": "Defect",
+    "explanation": "Defect: A flaw in a work product or solution identified during review or testing.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The extent of the impact of a defect.",
+    "options": [
+      "Severity",
+      "Defect priority",
+      "Retest",
+      "Negative testing"
+    ],
+    "answer": "Severity",
+    "explanation": "Severity: The extent of the impact of a defect.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? The relative urgency or order in which a defect should be addressed.",
+    "options": [
+      "Defect priority",
+      "Retest",
+      "Negative testing",
+      "Sign-off"
+    ],
+    "answer": "Defect priority",
+    "explanation": "Defect priority: The relative urgency or order in which a defect should be addressed.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Repeating a previously failed test after a fix to verify that specific issue.",
+    "options": [
+      "Retest",
+      "Negative testing",
+      "Sign-off",
+      "Test case"
+    ],
+    "answer": "Retest",
+    "explanation": "Retest: Repeating a previously failed test after a fix to verify that specific issue.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Checking behaviour with invalid inputs or disallowed conditions.",
+    "options": [
+      "Negative testing",
+      "Sign-off",
+      "Test case",
+      "Test data"
+    ],
+    "answer": "Negative testing",
+    "explanation": "Negative testing: Checking behaviour with invalid inputs or disallowed conditions.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Formal acceptance or approval by an authorised stakeholder.",
+    "options": [
+      "Sign-off",
+      "Test case",
+      "Test data",
+      "Expected result"
+    ],
+    "answer": "Sign-off",
+    "explanation": "Sign-off: Formal acceptance or approval by an authorised stakeholder.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A spreadsheet feature for grouping and summarising data.",
+    "options": [
+      "Pivot table",
+      "XLOOKUP",
+      "Power Query",
+      "Conditional formatting"
+    ],
+    "answer": "Pivot table",
+    "explanation": "Pivot table: A spreadsheet feature for grouping and summarising data.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? An Excel function that searches a range and returns a corresponding value.",
+    "options": [
+      "XLOOKUP",
+      "Power Query",
+      "Conditional formatting",
+      "Filter"
+    ],
+    "answer": "XLOOKUP",
+    "explanation": "XLOOKUP: An Excel function that searches a range and returns a corresponding value.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A tool for importing, transforming and combining data through repeatable steps.",
+    "options": [
+      "Power Query",
+      "Conditional formatting",
+      "Filter",
+      "Distinct count"
+    ],
+    "answer": "Power Query",
+    "explanation": "Power Query: A tool for importing, transforming and combining data through repeatable steps.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Changing cell appearance automatically according to specified rules.",
+    "options": [
+      "Conditional formatting",
+      "Filter",
+      "Distinct count",
+      "Primary key"
+    ],
+    "answer": "Conditional formatting",
+    "explanation": "Conditional formatting: Changing cell appearance automatically according to specified rules.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Restricting displayed records to those matching selected criteria.",
+    "options": [
+      "Filter",
+      "Distinct count",
+      "Primary key",
+      "Null value"
+    ],
+    "answer": "Filter",
+    "explanation": "Filter: Restricting displayed records to those matching selected criteria.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Counting unique values rather than every row.",
+    "options": [
+      "Distinct count",
+      "Primary key",
+      "Null value",
+      "Data dictionary"
+    ],
+    "answer": "Distinct count",
+    "explanation": "Distinct count: Counting unique values rather than every row.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A field or combination of fields uniquely identifying a record.",
+    "options": [
+      "Primary key",
+      "Null value",
+      "Data dictionary",
+      "Dashboard"
+    ],
+    "answer": "Primary key",
+    "explanation": "Primary key: A field or combination of fields uniquely identifying a record.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? An indication that a data value is absent or unknown.",
+    "options": [
+      "Null value",
+      "Data dictionary",
+      "Dashboard",
+      "Pivot table"
+    ],
+    "answer": "Null value",
+    "explanation": "Null value: An indication that a data value is absent or unknown.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Documentation of fields, meanings, formats and related data rules.",
+    "options": [
+      "Data dictionary",
+      "Dashboard",
+      "Pivot table",
+      "XLOOKUP"
+    ],
+    "answer": "Data dictionary",
+    "explanation": "Data dictionary: Documentation of fields, meanings, formats and related data rules.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A visual view of selected measures used to monitor performance.",
+    "options": [
+      "Dashboard",
+      "Pivot table",
+      "XLOOKUP",
+      "Power Query"
+    ],
+    "answer": "Dashboard",
+    "explanation": "Dashboard: A visual view of selected measures used to monitor performance.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Ongoing identification and delivery of changes that improve services and practices.",
+    "options": [
+      "Continual improvement",
+      "Risk register",
+      "Action log",
+      "Quality assurance"
+    ],
+    "answer": "Continual improvement",
+    "explanation": "Continual improvement: Ongoing identification and delivery of changes that improve services and practices.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A record of identified risks, assessments, owners and responses.",
+    "options": [
+      "Risk register",
+      "Action log",
+      "Quality assurance",
+      "Change enablement"
+    ],
+    "answer": "Risk register",
+    "explanation": "Risk register: A record of identified risks, assessments, owners and responses.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? A record of agreed actions, owners, due dates and status.",
+    "options": [
+      "Action log",
+      "Quality assurance",
+      "Change enablement",
+      "Continual improvement"
+    ],
+    "answer": "Action log",
+    "explanation": "Action log: A record of agreed actions, owners, due dates and status.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Activities designed to provide confidence that quality requirements will be fulfilled.",
+    "options": [
+      "Quality assurance",
+      "Change enablement",
+      "Continual improvement",
+      "Risk register"
+    ],
+    "answer": "Quality assurance",
+    "explanation": "Quality assurance: Activities designed to provide confidence that quality requirements will be fulfilled.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which term best matches this description? Assessing risk, authorising changes and managing their schedule to support successful changes.",
+    "options": [
+      "Change enablement",
+      "Continual improvement",
+      "Risk register",
+      "Action log"
+    ],
+    "answer": "Change enablement",
+    "explanation": "Change enablement: Assessing risk, authorising changes and managing their schedule to support successful changes.",
+    "difficulty": "Easy",
+    "category": "Incident Management"
+  }
+]
