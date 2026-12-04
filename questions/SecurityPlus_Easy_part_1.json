@@ -1,374 +1,405 @@
 [
-    {
-        "question": "What is the primary purpose of the CIA triad?",
-        "options": [
-            "To ensure confidentiality, integrity, and availability",
-            "To enforce network security policies",
-            "To detect and prevent malware",
-            "To monitor access control"
-        ],
-        "answer": "To ensure confidentiality, integrity, and availability",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does confidentiality in the CIA triad protect?",
-        "options": [
-            "Unauthorized access to data",
-            "System uptime",
-            "Data accuracy",
-            "Network bandwidth"
-        ],
-        "answer": "Unauthorized access to data",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which attack manipulates human psychology to gain access?",
-        "options": [
-            "Social Engineering",
-            "Phishing",
-            "Man-in-the-Middle",
-            "SQL Injection"
-        ],
-        "answer": "Social Engineering",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of multi-factor authentication?",
-        "options": [
-            "Enhances authentication security by using multiple methods",
-            "Encrypts data during transmission",
-            "Scans networks for vulnerabilities",
-            "Ensures system uptime"
-        ],
-        "answer": "Enhances authentication security by using multiple methods",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does a vulnerability scanner do?",
-        "options": [
-            "Identifies potential weaknesses in a system",
-            "Monitors network traffic for suspicious activity",
-            "Encrypts data for secure transmission",
-            "Blocks unauthorized access"
-        ],
-        "answer": "Identifies potential weaknesses in a system",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of hashing in cybersecurity?",
-        "options": [
-            "To ensure data integrity",
-            "To encrypt data for secure storage",
-            "To block unauthorized users",
-            "To generate access tokens"
-        ],
-        "answer": "To ensure data integrity",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does a firewall do?",
-        "options": [
-            "Blocks unauthorized access to a network",
-            "Encrypts sensitive data",
-            "Manages user permissions",
-            "Scans for malware"
-        ],
-        "answer": "Blocks unauthorized access to a network",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is a brute force attack?",
-        "options": [
-            "An attack that tries all possible password combinations",
-            "An attack that floods a network with traffic",
-            "An attack that exploits a software vulnerability",
-            "An attack that manipulates users to reveal sensitive information"
-        ],
-        "answer": "An attack that tries all possible password combinations",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does encryption do?",
-        "options": [
-            "Transforms data into a secure format",
-            "Detects malicious network traffic",
-            "Prevents unauthorized access to a system",
-            "Monitors network activity"
-        ],
-        "answer": "Transforms data into a secure format",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is a phishing attack?",
-        "options": [
-            "An attempt to trick users into revealing sensitive information",
-            "A malware infection through email",
-            "A brute force attack on passwords",
-            "An attempt to flood a network with traffic"
-        ],
-        "answer": "An attempt to trick users into revealing sensitive information",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is social engineering?",
-        "options": [
-            "Manipulating people to gain access to systems or information",
-            "Hacking a network through a backdoor",
-            "Testing a network for vulnerabilities",
-            "Encrypting sensitive data"
-        ],
-        "answer": "Manipulating people to gain access to systems or information",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which protocol is used to establish a secure connection over the internet?",
-        "options": [
-            "HTTPS",
-            "FTP",
-            "SMTP",
-            "Telnet"
-        ],
-        "answer": "HTTPS",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of two-factor authentication?",
-        "options": [
-            "To increase the security of login processes",
-            "To encrypt sensitive data",
-            "To detect vulnerabilities in a system",
-            "To monitor network traffic"
-        ],
-        "answer": "To increase the security of login processes",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which type of attack attempts to overload a system by sending an excessive amount of traffic?",
-        "options": [
-            "DDoS Attack",
-            "Phishing",
-            "Brute Force Attack",
-            "Zero-Day Exploit"
-        ],
-        "answer": "DDoS Attack",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of access control?",
-        "options": [
-            "To restrict user permissions based on policies",
-            "To monitor system activity",
-            "To encrypt sensitive data",
-            "To block malicious network traffic"
-        ],
-        "answer": "To restrict user permissions based on policies",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is a Trojan horse in cybersecurity?",
-        "options": [
-            "Malware disguised as legitimate software",
-            "A self-replicating virus",
-            "A type of phishing attack",
-            "A brute force attack"
-        ],
-        "answer": "Malware disguised as legitimate software",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the role of encryption in data security?",
-        "options": [
-            "To transform data into an unreadable format",
-            "To block unauthorized access",
-            "To monitor network activity",
-            "To test system vulnerabilities"
-        ],
-        "answer": "To transform data into an unreadable format",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of risk mitigation in cybersecurity?",
-        "options": [
-            "To reduce the impact and likelihood of a risk",
-            "To eliminate all risks entirely",
-            "To transfer the responsibility of risk to another party",
-            "To document all identified risks"
-        ],
-        "answer": "To reduce the impact and likelihood of a risk",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does the acronym SIEM stand for?",
-        "options": [
-            "Security Information and Event Management",
-            "Secure Internet Endpoint Management",
-            "System Integrity and Encryption Mechanism",
-            "Security Incident and Event Monitoring"
-        ],
-        "answer": "Security Information and Event Management",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the difference between symmetric and asymmetric encryption?",
-        "options": [
-            "Symmetric uses one key; asymmetric uses two keys",
-            "Symmetric encrypts; asymmetric decrypts",
-            "Symmetric is faster; asymmetric is more secure",
-            "Symmetric is used for digital signatures"
-        ],
-        "answer": "Symmetric uses one key; asymmetric uses two keys",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which type of malware replicates itself and spreads across networks?",
-        "options": [
-            "Worm",
-            "Trojan Horse",
-            "Adware",
-            "Rootkit"
-        ],
-        "answer": "Worm",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the primary purpose of two-factor authentication?",
-        "options": [
-            "To enhance login security by requiring two forms of verification",
-            "To encrypt stored data",
-            "To detect phishing attempts",
-            "To monitor network activity"
-        ],
-        "answer": "To enhance login security by requiring two forms of verification",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of encryption in cybersecurity?",
-        "options": [
-            "To protect data by converting it into unreadable formats",
-            "To monitor traffic for threats",
-            "To prevent unauthorized logins",
-            "To manage digital certificates"
-        ],
-        "answer": "To protect data by converting it into unreadable formats",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which type of malware collects sensitive information such as keystrokes and sends it to attackers?",
-        "options": [
-            "Spyware",
-            "Trojan Horse",
-            "Adware",
-            "Rootkit"
-        ],
-        "answer": "Spyware",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does the principle of least privilege enforce?",
-        "options": [
-            "Users are granted only the access necessary to perform their jobs",
-            "All users have full access to all resources",
-            "Only administrators have access to the network",
-            "Users must change passwords frequently"
-        ],
-        "answer": "Users are granted only the access necessary to perform their jobs",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does the term 'shoulder surfing' refer to?",
-        "options": [
-            "Observing someone's screen or keyboard to steal information",
-            "Hacking into a network via a physical connection",
-            "Interfering with network signals",
-            "Using malware to monitor email traffic"
-        ],
-        "answer": "Observing someone's screen or keyboard to steal information",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does a hash function do in cybersecurity?",
-        "options": [
-            "Generates a unique fixed-length string for data integrity verification",
-            "Encrypts sensitive files for secure storage",
-            "Monitors unauthorized user activity",
-            "Manages encryption keys in a database"
-        ],
-        "answer": "Generates a unique fixed-length string for data integrity verification",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of multi-factor authentication (MFA)?",
-        "options": [
-            "To enhance security by requiring multiple methods of verification",
-            "To encrypt sensitive data before transmission",
-            "To block unauthorized traffic from entering the network",
-            "To monitor user activity across devices"
-        ],
-        "answer": "To enhance security by requiring multiple methods of verification",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What does the acronym VPN stand for?",
-        "options": [
-            "Virtual Private Network",
-            "Virtual Protocol Node",
-            "Verified Private Network",
-            "Verified Protocol Node"
-        ],
-        "answer": "Virtual Private Network",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "What is the purpose of patch management in cybersecurity?",
-        "options": [
-            "To apply updates that fix security vulnerabilities and bugs",
-            "To encrypt network traffic for secure transmission",
-            "To monitor the performance of applications",
-            "To track and manage user permissions"
-        ],
-        "answer": "To apply updates that fix security vulnerabilities and bugs",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    },
-    {
-        "question": "Which attack relies on overwhelming a system with more requests than it can handle?",
-        "options": [
-            "Denial-of-Service (DoS)",
-            "Man-in-the-Middle",
-            "Cross-Site Scripting (XSS)",
-            "Phishing"
-        ],
-        "answer": "Denial-of-Service (DoS)",
-        "difficulty": "Easy",
-        "category": "SecurityPlus"
-    }
+  {
+    "question": "What is the primary purpose of the CIA triad?",
+    "options": [
+      "To ensure confidentiality, integrity, and availability",
+      "To enforce network security policies",
+      "To detect and prevent malware",
+      "To monitor access control"
+    ],
+    "answer": "To ensure confidentiality, integrity, and availability",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "The CIA triad describes three core information security objectives: confidentiality, integrity and availability."
+  },
+  {
+    "question": "Which objective protects information from unauthorized disclosure?",
+    "options": [
+      "Confidentiality",
+      "Availability",
+      "Integrity",
+      "Non-repudiation"
+    ],
+    "answer": "Confidentiality",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Confidentiality means preventing unauthorized disclosure of information."
+  },
+  {
+    "question": "Which attack manipulates human psychology to gain access?",
+    "options": [
+      "Social Engineering",
+      "Phishing",
+      "Man-in-the-Middle",
+      "SQL Injection"
+    ],
+    "answer": "Social Engineering",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Social engineering exploits human trust and behavior rather than relying solely on technical vulnerabilities."
+  },
+  {
+    "question": "Which example uses distinct authentication factor types?",
+    "options": [
+      "A password and a hardware security key",
+      "A password and a PIN",
+      "Two passwords",
+      "Two security questions"
+    ],
+    "answer": "A password and a hardware security key",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "MFA combines two or more distinct factor types, such as knowledge and possession."
+  },
+  {
+    "question": "What does a vulnerability scanner do?",
+    "options": [
+      "Identifies potential weaknesses in a system",
+      "Monitors network traffic for suspicious activity",
+      "Encrypts data for secure transmission",
+      "Blocks unauthorized access"
+    ],
+    "answer": "Identifies potential weaknesses in a system",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A vulnerability scanner identifies potential weaknesses for investigation and remediation; findings may need verification."
+  },
+  {
+    "question": "What is the purpose of hashing in cybersecurity?",
+    "options": [
+      "To ensure data integrity",
+      "To encrypt data for secure storage",
+      "To block unauthorized users",
+      "To generate access tokens"
+    ],
+    "answer": "To ensure data integrity",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A cryptographic hash can be compared with a trusted reference to detect changes; it is not encryption."
+  },
+  {
+    "question": "What does a firewall do?",
+    "options": [
+      "Blocks unauthorized access to a network",
+      "Encrypts sensitive data",
+      "Manages user permissions",
+      "Scans for malware"
+    ],
+    "answer": "Blocks unauthorized access to a network",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Firewalls allow or block traffic according to rules and policy."
+  },
+  {
+    "question": "What is a brute force attack?",
+    "options": [
+      "An attack that tries all possible password combinations",
+      "An attack that floods a network with traffic",
+      "An attack that exploits a software vulnerability",
+      "An attack that manipulates users to reveal sensitive information"
+    ],
+    "answer": "An attack that tries all possible password combinations",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Brute force systematically tries possible passwords or keys."
+  },
+  {
+    "question": "What does encryption do?",
+    "options": [
+      "Transforms data into a secure format",
+      "Detects malicious network traffic",
+      "Prevents unauthorized access to a system",
+      "Monitors network activity"
+    ],
+    "answer": "Transforms data into a secure format",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Encryption uses a cryptographic key to transform plaintext into ciphertext."
+  },
+  {
+    "question": "What is a phishing attack?",
+    "options": [
+      "An attempt to trick users into revealing sensitive information",
+      "A malware infection through email",
+      "A brute force attack on passwords",
+      "An attempt to flood a network with traffic"
+    ],
+    "answer": "An attempt to trick users into revealing sensitive information",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Phishing uses deceptive communications to elicit information or unsafe actions."
+  },
+  {
+    "question": "A caller impersonates a director and requests a password reset for someone else's account. What is the safest first action?",
+    "options": [
+      "Follow the approved identity verification and authorization procedure",
+      "Reset it because the caller claims to be senior",
+      "Ask the caller to email their password",
+      "Disable MFA for the account"
+    ],
+    "answer": "Follow the approved identity verification and authorization procedure",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Social engineering often exploits authority and urgency. Follow approved identity and authorization procedures regardless of claimed seniority."
+  },
+  {
+    "question": "Which protocol is used to establish a secure connection over the internet?",
+    "options": [
+      "HTTPS",
+      "FTP",
+      "SMTP",
+      "Telnet"
+    ],
+    "answer": "HTTPS",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "HTTPS uses TLS to protect HTTP communications in transit."
+  },
+  {
+    "question": "What is an example of a corrective security control?",
+    "options": [
+      "Restoring a compromised system from a verified clean backup",
+      "A security awareness poster",
+      "A firewall rule blocking traffic",
+      "An alert detecting a failed login"
+    ],
+    "answer": "Restoring a compromised system from a verified clean backup",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Corrective controls help restore normal conditions after an event; preventive and detective controls serve different purposes."
+  },
+  {
+    "question": "Which type of attack overwhelms a service using traffic from numerous distributed sources?",
+    "options": [
+      "DDoS Attack",
+      "Phishing",
+      "Brute Force Attack",
+      "Zero-Day Exploit"
+    ],
+    "answer": "DDoS Attack",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A distributed denial-of-service attack uses multiple sources to exhaust resources or bandwidth."
+  },
+  {
+    "question": "What is the purpose of access control?",
+    "options": [
+      "To restrict user permissions based on policies",
+      "To monitor system activity",
+      "To encrypt sensitive data",
+      "To block malicious network traffic"
+    ],
+    "answer": "To restrict user permissions based on policies",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Access controls enforce which identities may access which resources and actions."
+  },
+  {
+    "question": "What is a Trojan horse in cybersecurity?",
+    "options": [
+      "Malware disguised as legitimate software",
+      "A self-replicating virus",
+      "A type of phishing attack",
+      "A brute force attack"
+    ],
+    "answer": "Malware disguised as legitimate software",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A Trojan masquerades as legitimate software to persuade someone to execute it."
+  },
+  {
+    "question": "What does a digital signature help verify?",
+    "options": [
+      "Data integrity and signer authenticity",
+      "Unlimited network capacity",
+      "Confidentiality of all stored data by itself",
+      "Malware removal"
+    ],
+    "answer": "Data integrity and signer authenticity",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A valid digital signature can verify integrity and authenticity when the public key and identity are trusted."
+  },
+  {
+    "question": "What is the purpose of risk mitigation in cybersecurity?",
+    "options": [
+      "To reduce the impact and likelihood of a risk",
+      "To eliminate all risks entirely",
+      "To transfer the responsibility of risk to another party",
+      "To document all identified risks"
+    ],
+    "answer": "To reduce the impact and likelihood of a risk",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Mitigation reduces a risk's likelihood or impact; residual risk may remain."
+  },
+  {
+    "question": "What does the acronym SIEM stand for?",
+    "options": [
+      "Security Information and Event Management",
+      "Secure Internet Endpoint Management",
+      "System Integrity and Encryption Mechanism",
+      "Security Incident and Event Monitoring"
+    ],
+    "answer": "Security Information and Event Management",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "SIEM tools collect and correlate security events to support monitoring and investigations."
+  },
+  {
+    "question": "Which statement correctly contrasts symmetric and asymmetric encryption?",
+    "options": [
+      "Symmetric encryption uses a shared secret; asymmetric encryption uses a key pair",
+      "Both always use the same public key",
+      "Asymmetric encryption uses no keys",
+      "Symmetric encryption cannot protect files"
+    ],
+    "answer": "Symmetric encryption uses a shared secret; asymmetric encryption uses a key pair",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Symmetric encryption uses a shared secret; asymmetric cryptography uses a related public and private key pair."
+  },
+  {
+    "question": "Which type of malware replicates itself and spreads across networks?",
+    "options": [
+      "Worm",
+      "Trojan Horse",
+      "Adware",
+      "Rootkit"
+    ],
+    "answer": "Worm",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A worm can propagate between systems without needing a user to attach it to a host file."
+  },
+  {
+    "question": "What is the main purpose of role-based access control (RBAC)?",
+    "options": [
+      "Assign permissions according to defined job roles",
+      "Encrypt all network traffic",
+      "Detect physical intrusions",
+      "Give every employee the same access"
+    ],
+    "answer": "Assign permissions according to defined job roles",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "RBAC simplifies authorization by assigning permissions to roles and associating users with appropriate roles."
+  },
+  {
+    "question": "What is the purpose of encrypting a laptop's storage?",
+    "options": [
+      "Protect stored data if the device is lost or stolen",
+      "Prevent every phishing attack",
+      "Guarantee uptime",
+      "Replace all backups"
+    ],
+    "answer": "Protect stored data if the device is lost or stolen",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Full-disk encryption protects data at rest when the device is secured; it does not replace backups or endpoint protection."
+  },
+  {
+    "question": "Which type of malware collects sensitive information such as keystrokes and sends it to attackers?",
+    "options": [
+      "Spyware",
+      "Trojan Horse",
+      "Adware",
+      "Rootkit"
+    ],
+    "answer": "Spyware",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Spyware secretly collects information or monitors activity; a keylogger is one possible form."
+  },
+  {
+    "question": "What does the principle of least privilege enforce?",
+    "options": [
+      "Users are granted only the access necessary to perform their jobs",
+      "All users have full access to all resources",
+      "Only administrators have access to the network",
+      "Users must change passwords frequently"
+    ],
+    "answer": "Users are granted only the access necessary to perform their jobs",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Least privilege limits access to what is necessary for authorized duties."
+  },
+  {
+    "question": "What does the term 'shoulder surfing' refer to?",
+    "options": [
+      "Observing someone's screen or keyboard to steal information",
+      "Hacking into a network via a physical connection",
+      "Interfering with network signals",
+      "Using malware to monitor email traffic"
+    ],
+    "answer": "Observing someone's screen or keyboard to steal information",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Shoulder surfing means observing screens, keyboards or other activity to capture sensitive information."
+  },
+  {
+    "question": "Which technique helps prevent identical passwords from producing identical stored password hashes?",
+    "options": [
+      "A unique random salt per password",
+      "A shared default password",
+      "Reversible base64 encoding",
+      "Disabling password hashing"
+    ],
+    "answer": "A unique random salt per password",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A salt is a unique value combined with each password before hashing. It helps defend against precomputed attacks and reveals less about password reuse."
+  },
+  {
+    "question": "What is the primary function of an intrusion detection system (IDS)?",
+    "options": [
+      "Detect suspicious activity and generate alerts",
+      "Always block every detected event",
+      "Assign IP addresses",
+      "Issue digital certificates"
+    ],
+    "answer": "Detect suspicious activity and generate alerts",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "An IDS detects and alerts on potential intrusions; an intrusion prevention system can also take blocking actions."
+  },
+  {
+    "question": "What does the acronym VPN stand for?",
+    "options": [
+      "Virtual Private Network",
+      "Virtual Protocol Node",
+      "Verified Private Network",
+      "Verified Protocol Node"
+    ],
+    "answer": "Virtual Private Network",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "A VPN creates a logical private network, typically with an encrypted tunnel over another network."
+  },
+  {
+    "question": "What is the purpose of patch management in cybersecurity?",
+    "options": [
+      "To apply updates that fix security vulnerabilities and bugs",
+      "To encrypt network traffic for secure transmission",
+      "To monitor the performance of applications",
+      "To track and manage user permissions"
+    ],
+    "answer": "To apply updates that fix security vulnerabilities and bugs",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Patch management identifies, tests, deploys and verifies updates according to risk and organizational policy."
+  },
+  {
+    "question": "Which recovery metric defines the maximum acceptable period of data loss measured in time?",
+    "options": [
+      "Recovery Point Objective (RPO)",
+      "Recovery Time Objective (RTO)",
+      "Mean Time Between Failures (MTBF)",
+      "Service Level Indicator (SLI)"
+    ],
+    "answer": "Recovery Point Objective (RPO)",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "RPO defines how far back recovered data may be relative to the disruption. RTO concerns the target time to restore service."
+  }
 ]

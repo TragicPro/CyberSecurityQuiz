@@ -1,4 +1,4 @@
-// Cybersecurity Quiz v1.6.1 - Wizard Edition
+// Cybersecurity Quiz v1.7.0
 function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=false) {
     const byId=id=>doc.getElementById(id);
     const storageKey="quiz-learning-v1";
@@ -10,7 +10,9 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
     }
     const progress=loadProgress();
     let storageAvailable=true;
+    const loadedBanks=new Map();
     const keyFor=(category,difficulty,q)=>JSON.stringify([category,difficulty,q.question]);
+    const bankKey=(category,difficulty)=>JSON.stringify([category,difficulty]);
     function saveProgress(){
         try {store.setItem(storageKey,JSON.stringify(progress));}
         catch {storageAvailable=false;}
@@ -36,7 +38,8 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         progress.questions[k]=p;saveProgress();
     }
     function stats(category,difficulty){
-        const list=Object.values(progress.questions).filter(p=>p.category===category&&(!difficulty||p.difficulty===difficulty));
+        const bank=difficulty?loadedBanks.get(bankKey(category,difficulty)):null;
+        const list=bank?bank.map(q=>progress.questions[keyFor(category,difficulty,q)]).filter(Boolean):Object.values(progress.questions).filter(p=>p.category===category&&(!difficulty||p.difficulty===difficulty));
         return {seen:list.length,mastered:list.filter(p=>p.lastCorrect===true).length,missed:list.filter(p=>p.lastCorrect===false).length,attempts:list.reduce((n,p)=>n+p.attempts,0),correct:list.reduce((n,p)=>n+p.correct,0)};
     }
     if(testOnly)return {selectQuestions,record,stats,shuffle,progress};
@@ -49,13 +52,12 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
     function stopTimer(){if(timer!==null)clearTick(timer);timer=null;}
     function setActive(value){active=value;startButton.textContent=value?"Stop Quiz":"Start Quiz";startButton.classList.toggle("stop",value);controls.forEach(x=>x.disabled=value);}
     function refreshProgress(){
-        const cat=byId("category").value, diff=byId("difficulty").value,s=stats(cat,diff),all=stats(cat);
+        const cat=byId("category").value, diff=byId("difficulty").value,s=stats(cat,diff),bank=loadedBanks.get(bankKey(cat,diff));
         const pct=s.attempts?Math.round(s.correct/s.attempts*100):0;
-        progressBox.replaceChildren(el("strong","Your progress · "+diff),el("p",`${s.seen}${cat==="Incident Management"?"/100":""} seen · ${s.mastered} last answered correctly · ${s.missed} to revise`),el("p",`${s.attempts} answers · ${s.attempts?pct+"% accuracy":"No attempts yet"}`));
-        if(cat==="Incident Management"){
-            const rank=all.mastered===300?"Wizard":all.mastered>=225?"Expert":all.mastered>=150?"Practitioner":all.mastered>=75?"Apprentice":"Novice";
-            progressBox.append(el("p",`ITSM rank: ${rank} · ${all.mastered}/300 last answered correctly`));
-            const meter=el("progress");meter.max=300;meter.value=Math.min(300,all.mastered);meter.setAttribute("aria-label","ITSM question mastery");progressBox.append(meter);
+        progressBox.replaceChildren(el("strong","Your progress · "+diff),el("p",`${s.seen}${bank?"/"+bank.length:""} seen · ${s.mastered} last answered correctly · ${s.missed} to revise`),el("p",`${s.attempts} answers · ${s.attempts?pct+"% accuracy":"No attempts yet"}`));
+        if(bank&&bank.length){
+            const meter=el("progress");meter.max=bank.length;meter.value=Math.min(bank.length,s.mastered);meter.setAttribute("aria-label","Questions last answered correctly");progressBox.append(meter);
+            progressBox.append(el("small",`${Math.max(0,bank.length-s.seen)} questions not yet answered`));
         }
         const recent=progress.sessions.filter(x=>x.category===cat&&x.difficulty===diff).slice(-3).reverse();
         if(recent.length)progressBox.append(el("p","Recent sessions: "+recent.map(x=>`${x.correct}/${x.total}${x.completed?"":" (stopped)"}`).join(" · ")));
@@ -64,7 +66,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
     async function loadBank(cat,diff,token){
         const prefix=cat.replace(/ /g,"_"),bank=[];
         for(let part=1;part<=100;part++){
-            const response=await get(`./questions/${prefix}_${diff}_part_${part}.json?v=1.6.1`);
+            const response=await get(`./questions/${prefix}_${diff}_part_${part}.json?v=1.7.0`);
             if(token!==run)return [];
             if(response.status===404){
                 if(cat==="Incident Management"&&part<=2)throw Error("ITSM question file is missing. Refresh and try again.");
@@ -89,6 +91,8 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         try{
             const bank=await loadBank(category,difficulty,token);
             if(token!==run||!active)return;
+            loadedBanks.set(bankKey(category,difficulty),bank);
+            refreshProgress();
             questions=selectQuestions(bank,category,difficulty,mode,count);
             if(!questions.length){
                 setActive(false);
@@ -145,7 +149,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         refreshProgress();
         result.replaceChildren(el("h3",completed?"Quiz complete!":"Quiz ended"),el("p",message||`${correct}/${total} correct · ${pct}%`));
         if(message)result.append(el("p",`${correct}/${total} answered correctly · ${pct}%`));
-        result.append(el("p",`Total time: ${elapsed} seconds`),el("p",pct===100&&total?"Flawless! Wizard energy.":pct>=80?"Excellent work. Keep levelling up.":total?"Review the explanations and try again.":"Choose a mode and start when ready."));
+        result.append(el("p",`Total time: ${elapsed} seconds`),el("p",pct===100&&total?"Excellent! Every answer correct.":pct>=80?"Excellent work. Keep levelling up.":total?"Review the explanations and try again.":"Choose a mode and start when ready."));
         if(logs.length){
             const toggle=el("button","Show Answer Log"),log=el("div");log.id="answer-log";log.hidden=true;log.append(el("h3","Answer Log"));
             const list=el("ul");
