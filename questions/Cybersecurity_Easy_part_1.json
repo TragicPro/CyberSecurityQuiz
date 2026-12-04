@@ -2,26 +2,28 @@
   {
     "question": "What does SSL stand for?",
     "options": [
-      "Secure Socket Layer",
+      "Secure Sockets Layer",
       "Safe Socket Layer",
       "Secure System Log",
       "Secure System Layer"
     ],
-    "answer": "Secure Socket Layer",
+    "answer": "Secure Sockets Layer",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "SSL stands for Secure Sockets Layer. SSL is obsolete; modern secure web connections use TLS."
   },
   {
-    "question": "What is phishing?",
+    "question": "Which description best defines phishing?",
     "options": [
-      "An email scam",
-      "A type of malware",
-      "A firewall technique",
-      "A cryptographic algorithm"
+      "Deceptive messages or websites designed to manipulate people",
+      "A network backup process",
+      "A legitimate security update",
+      "A hardware failure"
     ],
-    "answer": "An email scam",
+    "answer": "Deceptive messages or websites designed to manipulate people",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Phishing uses deceptive messages or websites to persuade people to reveal information or perform unsafe actions. It is not limited to email."
   },
   {
     "question": "What is a firewall used for?",
@@ -33,7 +35,8 @@
     ],
     "answer": "Preventing unauthorized access",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A firewall permits or blocks network traffic according to configured rules."
   },
   {
     "question": "What does HTTPS stand for?",
@@ -45,7 +48,8 @@
     ],
     "answer": "HyperText Transfer Protocol Secure",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "HTTPS is HTTP protected by TLS, which provides encryption, integrity and server authentication when properly configured."
   },
   {
     "question": "Which of the following is NOT a form of authentication?",
@@ -57,7 +61,8 @@
     ],
     "answer": "Firewall",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A firewall filters network traffic; it is not itself an authentication factor."
   },
   {
     "question": "What does the acronym VPN stand for?",
@@ -69,7 +74,8 @@
     ],
     "answer": "Virtual Private Network",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A VPN creates a logical private network across another network, commonly through an encrypted tunnel."
   },
   {
     "question": "What technique disguises malware as a legitimate program?",
@@ -81,7 +87,8 @@
     ],
     "answer": "Trojan Horse",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A Trojan pretends to be legitimate software to trick a user into running it."
   },
   {
     "question": "What protocol is commonly used to transfer email?",
@@ -93,19 +100,21 @@
     ],
     "answer": "SMTP",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "SMTP is used to submit and relay email messages; IMAP and POP are used to retrieve email."
   },
   {
-    "question": "Which protocol is used to secure web traffic?",
+    "question": "What does a browser certificate warning mean you should do?",
     "options": [
-      "HTTP",
-      "HTTPS",
-      "FTP",
-      "SMTP"
+      "Stop and verify the site or report the warning",
+      "Enter credentials anyway",
+      "Disable all security settings",
+      "Ignore it if the logo looks familiar"
     ],
-    "answer": "HTTPS",
+    "answer": "Stop and verify the site or report the warning",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A certificate warning may indicate an invalid or untrusted connection. Do not bypass it casually."
   },
   {
     "question": "What does the term 'malware' refer to?",
@@ -117,7 +126,8 @@
     ],
     "answer": "Harmful software",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Malware is software intended to harm, disrupt, spy on or gain unauthorized access to systems."
   },
   {
     "question": "What is the purpose of a VPN?",
@@ -129,19 +139,21 @@
     ],
     "answer": "Encrypting internet traffic",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An encrypted VPN tunnel protects traffic between its endpoints; it does not automatically secure everything beyond those endpoints."
   },
   {
-    "question": "What is the primary function of a firewall?",
+    "question": "What is the principle of least privilege?",
     "options": [
-      "Blocking unauthorized access",
-      "Encrypting files",
-      "Detecting phishing attempts",
-      "Scanning emails"
+      "Grant only the access necessary for a task",
+      "Grant everyone administrator rights",
+      "Share accounts between teams",
+      "Disable authentication for internal users"
     ],
-    "answer": "Blocking unauthorized access",
+    "answer": "Grant only the access necessary for a task",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Limiting privileges reduces the damage from mistakes, compromised accounts and unauthorized actions."
   },
   {
     "question": "What does the term 'brute force' refer to in cybersecurity?",
@@ -153,19 +165,21 @@
     ],
     "answer": "Trying all possible passwords",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Brute-force attacks systematically try candidate passwords or keys until one works."
   },
   {
-    "question": "Which of the following is a strong password example?",
+    "question": "Which password practice is strongest for separate online accounts?",
     "options": [
-      "password123",
-      "qwerty",
-      "Tr0ub4dor&3",
-      "abc123"
+      "Use a password manager to generate a long unique password for each account",
+      "Reuse one complex password everywhere",
+      "Use the company name and current year",
+      "Change one character of the same password on each site"
     ],
-    "answer": "Tr0ub4dor&3",
+    "answer": "Use a password manager to generate a long unique password for each account",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Long, unique, randomly generated passwords or passphrases are generally preferable to predictable substitutions."
   },
   {
     "question": "What is ransomware?",
@@ -177,7 +191,8 @@
     ],
     "answer": "Malware that encrypts files for payment",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Ransomware may encrypt or steal data and demand payment; paying does not guarantee recovery."
   },
   {
     "question": "What does CAPTCHA help prevent?",
@@ -189,7 +204,8 @@
     ],
     "answer": "Automated bot attacks",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "CAPTCHA attempts to distinguish human interaction from automated activity; it is not a complete bot defense."
   },
   {
     "question": "Which of these is an example of two-factor authentication?",
@@ -201,19 +217,21 @@
     ],
     "answer": "Password and SMS code",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A password is something you know and access to the SMS code demonstrates possession. SMS is weaker than phishing-resistant MFA."
   },
   {
-    "question": "What is the purpose of two-factor authentication (2FA)?",
+    "question": "What is the benefit of a phishing-resistant security key?",
     "options": [
-      "To require two forms of verification for security",
-      "To encrypt user data",
-      "To restrict access to specific IP addresses",
-      "To block malware"
+      "It binds authentication to the legitimate service",
+      "It eliminates all software vulnerabilities",
+      "It removes the need to secure the device",
+      "It encrypts every website automatically"
     ],
-    "answer": "To require two forms of verification for security",
+    "answer": "It binds authentication to the legitimate service",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "FIDO-based security keys use origin-bound public-key authentication, making credential phishing much harder."
   },
   {
     "question": "Which of the following is a method of biometric authentication?",
@@ -225,7 +243,8 @@
     ],
     "answer": "Fingerprint scan",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A fingerprint is an example of an inherence factor, something you are."
   },
   {
     "question": "What does DNS stand for?",
@@ -237,7 +256,8 @@
     ],
     "answer": "Domain Name System",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "DNS resolves names to records such as IP addresses."
   },
   {
     "question": "Which of these is a form of physical security?",
@@ -249,31 +269,34 @@
     ],
     "answer": "Smart card access",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Physical access controls restrict entry to facilities or protected areas."
   },
   {
-    "question": "What is a brute force attack?",
+    "question": "What is credential stuffing?",
     "options": [
-      "A method of trying all possible passwords",
-      "A type of malware attack",
-      "A vulnerability in encryption protocols",
-      "A way to intercept communications"
+      "Trying previously stolen username and password combinations on other services",
+      "Encrypting a disk",
+      "Deleting outdated accounts",
+      "Installing a browser update"
     ],
-    "answer": "A method of trying all possible passwords",
+    "answer": "Trying previously stolen username and password combinations on other services",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Credential stuffing exploits password reuse rather than guessing every possible password."
   },
   {
-    "question": "What is the primary purpose of a Virtual Private Network (VPN)?",
+    "question": "Why should a remote employee use an approved corporate VPN when required?",
     "options": [
-      "Encrypting internet traffic",
-      "Detecting malware",
-      "Scanning email attachments",
-      "Blocking phishing attempts"
+      "To access permitted internal resources over a protected connection",
+      "To bypass corporate access rules",
+      "To make all downloaded files safe",
+      "To guarantee anonymous browsing"
     ],
-    "answer": "Encrypting internet traffic",
+    "answer": "To access permitted internal resources over a protected connection",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A corporate VPN can provide an encrypted route to approved internal resources, subject to access policies."
   },
   {
     "question": "What does an SSL/TLS certificate validate?",
@@ -285,7 +308,8 @@
     ],
     "answer": "The authenticity of a website",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A validated TLS certificate binds a public key to an identity such as a domain name. It does not guarantee a site is trustworthy."
   },
   {
     "question": "What is spyware?",
@@ -297,7 +321,8 @@
     ],
     "answer": "Malware that secretly monitors user activity",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Spyware collects information or monitors activity without appropriate authorization."
   },
   {
     "question": "What does the term 'data at rest' refer to?",
@@ -309,7 +334,8 @@
     ],
     "answer": "Data stored on a device",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Data at rest is stored data, as distinct from data in transit or in use."
   },
   {
     "question": "What is the purpose of an anti-virus program?",
@@ -321,7 +347,8 @@
     ],
     "answer": "To detect and remove malware",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Antivirus software can detect, block, quarantine or remove some malicious software."
   },
   {
     "question": "What is the main purpose of encryption?",
@@ -333,19 +360,21 @@
     ],
     "answer": "To protect data by converting it into an unreadable format",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Encryption converts plaintext into ciphertext using a cryptographic key, protecting confidentiality."
   },
   {
-    "question": "What is a phishing email designed to do?",
+    "question": "What is smishing?",
     "options": [
-      "Trick recipients into revealing sensitive information",
-      "Encrypt the recipient's device",
-      "Detect vulnerabilities in the network",
-      "Redirect web traffic to malicious sites"
+      "Phishing delivered through text messages",
+      "A disk encryption method",
+      "A wireless authentication standard",
+      "A backup strategy"
     ],
-    "answer": "Trick recipients into revealing sensitive information",
+    "answer": "Phishing delivered through text messages",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Smishing uses SMS or similar messaging to deceive recipients."
   },
   {
     "question": "What does the CIA triad stand for?",
@@ -356,9 +385,9 @@
     ],
     "answer": "Confidentiality, Integrity, Availability",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Confidentiality protects access, integrity protects accuracy, and availability ensures authorized access when needed."
   },
-
   {
     "question": "You find a USB drive in the parking lot of your office. What should you do?",
     "options": [
@@ -369,14 +398,19 @@
     ],
     "answer": "Report it to your IT department",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unknown USB devices can contain malicious hardware or software; do not connect them to a corporate device."
   },
   {
     "question": "True or False: Clicking on unknown links in emails can expose your device to malware.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unexpected links may lead to malicious sites or downloads. Verify the destination independently."
   },
   {
     "question": "A website asks for your credit card information over an HTTP connection. What should you do?",
@@ -388,52 +422,67 @@
     ],
     "answer": "Do not enter any sensitive information",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "HTTP does not provide TLS protection. Do not submit payment details over an insecure connection."
   },
   {
     "question": "True or False: Social engineering attacks manipulate people to gain access to sensitive information.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Social engineering manipulates people rather than relying solely on technical weaknesses."
   },
   {
-    "question": "Your smartphone prompts you to install a security update. What should you do?",
+    "question": "Your personal smartphone offers an official security update. What should you do?",
     "options": [
-      "Install the update immediately",
-      "Ignore the prompt",
-      "Turn off your phone",
-      "Wait a month to see if it’s safe"
+      "Install it promptly through trusted system settings",
+      "Download a copy from an unknown link",
+      "Disable all future updates",
+      "Postpone updates indefinitely"
     ],
-    "answer": "Install the update immediately",
+    "answer": "Install it promptly through trusted system settings",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Obtain security updates through trusted system settings and follow applicable organization change policies."
   },
   {
     "question": "True or False: Using unique passwords for each account can limit the impact of a data breach.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unique passwords limit credential reuse attacks after another service is compromised."
   },
   {
-    "question": "You receive a notification from your bank about a login attempt from an unfamiliar location. What should you do?",
+    "question": "You receive an unexpected bank login alert. What is the safest first step?",
     "options": [
-      "Change your password immediately",
-      "Ignore it if your account still works",
-      "Log in to confirm the activity",
-      "Disable your account temporarily"
+      "Verify it using the bank's official app or a known contact number",
+      "Click the alert link and enter credentials",
+      "Reply with your PIN",
+      "Ignore it because alerts are always fake"
     ],
-    "answer": "Change your password immediately",
+    "answer": "Verify it using the bank's official app or a known contact number",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Verify the alert through the bank's official app or number, and secure the account if the activity is unauthorized."
   },
   {
     "question": "True or False: Public charging stations are completely safe to use.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Untrusted USB charging ports can pose risks; a trusted charger or charge-only connection reduces exposure."
   },
   {
     "question": "What should you do before selling your old phone or laptop?",
@@ -445,14 +494,21 @@
     ],
     "answer": "Erase all data and perform a factory reset",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Back up needed information, remove accounts and use the device's supported secure erase or reset process."
   },
   {
-    "question": "True or False: Clearing your browser cache regularly can enhance your online privacy.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "What does clearing browser cookies primarily do?",
+    "options": [
+      "Removes locally stored cookies for the selected sites or period",
+      "Erases all records held by websites",
+      "Hides your IP address from the internet provider",
+      "Removes every form of device tracking"
+    ],
+    "answer": "Removes locally stored cookies for the selected sites or period",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Deleting cookies can remove some local identifiers and sign you out; it does not erase server records or provide anonymity."
   },
   {
     "question": "What is the safest way to download software?",
@@ -464,14 +520,21 @@
     ],
     "answer": "From the official website of the software",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Use trusted official sources or approved application stores, and verify publisher information where appropriate."
   },
   {
-    "question": "True or False: Two-factor authentication requires a password and an additional verification step.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "Which pair represents two different authentication factor types?",
+    "options": [
+      "A fingerprint and a hardware security key",
+      "Two passwords",
+      "A password and a PIN",
+      "Two security questions"
+    ],
+    "answer": "A fingerprint and a hardware security key",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Two-factor authentication combines two distinct factor types; a password is not mandatory."
   },
   {
     "question": "You receive an unexpected email with an attachment labeled 'urgent_invoice.pdf.' What should you do?",
@@ -483,33 +546,43 @@
     ],
     "answer": "Verify the sender before opening it",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Verify the request through a known, independent contact channel before opening unexpected attachments."
   },
   {
     "question": "True or False: Hackers can use fake Wi-Fi hotspots to intercept sensitive data.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Fake hotspots can lure users onto attacker-controlled networks. Properly validated TLS helps protect transmitted content."
   },
   {
-    "question": "What is a simple step to avoid phishing attacks?",
+    "question": "What is the safest way to verify a suspicious request from a colleague?",
     "options": [
-      "Do not click on links from unknown senders",
-      "Keep your computer turned off",
-      "Never browse the internet",
-      "Use only public Wi-Fi"
+      "Contact them using a known independent channel",
+      "Reply with your credentials",
+      "Trust the display name",
+      "Forward the attachment to every colleague"
     ],
-    "answer": "Do not click on links from unknown senders",
+    "answer": "Contact them using a known independent channel",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Independently verify suspicious requests instead of relying on links supplied in messages."
   },
   {
     "question": "True or False: Browsing in incognito mode hides your activity from your internet service provider.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Private browsing mainly limits local history; the network provider and visited services may still observe activity."
   },
   {
     "question": "Which of the following is a secure method to share sensitive files?",
@@ -521,32 +594,46 @@
     ],
     "answer": "Using an encrypted file-sharing service",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Use an approved encrypted sharing service with appropriately restricted access."
   },
   {
-    "question": "True or False: Always verifying the URL of a website can help prevent phishing.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What does HTTPS in a website URL indicate?",
+    "question": "What is a lookalike domain?",
     "options": [
-      "The site uses encryption for secure communication",
-      "The website is approved by the government",
-      "The site is completely safe from all threats",
-      "The site is hosted in the cloud"
+      "A domain designed to resemble a legitimate service's address",
+      "A verified official domain alias in every case",
+      "An encrypted file format",
+      "A local firewall rule"
     ],
-    "answer": "The site uses encryption for secure communication",
+    "answer": "A domain designed to resemble a legitimate service's address",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Attackers may use similar spelling or characters to impersonate a trusted service. Check the actual domain independently."
   },
   {
-    "question": "True or False: Avoiding unknown USB drives can help prevent malware infections.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "What does a secure HTTPS connection not guarantee?",
+    "options": [
+      "That the website operator is trustworthy",
+      "Encryption in transit when TLS is properly configured",
+      "Protection against passive reading of encrypted traffic",
+      "Integrity protection for data in transit"
+    ],
+    "answer": "That the website operator is trustworthy",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "HTTPS protects the connection, not necessarily the intentions of the site operator."
+  },
+  {
+    "question": "Why should a company restrict access to unused USB ports where appropriate?",
+    "options": [
+      "To reduce exposure to unauthorized removable devices",
+      "To improve every Wi-Fi connection",
+      "To prevent every phishing message",
+      "To increase monitor brightness"
+    ],
+    "answer": "To reduce exposure to unauthorized removable devices",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Device controls can reduce unauthorized removable-media use, subject to business requirements."
   }
 ]
