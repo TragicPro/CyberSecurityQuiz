@@ -1,0 +1,197 @@
+[
+  {
+    "question": "Monthly SLA compliance improves, but the number of tickets excluded from the measure doubles. What should you do first?",
+    "options": [
+      "Validate exclusion rules and compare eligible populations",
+      "Announce that performance improved",
+      "Remove exclusions without authorisation",
+      "Compare only the raw number of breaches"
+    ],
+    "answer": "Validate exclusion rules and compare eligible populations",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Changes to the denominator may distort apparent improvement."
+  },
+  {
+    "question": "A 95% SLA target covers 500 eligible tickets. 460 meet it. How many more would have needed to meet it to reach the target?",
+    "options": [
+      "15",
+      "25",
+      "40",
+      "5"
+    ],
+    "answer": "15",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "95% of 500 is 475; 475 minus 460 equals 15."
+  },
+  {
+    "question": "Two teams report FCR of 90% across 100 contacts and 70% across 300 contacts. What is combined FCR using these denominators?",
+    "options": [
+      "75%",
+      "80%",
+      "85%",
+      "72%"
+    ],
+    "answer": "75%",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "There are 90 + 210 = 300 first-contact resolutions out of 400 contacts: 75%."
+  },
+  {
+    "question": "A queue misses its answer target mainly between 12 and 2 pm. What analysis best supports a staffing decision?",
+    "options": [
+      "Compare interval-level demand, staffing, handling time and queue performance",
+      "Compare only monthly call totals",
+      "Rank agents by total closures",
+      "Review customer comments without time data"
+    ],
+    "answer": "Compare interval-level demand, staffing, handling time and queue performance",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Interval-level analysis helps distinguish demand peaks, capacity and handling issues."
+  },
+  {
+    "question": "A business owner requests an extra mandatory field, but agents say it delays emergency tickets. What should a BA do?",
+    "options": [
+      "Assess the need and impact with both groups, then agree testable requirements",
+      "Implement it immediately for every ticket",
+      "Reject the request based on agent opinion",
+      "Let developers choose the business rule"
+    ],
+    "answer": "Assess the need and impact with both groups, then agree testable requirements",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Requirements should balance stakeholder needs, constraints and operational risk."
+  },
+  {
+    "question": "A new routing rule passes normal tests but misroutes VIP incidents. What is the best release decision?",
+    "options": [
+      "Assess severity and risk with owners; seek authorised resolution or acceptance before release",
+      "Release because most tests passed",
+      "Remove the VIP test from the test plan",
+      "Assume the defect will disappear in production"
+    ],
+    "answer": "Assess severity and risk with owners; seek authorised resolution or acceptance before release",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "A significant failed scenario requires risk-based disposition and appropriate approval."
+  },
+  {
+    "question": "A major outage is reported while the cause is unknown and management requests an ETA. What is the best update?",
+    "options": [
+      "State known impact, actions, uncertainty and next update time",
+      "Provide an optimistic ETA without evidence",
+      "Delay all communication until the root cause is found",
+      "Send raw logs without a summary"
+    ],
+    "answer": "State known impact, actions, uncertainty and next update time",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Clear facts, uncertainty and a predictable update cadence support stakeholder confidence."
+  },
+  {
+    "question": "Audits show analysts skip a required verification step. What is the strongest first improvement action?",
+    "options": [
+      "Investigate why, assess risk and address barriers with the process owner",
+      "Discipline all analysts immediately",
+      "Delete the requirement without approval",
+      "Publish the same procedure without investigating"
+    ],
+    "answer": "Investigate why, assess risk and address barriers with the process owner",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Process noncompliance may reflect training, tooling or workflow problems; investigate before selecting a remedy."
+  },
+  {
+    "question": "An SLA report differs from the ServiceNow dashboard. Both claim to cover November. What should you reconcile?",
+    "options": [
+      "Date fields, time zones, filters, eligibility and data extraction times",
+      "Only chart colours and labels",
+      "Only analyst names",
+      "Only the number of dashboard widgets"
+    ],
+    "answer": "Date fields, time zones, filters, eligibility and data extraction times",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Different populations and time boundaries can produce different results."
+  },
+  {
+    "question": "A process has three approvals, one of which rarely changes decisions but causes delays. What should you do?",
+    "options": [
+      "Assess its control purpose and risks before proposing a controlled change",
+      "Remove it immediately",
+      "Add another approval to compensate",
+      "Measure only the fastest cases"
+    ],
+    "answer": "Assess its control purpose and risks before proposing a controlled change",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "A slow control may still mitigate a significant risk; evaluate before redesigning it."
+  },
+  {
+    "question": "A new password reset procedure reduces handling time. Which evidence best demonstrates sustainable improvement?",
+    "options": [
+      "Compare baseline and post-change time, quality, security compliance and repeat contacts",
+      "Measure one successful call only",
+      "Ask the author whether it works",
+      "Report the fastest agent's result"
+    ],
+    "answer": "Compare baseline and post-change time, quality, security compliance and repeat contacts",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Balanced pre/post measures help establish improvement without hiding quality or control regressions."
+  },
+  {
+    "question": "An incident recurs weekly despite successful workarounds. What is the most appropriate follow-up?",
+    "options": [
+      "Link the incidents to a problem record and assess investigation priority",
+      "Increase all incident priorities regardless of impact",
+      "Create a change without assessing cause or risk",
+      "Stop recording incidents after the first occurrence"
+    ],
+    "answer": "Link the incidents to a problem record and assess investigation priority",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "A problem record supports investigation and prevention while incidents continue to be managed."
+  },
+  {
+    "question": "A monthly report contains duplicate records from a join between incidents and SLA tasks. What is the best correction?",
+    "options": [
+      "Define the metric grain and aggregate or deduplicate using the correct keys",
+      "Delete every incident with multiple SLA tasks",
+      "Average all duplicated rows",
+      "Change the report date range"
+    ],
+    "answer": "Define the metric grain and aggregate or deduplicate using the correct keys",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Counting at the correct grain avoids double-counting legitimate one-to-many relationships."
+  },
+  {
+    "question": "A proposed TO-BE workflow saves time but lacks a named process owner. What should happen before adoption?",
+    "options": [
+      "Agree ownership, controls, measures and maintenance responsibilities",
+      "Deploy it and decide ownership later",
+      "Make every analyst individually accountable for the whole process",
+      "Remove the need for documentation"
+    ],
+    "answer": "Agree ownership, controls, measures and maintenance responsibilities",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "A sustainable process needs clear accountability and ongoing governance."
+  },
+  {
+    "question": "The dashboard shows ticket closures increased 20%, but reopened tickets increased 50%. What should the report recommend?",
+    "options": [
+      "Investigate resolution quality and reopen drivers before concluding performance improved",
+      "Reward closure speed alone",
+      "Stop counting reopened tickets",
+      "Conclude that staffing must be reduced"
+    ],
+    "answer": "Investigate resolution quality and reopen drivers before concluding performance improved",
+    "difficulty": "Hard",
+    "category": "Incident Management",
+    "explanation": "Closure volume alone does not demonstrate effective resolution; reopens may indicate quality issues."
+  }
+]

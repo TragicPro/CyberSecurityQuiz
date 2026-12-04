@@ -1,0 +1,197 @@
+[
+  {
+    "question": "Of 200 offered calls, 20 are abandoned before answer. If all offered calls count, what is the abandonment rate?",
+    "options": [
+      "10%",
+      "20%",
+      "5%",
+      "90%"
+    ],
+    "answer": "10%",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "20 divided by 200, multiplied by 100, equals 10%."
+  },
+  {
+    "question": "Of 400 incidents eligible for an SLA measure, 380 meet it. What is compliance?",
+    "options": [
+      "95%",
+      "90%",
+      "20%",
+      "98%"
+    ],
+    "answer": "95%",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "380 divided by 400, multiplied by 100, equals 95%."
+  },
+  {
+    "question": "A team begins with 80 open tickets, receives 120 and closes 100. With no other changes, what is its closing backlog?",
+    "options": [
+      "100",
+      "80",
+      "120",
+      "200"
+    ],
+    "answer": "100",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Opening backlog plus incoming tickets minus closures: 80 + 120 - 100 = 100."
+  },
+  {
+    "question": "Which two factors commonly determine incident priority?",
+    "options": [
+      "Impact and urgency",
+      "Age and ticket number",
+      "Team size and shift length",
+      "Category and contact channel"
+    ],
+    "answer": "Impact and urgency",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Impact reflects business effect; urgency reflects how quickly action is needed."
+  },
+  {
+    "question": "A service is unavailable. A workaround restores access, but the cause remains unknown. What should happen?",
+    "options": [
+      "Record restoration and pursue cause via problem management as appropriate",
+      "Keep the incident open until every cause is known",
+      "Close all related problems automatically",
+      "Treat the workaround as proof of root cause"
+    ],
+    "answer": "Record restoration and pursue cause via problem management as appropriate",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Restoration and permanent cause investigation are distinct activities."
+  },
+  {
+    "question": "What should a BA establish before designing a replacement workflow?",
+    "options": [
+      "Current process, stakeholder needs and constraints",
+      "The final screen layout",
+      "The final implementation date only",
+      "The completed UAT sign-off"
+    ],
+    "answer": "Current process, stakeholder needs and constraints",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Understanding the current state and needs reduces the risk of solving the wrong problem."
+  },
+  {
+    "question": "Which is the clearest acceptance criterion for a ticket form?",
+    "options": [
+      "Submission is blocked when the mandatory impact field is empty",
+      "The form should look modern",
+      "The form should be user-friendly",
+      "The form should be improved"
+    ],
+    "answer": "Submission is blocked when the mandatory impact field is empty",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "A measurable condition gives testers a clear pass or fail outcome."
+  },
+  {
+    "question": "A report shows a sudden spike in incidents after a category mapping change. What should you check first?",
+    "options": [
+      "Whether reporting definitions and mappings are comparable",
+      "Whether every analyst should be retrained",
+      "Whether the SLA target should be reduced",
+      "Whether the spike can be omitted"
+    ],
+    "answer": "Whether reporting definitions and mappings are comparable",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "A change in classification may create an artificial trend; validate the data before interpreting it."
+  },
+  {
+    "question": "In RACI, what does Accountable mean?",
+    "options": [
+      "Owns the outcome and ultimate accountability",
+      "Performs every task personally",
+      "Receives updates only",
+      "Supplies advice only"
+    ],
+    "answer": "Owns the outcome and ultimate accountability",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Accountability is ownership of the outcome; responsibility is doing the work."
+  },
+  {
+    "question": "Which is the most useful evidence in a UAT defect report?",
+    "options": [
+      "Steps, expected result, actual result and relevant evidence",
+      "A screenshot with no context",
+      "The tester's name and a priority alone",
+      "A description of the desired release date"
+    ],
+    "answer": "Steps, expected result, actual result and relevant evidence",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Reproduction steps and expected versus actual results help triage and resolve defects."
+  },
+  {
+    "question": "Average handling time falls while repeat contacts rise. What is the best next step?",
+    "options": [
+      "Review FCR, quality and repeat-contact data together",
+      "Declare the lower handling time a success",
+      "Increase the handling time target immediately",
+      "Exclude repeated contacts from all reports"
+    ],
+    "answer": "Review FCR, quality and repeat-contact data together",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "A single efficiency metric can conceal declining resolution quality."
+  },
+  {
+    "question": "What should an SOP include to support controlled maintenance?",
+    "options": [
+      "Owner, version, review date and approved procedure",
+      "Only a screenshot of the current tool",
+      "A list of analyst names",
+      "Only the publication date"
+    ],
+    "answer": "Owner, version, review date and approved procedure",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Document ownership and version control help keep procedures accurate and traceable."
+  },
+  {
+    "question": "Which metric describes the average wait before an answered call is picked up?",
+    "options": [
+      "Average Speed of Answer",
+      "Average Handling Time",
+      "First Contact Resolution",
+      "Customer Satisfaction"
+    ],
+    "answer": "Average Speed of Answer",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "ASA measures the wait for answered calls according to the reporting definition."
+  },
+  {
+    "question": "Which action is a functional escalation?",
+    "options": [
+      "Route an incident to a team with specialist technical skills",
+      "Notify senior management about a missed target",
+      "Lower the ticket priority without review",
+      "Ask the user to submit a new request"
+    ],
+    "answer": "Route an incident to a team with specialist technical skills",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "Functional escalation transfers work to the expertise needed to resolve it."
+  },
+  {
+    "question": "What is the purpose of a post-incident review?",
+    "options": [
+      "Identify lessons, causes where known and improvement actions",
+      "Assign blame to the first responder",
+      "Replace all incident records",
+      "Change every SLA automatically"
+    ],
+    "answer": "Identify lessons, causes where known and improvement actions",
+    "difficulty": "Medium",
+    "category": "Incident Management",
+    "explanation": "A review learns from the event and assigns follow-up actions."
+  }
+]
