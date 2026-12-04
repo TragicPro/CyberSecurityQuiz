@@ -1,0 +1,197 @@
+[
+  {
+    "question": "What does ITSM stand for?",
+    "options": [
+      "IT Service Management",
+      "IT System Monitoring",
+      "Incident Technical Service Management",
+      "Integrated Technology Support Model"
+    ],
+    "answer": "IT Service Management",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "ITSM covers the management and delivery of IT services."
+  },
+  {
+    "question": "What is the primary objective of incident management?",
+    "options": [
+      "Restore normal service as quickly as practical",
+      "Identify every underlying cause before restoring service",
+      "Approve all infrastructure changes",
+      "Develop new business requirements"
+    ],
+    "answer": "Restore normal service as quickly as practical",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Incident management prioritises service restoration and minimising business impact."
+  },
+  {
+    "question": "What is a problem in ITSM?",
+    "options": [
+      "A cause or potential cause of one or more incidents",
+      "Any request for a standard service",
+      "An approved software release",
+      "A customer satisfaction score"
+    ],
+    "answer": "A cause or potential cause of one or more incidents",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Problem management investigates causes and helps prevent recurrence."
+  },
+  {
+    "question": "What does SLA stand for?",
+    "options": [
+      "Service Level Agreement",
+      "Service Log Analysis",
+      "System Lifecycle Assessment",
+      "Support Liaison Arrangement"
+    ],
+    "answer": "Service Level Agreement",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "An SLA defines agreed service expectations and targets."
+  },
+  {
+    "question": "What does KPI stand for?",
+    "options": [
+      "Key Performance Indicator",
+      "Known Problem Identifier",
+      "Knowledge Process Index",
+      "Key Priority Incident"
+    ],
+    "answer": "Key Performance Indicator",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "A KPI measures performance against an objective."
+  },
+  {
+    "question": "What does FCR measure?",
+    "options": [
+      "First Contact Resolution",
+      "Failed Change Rate",
+      "Final Call Review",
+      "First Case Reassignment"
+    ],
+    "answer": "First Contact Resolution",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "FCR measures resolution during the initial contact under the agreed definition."
+  },
+  {
+    "question": "What does AHT typically include in call management?",
+    "options": [
+      "Talk time, hold time and after-call work",
+      "Only queue waiting time",
+      "Only after-call work",
+      "Total time a ticket remains open"
+    ],
+    "answer": "Talk time, hold time and after-call work",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Average handling time covers time spent handling a contact, including related wrap-up."
+  },
+  {
+    "question": "What is call abandonment?",
+    "options": [
+      "A caller disconnects before an agent answers",
+      "An agent transfers a call",
+      "An agent closes a ticket",
+      "A caller requests an escalation"
+    ],
+    "answer": "A caller disconnects before an agent answers",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Abandonment tracks callers leaving the queue before being answered."
+  },
+  {
+    "question": "What is an AS-IS process?",
+    "options": [
+      "The current way a process operates",
+      "The proposed future workflow",
+      "The approved test results",
+      "The target service level"
+    ],
+    "answer": "The current way a process operates",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "AS-IS describes the existing process before changes."
+  },
+  {
+    "question": "What is gap analysis?",
+    "options": [
+      "Comparing the current and desired states",
+      "Counting closed incidents only",
+      "Assigning all tickets to one team",
+      "Recording calls for quality monitoring"
+    ],
+    "answer": "Comparing the current and desired states",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Gap analysis identifies what must change to reach a desired state."
+  },
+  {
+    "question": "What does UAT stand for?",
+    "options": [
+      "User Acceptance Testing",
+      "Unified Access Tracking",
+      "User Authentication Transfer",
+      "Urgent Action Testing"
+    ],
+    "answer": "User Acceptance Testing",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "UAT confirms that a solution meets business and user requirements."
+  },
+  {
+    "question": "What does SOP stand for?",
+    "options": [
+      "Standard Operating Procedure",
+      "Service Ownership Plan",
+      "System Operations Priority",
+      "Support Optimisation Programme"
+    ],
+    "answer": "Standard Operating Procedure",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "An SOP describes the agreed steps for performing a task."
+  },
+  {
+    "question": "What is regression testing?",
+    "options": [
+      "Checking existing functionality still works after a change",
+      "Checking only a new feature",
+      "Measuring call abandonment",
+      "Approving a process owner"
+    ],
+    "answer": "Checking existing functionality still works after a change",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Regression testing helps detect unintended effects of changes."
+  },
+  {
+    "question": "What does RCA stand for?",
+    "options": [
+      "Root Cause Analysis",
+      "Response Call Assessment",
+      "Risk Control Agreement",
+      "Resolution Case Audit"
+    ],
+    "answer": "Root Cause Analysis",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "RCA investigates underlying causes, rather than just symptoms."
+  },
+  {
+    "question": "What is a ticket backlog?",
+    "options": [
+      "Work that remains unresolved",
+      "Tickets closed during the month",
+      "Calls answered during a shift",
+      "A list of approved changes"
+    ],
+    "answer": "Work that remains unresolved",
+    "difficulty": "Easy",
+    "category": "Incident Management",
+    "explanation": "Backlog represents outstanding work at a specified point in time."
+  }
+]

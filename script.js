@@ -18,6 +18,7 @@
     let answerLog = []; // Track all user responses
     let startTime;
     let correctCount = 0;
+    let timedQuiz = true;
     let selectedAnswer = null; // Track selected answer
 
     // === Initialize Timer Display ===
@@ -75,6 +76,7 @@
 
         const category = document.getElementById('category').value.replace(/ /g, '_');
         const difficulty = document.getElementById('difficulty').value;
+        timedQuiz = document.getElementById('quiz-timer').value === 'timed';
 
         resultContainer.innerHTML = '';
         quizContainer.innerHTML = '';
@@ -191,6 +193,9 @@
     }
 
     function startTimer() {
+        clearInterval(quizTimer);
+        if (timerDisplay) timerDisplay.style.display = timedQuiz ? "" : "none";
+        if (!timedQuiz) return;
         timeRemaining = 30; // Reset timer
         updateProgressBar();
 
@@ -276,6 +281,7 @@
         answerLog.push({
             question: currentQuestion.question,
             correctAnswer: currentQuestion.answer,
+            explanation: currentQuestion.explanation || "",
             userAnswer: userAnswer,
             isCorrect: isCorrect,
         });
@@ -467,6 +473,7 @@
                 <strong>${index + 1}. Q:</strong> ${log.question}<br>
                 <strong>Your Answer:</strong> ${log.userAnswer}<br>
                 <strong>Correct Answer:</strong> ${log.correctAnswer}<br>
+                ${log.explanation ? `<strong>Explanation:</strong> ${log.explanation}<br>` : ""}
                 <strong>Status:</strong> <span class="${log.isCorrect ? 'correct' : 'incorrect'}">
                     ${log.isCorrect ? 'Correct ✅' : 'Incorrect ❌'}
                 </span>

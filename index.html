@@ -28,6 +28,7 @@
                 <option value="Cybersecurity">CYBERSECURITY</option>
                 <option value="SecurityPlus">SECURITY+</option>
                 <option value="Networking Basics">NETWORKING</option>
+                <option value="Incident Management">INCIDENT MANAGEMENT &amp; ITSM</option>
             </select>
 
             <!-- Difficulty Dropdown -->
@@ -38,6 +39,11 @@
                 <option value="Hard">HARD</option>
             </select>
 
+            <label for="quiz-timer">Timer:</label>
+            <select id="quiz-timer">
+                <option value="timed">30 SECONDS</option>
+                <option value="untimed">UNTIMED STUDY</option>
+            </select>
             <button id="start-quiz">Start Quiz</button>
         </section>
 
@@ -60,13 +66,16 @@
 
     <footer>
         <div id="version-info">
-            <p>Version: 1.4.0 (220125)</p>
+            <p>Version: 1.5.0 (ITSM pilot)</p>
             <button id="view-changelog">View Changelog</button>
         </div>
 
         <div id="changelog" style="display: none;">
             <h3>Changelog</h3>
             <ul>
+                <li>
+                    <b>Version 1.5.0</b> - ITSM pilot: 45 questions, untimed practice and answer explanations.
+                </li>
                 <li>
                     <b>Version 1.4.0</b> - Major Update
                     <ul>
