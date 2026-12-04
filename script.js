@@ -1,4 +1,4 @@
-// Cybersecurity Quiz v1.6.0 - Wizard Edition
+// Cybersecurity Quiz v1.6.1 - Wizard Edition
 function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=false) {
     const byId=id=>doc.getElementById(id);
     const storageKey="quiz-learning-v1";
@@ -22,7 +22,13 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
     }
     function selectQuestions(bank,category,difficulty,mode,count){
         const pool=mode==="revision"?bank.filter(q=>progress.questions[keyFor(category,difficulty,q)]?.lastCorrect===false):bank;
-        return shuffle(pool).slice(0,count);
+        const unique=[...new Map(pool.map(q=>[q.question.toLowerCase().replace(/[^a-z0-9]/g,""),q])).values()];
+        if(mode==="revision")return shuffle(unique).slice(0,count);
+        const unseen=unique.filter(q=>!progress.questions[keyFor(category,difficulty,q)]);
+        const seen=unique.filter(q=>progress.questions[keyFor(category,difficulty,q)]);
+        // Prioritize fresh material; when exhausted, prioritize least-practiced questions.
+        const practice=q=>progress.questions[keyFor(category,difficulty,q)]?.attempts||0;
+        return [...shuffle(unseen),...shuffle(seen).sort((a,b)=>practice(a)-practice(b))].slice(0,count);
     }
     function record(category,difficulty,q,correct){
         const k=keyFor(category,difficulty,q),p=progress.questions[k]||{category,difficulty,attempts:0,correct:0};
@@ -58,7 +64,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
     async function loadBank(cat,diff,token){
         const prefix=cat.replace(/ /g,"_"),bank=[];
         for(let part=1;part<=100;part++){
-            const response=await get(`./questions/${prefix}_${diff}_part_${part}.json?v=1.6.0`);
+            const response=await get(`./questions/${prefix}_${diff}_part_${part}.json?v=1.6.1`);
             if(token!==run)return [];
             if(response.status===404){
                 if(cat==="Incident Management"&&part<=2)throw Error("ITSM question file is missing. Refresh and try again.");
@@ -69,7 +75,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
             if(!Array.isArray(data)||data.some(q=>typeof q.question!=="string"||!Array.isArray(q.options)||!q.options.some(o=>String(o).trim()===String(q.answer).trim())))throw Error("Invalid question file.");
             bank.push(...data);
         }
-        const distinct=[...new Map(bank.map(q=>[q.question,q])).values()];
+        const distinct=[...new Map(bank.map(q=>[q.question.toLowerCase().replace(/[^a-z0-9]/g,""),q])).values()];
         if(cat==="Incident Management"&&distinct.length!==100)throw Error("ITSM question bank is incomplete. Refresh and try again.");
         return distinct;
     }
