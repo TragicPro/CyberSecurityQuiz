@@ -1,0 +1,1107 @@
+[
+  {
+    "question": "Payroll fails for 20 users just before payments are due. What drives priority?",
+    "options": [
+      "Critical business impact and deadline under the agreed matrix",
+      "Caller count alone",
+      "Wait for more complaints",
+      "Use identical priority for all payroll tickets"
+    ],
+    "answer": "Critical business impact and deadline under the agreed matrix",
+    "explanation": "Small user numbers can mask significant business impact.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Two technical teams disagree over ownership of an outage. What should the coordinator do?",
+    "options": [
+      "Assign evidence-gathering actions, coordinate restoration and escalate ownership if needed",
+      "Wait for agreement before coordinating",
+      "Blame the most recent change owner",
+      "Close the incident and open a problem"
+    ],
+    "answer": "Assign evidence-gathering actions, coordinate restoration and escalate ownership if needed",
+    "explanation": "Parallel investigation and clear ownership enable restoration.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Monitoring shows recovery but users still report failure. What confirms restoration?",
+    "options": [
+      "Representative end-to-end service checks and user validation",
+      "Green monitoring alone",
+      "Vendor ticket closure",
+      "A new incident number"
+    ],
+    "answer": "Representative end-to-end service checks and user validation",
+    "explanation": "Component health does not guarantee service health.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A workaround restores only half the affected sites. What status is appropriate?",
+    "options": [
+      "Partial restoration with remaining impact and actions",
+      "Fully restored",
+      "No progress at all",
+      "Problem only, no active incident"
+    ],
+    "answer": "Partial restoration with remaining impact and actions",
+    "explanation": "Report residual impact and continue restoration efforts.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A timeline contains timestamps from different time zones. What is best?",
+    "options": [
+      "Preserve originals and normalise to a common time zone",
+      "Strip time zone information",
+      "Delete earlier events",
+      "Average timestamps"
+    ],
+    "answer": "Preserve originals and normalise to a common time zone",
+    "explanation": "Normalisation supports accurate reconstruction.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A team requests a risky production restart during an outage. What is appropriate?",
+    "options": [
+      "Evaluate impact, alternatives and required emergency change authority",
+      "Approve automatically due to urgency",
+      "Reject all emergency changes",
+      "Always wait for routine change window"
+    ],
+    "answer": "Evaluate impact, alternatives and required emergency change authority",
+    "explanation": "Urgency does not remove risk and authorisation requirements.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Three teams plan the same restoration action independently. What next?",
+    "options": [
+      "Agree one owner and coordinate dependencies",
+      "Let each perform the change independently",
+      "Remove every action",
+      "Wait for PIR before acting"
+    ],
+    "answer": "Agree one owner and coordinate dependencies",
+    "explanation": "Coordination avoids conflicting interventions.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Service is restored but the cause is unknown. What should the business receive?",
+    "options": [
+      "Confirmed evidence, uncertainty and investigation plan",
+      "A plausible guess as fact",
+      "No update until problem closure",
+      "All analysts' personal details"
+    ],
+    "answer": "Confirmed evidence, uncertainty and investigation plan",
+    "explanation": "Separate facts from hypotheses.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A vendor offers a low-confidence ETA. How should it be conveyed?",
+    "options": [
+      "Attribute estimate, state uncertainty and next update time",
+      "Guarantee it",
+      "Suppress all estimates even when useful",
+      "Round down to inspire confidence"
+    ],
+    "answer": "Attribute estimate, state uncertainty and next update time",
+    "explanation": "Stakeholders need honest planning information.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A PIR finds an alert fired but was not acted on. What is the strongest improvement?",
+    "options": [
+      "Assess alert ownership, routing and response controls, then test changes",
+      "Remind one analyst only",
+      "Delete the alert",
+      "Make every alert P1"
+    ],
+    "answer": "Assess alert ownership, routing and response controls, then test changes",
+    "explanation": "Address the system conditions that allowed the miss.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Resolved incident counts rise after automated closure. What needs checking?",
+    "options": [
+      "Closure rules, statuses and reopen trends",
+      "Chart style",
+      "Only target achievement",
+      "Only staffing count"
+    ],
+    "answer": "Closure rules, statuses and reopen trends",
+    "explanation": "Closure counts may increase without better service.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A few very long incidents distort mean resolution time. What should be added?",
+    "options": [
+      "Median and high percentile with population defined",
+      "Shortest time only",
+      "New chart colour",
+      "Random subset"
+    ],
+    "answer": "Median and high percentile with population defined",
+    "explanation": "Distribution measures reveal typical and tail performance.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA targets change mid-month. What is the sound approach?",
+    "options": [
+      "Apply applicable targets to each eligible record and explain the change",
+      "Apply new target retroactively without disclosure",
+      "Use old targets forever",
+      "Average targets without checking records"
+    ],
+    "answer": "Apply applicable targets to each eligible record and explain the change",
+    "explanation": "Evaluate records according to applicable policy.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Volume uses November creation dates; SLA uses November resolution dates. What matters?",
+    "options": [
+      "Clearly label the separate populations and date bases",
+      "Delete rows to force matching totals",
+      "Use both without definitions",
+      "Change all dates to creation dates"
+    ],
+    "answer": "Clearly label the separate populations and date bases",
+    "explanation": "Different measures may legitimately use different populations.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An automated spreadsheet refresh imports far fewer rows. What before distribution?",
+    "options": [
+      "Reconcile source totals, refresh status and filters",
+      "Publish on schedule regardless",
+      "Invent missing values",
+      "Copy last month silently"
+    ],
+    "answer": "Reconcile source totals, refresh status and filters",
+    "explanation": "Validate completeness before sharing.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A manager wants analysts ranked by closure counts. What should accompany them?",
+    "options": [
+      "Case mix, workload, quality and limitations",
+      "Counts as definitive ranking",
+      "Unrecorded exclusion of complex cases",
+      "Alphabetical ordering only"
+    ],
+    "answer": "Case mix, workload, quality and limitations",
+    "explanation": "Counts do not account for differing work complexity.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Abandonment worsens while ASA improves. How could both be true?",
+    "options": [
+      "Answered calls wait less while more queued callers abandon",
+      "Both metrics are identical",
+      "ASA always includes abandoned calls",
+      "The dashboard must be wrong"
+    ],
+    "answer": "Answered calls wait less while more queued callers abandon",
+    "explanation": "The measures can cover different populations.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A queue introduces callbacks. What affects before-and-after comparisons?",
+    "options": [
+      "Callback counting, eligibility and comparable customer outcomes",
+      "Button colour",
+      "Treat every callback as abandoned regardless of policy",
+      "Assume callbacks mean FCR"
+    ],
+    "answer": "Callback counting, eligibility and comparable customer outcomes",
+    "explanation": "A new contact route changes how queue metrics may be interpreted.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Short abandons are excluded from a service level measure. What must be documented?",
+    "options": [
+      "Threshold, numerator, denominator and exclusions",
+      "Final percentage only",
+      "Agent count only",
+      "Reporting tool name"
+    ],
+    "answer": "Threshold, numerator, denominator and exclusions",
+    "explanation": "Reproducible metrics need explicit definitions.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Daily staffing hours meet plan but queues fail during peaks. What is the likely gap?",
+    "options": [
+      "Staffing is misaligned with interval-level demand",
+      "Daily totals always guarantee adequate cover",
+      "Ticket categories must be wrong",
+      "The reporting period is too short"
+    ],
+    "answer": "Staffing is misaligned with interval-level demand",
+    "explanation": "Daily totals hide when capacity is needed.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "High occupancy accompanies declining quality. What should be investigated?",
+    "options": [
+      "Sustained workload, staffing, recovery time and quality",
+      "How to maximise occupancy further",
+      "How to shorten all calls regardless of outcome",
+      "How to remove quality audits"
+    ],
+    "answer": "Sustained workload, staffing, recovery time and quality",
+    "explanation": "Capacity and quality must be considered together.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Self-service reduces calls but increases total contacts. What should be measured?",
+    "options": [
+      "Cross-channel unique demand, repeat contacts, resolution and satisfaction",
+      "Calls alone",
+      "Portal visits as proof of success",
+      "New articles only"
+    ],
+    "answer": "Cross-channel unique demand, repeat contacts, resolution and satisfaction",
+    "explanation": "Channel shifts may hide unresolved demand.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Business requests automated account unlocks. What should be established first?",
+    "options": [
+      "Outcome, identity controls, exceptions and current performance",
+      "Programming language only",
+      "A release date before discovery",
+      "How to bypass every verification"
+    ],
+    "answer": "Outcome, identity controls, exceptions and current performance",
+    "explanation": "Automation must preserve controls and address needs.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A stakeholder demands real-time reporting without justification. What is best to ask?",
+    "options": [
+      "Which decision needs which maximum acceptable data delay?",
+      "Which colour should the dashboard be?",
+      "Can it refresh every second regardless of cost?",
+      "Should all old reports be deleted?"
+    ],
+    "answer": "Which decision needs which maximum acceptable data delay?",
+    "explanation": "Clarify the decision and latency need.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "BA interviews managers but not frontline staff. What risk arises?",
+    "options": [
+      "Missing practical constraints and exception cases",
+      "Managers provide no useful evidence",
+      "The map is automatically accurate",
+      "UAT becomes unnecessary"
+    ],
+    "answer": "Missing practical constraints and exception cases",
+    "explanation": "Representative input reveals the real workflow.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A requirement says the process must be faster. How to refine it?",
+    "options": [
+      "Agree baseline, target, population and operating conditions",
+      "Require every task to finish immediately",
+      "Define success after release",
+      "Choose a preferred UI"
+    ],
+    "answer": "Agree baseline, target, population and operating conditions",
+    "explanation": "Measurable criteria enable acceptance testing.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Speed and stronger identity verification are competing goals. What should the BA do?",
+    "options": [
+      "Evaluate options and agree risk-informed trade-offs with authorised owners",
+      "Remove verification",
+      "Ignore speed entirely",
+      "Let the loudest stakeholder decide"
+    ],
+    "answer": "Evaluate options and agree risk-informed trade-offs with authorised owners",
+    "explanation": "Trade-offs should be explicit and approved.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Observed AS-IS differs from official policy. What should be documented?",
+    "options": [
+      "Actual practice and policy separately, with gap and risks validated",
+      "Rewrite observations to match policy",
+      "Treat all deviations as approved",
+      "Discard policy"
+    ],
+    "answer": "Actual practice and policy separately, with gap and risks validated",
+    "explanation": "Distinguish current reality from intended controls.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A new reporting request duplicates an existing dashboard. What is best?",
+    "options": [
+      "Confirm need and assess reuse",
+      "Build a duplicate automatically",
+      "Reject without discussion",
+      "Disable existing dashboard"
+    ],
+    "answer": "Confirm need and assess reuse",
+    "explanation": "Reuse may satisfy the requirement economically.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A requirement changes after tests are written. What needs updating?",
+    "options": [
+      "Traceability, affected requirements, tests and approvals",
+      "Only project title",
+      "Only execution date",
+      "Meeting attendees"
+    ],
+    "answer": "Traceability, affected requirements, tests and approvals",
+    "explanation": "Change control keeps artefacts aligned.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A workflow has no start trigger or end condition. What is the main flaw?",
+    "options": [
+      "Unclear scope and completion",
+      "It cannot have an owner",
+      "Every task needs automation",
+      "Swimlanes are forbidden"
+    ],
+    "answer": "Unclear scope and completion",
+    "explanation": "Clear boundaries define the process.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A correct SOP still allows a prohibited action in the tool. What improvement is strongest?",
+    "options": [
+      "Assess preventive technical controls alongside guidance",
+      "Add bold text only",
+      "Remove the restriction",
+      "Assume compliance because SOP exists"
+    ],
+    "answer": "Assess preventive technical controls alongside guidance",
+    "explanation": "System controls may reduce dependence on manual behaviour.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Regions have different mandatory controls. What should documentation contain?",
+    "options": [
+      "Common process and approved regional variations with owners",
+      "One unofficial version for everyone",
+      "No regional guidance",
+      "Unowned contradictory copies"
+    ],
+    "answer": "Common process and approved regional variations with owners",
+    "explanation": "Controlled variations maintain consistency and local compliance.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An SOP omits required access approval. What should be added?",
+    "options": [
+      "Prerequisites, authorised access route and exceptions",
+      "Credential sharing instructions",
+      "Removal of access restrictions",
+      "Deletion of the restricted step"
+    ],
+    "answer": "Prerequisites, authorised access route and exceptions",
+    "explanation": "Document dependencies and legitimate access paths.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Training and process documents contradict each other. What next?",
+    "options": [
+      "Reconcile with owner, approve updates and communicate authoritative version",
+      "Let staff choose",
+      "Delete training record without review",
+      "Assume latest file is correct"
+    ],
+    "answer": "Reconcile with owner, approve updates and communicate authoritative version",
+    "explanation": "Governed alignment avoids inconsistent instructions.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Tests cover happy paths but not permissions or failures. What is missing?",
+    "options": [
+      "Risk-based negative, exception and access-control coverage",
+      "Duplicate happy-path tests",
+      "A prettier template",
+      "Fewer expected results"
+    ],
+    "answer": "Risk-based negative, exception and access-control coverage",
+    "explanation": "Important failure modes need testing.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A tester manually fixes data the system should calculate. How should the test be recorded?",
+    "options": [
+      "Record unmet expected behaviour as defect or agreed deviation",
+      "Pass because final value is right",
+      "Silently remove requirement",
+      "Ignore intervention"
+    ],
+    "answer": "Record unmet expected behaviour as defect or agreed deviation",
+    "explanation": "Manual correction does not prove required behaviour.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A minor visual defect is urgent for a client; a severe defect is rare. What should triage distinguish?",
+    "options": [
+      "Severity from business urgency and release priority",
+      "Treat severity and priority as identical",
+      "Fix only most visible issue",
+      "Fix only least severe defects"
+    ],
+    "answer": "Severity from business urgency and release priority",
+    "explanation": "Severity describes impact while priority also considers urgency.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "All executed tests pass but a critical requirement has no linked tests. What next?",
+    "options": [
+      "Close coverage gap before claiming readiness",
+      "Declare readiness based on pass rate",
+      "Remove untested requirement",
+      "Add duplicate tests"
+    ],
+    "answer": "Close coverage gap before claiming readiness",
+    "explanation": "Pass rates cannot compensate for missing coverage.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test environment contains unnecessary personal data. What is appropriate?",
+    "options": [
+      "Use approved masked or synthetic data and access controls",
+      "Copy it to personal storage",
+      "Grant every tester unrestricted access",
+      "Assume nonproduction has no privacy rules"
+    ],
+    "answer": "Use approved masked or synthetic data and access controls",
+    "explanation": "Test data must be minimised and protected.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A defect occurs only under one configuration. What evidence matters?",
+    "options": [
+      "Environment, configuration, steps, expected and actual results",
+      "Screenshot only",
+      "Opinion only",
+      "Release number only"
+    ],
+    "answer": "Environment, configuration, steps, expected and actual results",
+    "explanation": "Reproducible context enables investigation.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An urgent release cannot finish all low-risk regression tests. What is best?",
+    "options": [
+      "Document gaps, assess residual risk and obtain authorised decision",
+      "Mark unexecuted tests as passed",
+      "Skip recording decision",
+      "Ask any analyst to approve"
+    ],
+    "answer": "Document gaps, assess residual risk and obtain authorised decision",
+    "explanation": "Acceptance should reflect actual testing and residual risk.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A failed test has an incorrect expected result. What next?",
+    "options": [
+      "Validate intended requirement and correct controlled test case",
+      "Mark pass without evidence",
+      "Always classify product as defective",
+      "Delete all related tests"
+    ],
+    "answer": "Validate intended requirement and correct controlled test case",
+    "explanation": "Test artefacts require validation too.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Compliance remains low after training. What should be investigated?",
+    "options": [
+      "Actual workflow, access, incentives and control clarity",
+      "Repeat identical training forever",
+      "Assume unwillingness",
+      "Remove audit requirement"
+    ],
+    "answer": "Actual workflow, access, incentives and control clarity",
+    "explanation": "Structural barriers may cause deviations.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An audit samples only top-performing analysts. What risk arises?",
+    "options": [
+      "Selection bias may overstate compliance",
+      "Sample size alone guarantees representativeness",
+      "Results automatically apply to everyone",
+      "Correct checklist eliminates bias"
+    ],
+    "answer": "Selection bias may overstate compliance",
+    "explanation": "Sampling must represent the intended population.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A corrective action is closed because an email was sent. How to verify effectiveness?",
+    "options": [
+      "Repeat relevant measurement or audit after implementation",
+      "Count email recipients",
+      "Close related risks automatically",
+      "Assume behaviour changed"
+    ],
+    "answer": "Repeat relevant measurement or audit after implementation",
+    "explanation": "Activity completion is not proof of effectiveness.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An improvement saves time but increases security exceptions. What next?",
+    "options": [
+      "Review benefits and control impact with owners before scaling",
+      "Scale immediately",
+      "Exclude exceptions from analysis",
+      "Stop measuring savings permanently"
+    ],
+    "answer": "Review benefits and control impact with owners before scaling",
+    "explanation": "Balance efficiency with risk.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Ten improvement proposals compete for limited capacity. How to prioritise?",
+    "options": [
+      "Compare value, risk, effort, dependencies and strategic fit",
+      "Choose oldest only",
+      "Choose shortest title",
+      "Choose randomly"
+    ],
+    "answer": "Compare value, risk, effort, dependencies and strategic fit",
+    "explanation": "Transparent criteria align resources with outcomes.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Manual reporting transformations vary each month. What improves reliability?",
+    "options": [
+      "Repeatable documented transformations with validation and ownership",
+      "Keep steps in one person's memory",
+      "Avoid documenting formulas",
+      "Use different definitions per audience"
+    ],
+    "answer": "Repeatable documented transformations with validation and ownership",
+    "explanation": "Repeatability improves reproducibility.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An action owner leaves. What should governance ensure?",
+    "options": [
+      "Reassignment, confirmed deadlines and traceability",
+      "Mark action complete",
+      "Delete history",
+      "Leave owner blank indefinitely"
+    ],
+    "answer": "Reassignment, confirmed deadlines and traceability",
+    "explanation": "Accountability should survive staffing changes.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Teams resolve similar incidents with different workarounds. What should problem management do?",
+    "options": [
+      "Compare evidence and risks to identify sustainable treatment",
+      "Mandate fastest workaround untested",
+      "Close every problem",
+      "Assume all causes are identical"
+    ],
+    "answer": "Compare evidence and risks to identify sustainable treatment",
+    "explanation": "Workarounds do not establish root cause.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Investigation is expensive but a recurring incident has a cheap workaround. How prioritise?",
+    "options": [
+      "Compare cumulative impact, risk, cost and benefit",
+      "Treat every problem equally",
+      "Ignore recurrence forever",
+      "Escalate only because workaround exists"
+    ],
+    "answer": "Compare cumulative impact, risk, cost and benefit",
+    "explanation": "Problem work is risk and value based.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An update describes a hypothesis as confirmed root cause. What should change?",
+    "options": [
+      "Label it a hypothesis and identify evidence needed",
+      "Remove all technical context",
+      "Publish because source is senior",
+      "Invent precise confidence percentage"
+    ],
+    "answer": "Label it a hypothesis and identify evidence needed",
+    "explanation": "Clear evidence status prevents misinformation.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A KPI improves after excluding a large queue. What should be reported?",
+    "options": [
+      "Scope change and like-for-like comparison where possible",
+      "Improvement with no caveat",
+      "Hide excluded queue",
+      "Treat missing values as perfect service"
+    ],
+    "answer": "Scope change and like-for-like comparison where possible",
+    "explanation": "Changed scope can distort comparisons.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A knowledge article suggests bypassing a mandatory approval. What next?",
+    "options": [
+      "Reject or revise through authorised process and control owner",
+      "Publish for senior analysts only",
+      "Bypass for senior users",
+      "Hide approval step"
+    ],
+    "answer": "Reject or revise through authorised process and control owner",
+    "explanation": "Guidance must reflect authorised controls.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Queue A resolves 90% of 100 eligible contacts first time; queue B resolves 70% of 300. What is combined FCR?",
+    "options": [
+      "75%",
+      "80%",
+      "90%",
+      "70%"
+    ],
+    "answer": "75%",
+    "explanation": "(100 × 90 + 300 × 70) / 400 = 75%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A 95% SLA target applies to 200 eligible tickets; 174 meet it. How many more must meet it, with denominator fixed?",
+    "options": [
+      "16",
+      "26",
+      "190",
+      "21"
+    ],
+    "answer": "16",
+    "explanation": "Required 190; shortfall 190 - 174 = 16.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 500 offered calls, 80 abandon, including 20 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "options": [
+      "12.5%",
+      "16%",
+      "12%",
+      "16.67%"
+    ],
+    "answer": "12.5%",
+    "explanation": "(80 - 20) / (500 - 20) × 100 = 12.5%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "10 agents each have 8 paid hours. Shrinkage is 20% of paid hours. What is total contact-available staffing time?",
+    "options": [
+      "64 h",
+      "80 h",
+      "16 h",
+      "56 h"
+    ],
+    "answer": "64 h",
+    "explanation": "10 × 8 × (1 - 20/100) = 64 hours.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test plan has 100 cases: 10 blocked, 20 not run, 5 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "options": [
+      "92.86%",
+      "65%",
+      "70%",
+      "7.14%"
+    ],
+    "answer": "92.86%",
+    "explanation": "65 / 70 × 100 = 92.86%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA compliance rises from 80% to 90%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "options": [
+      "12.5%",
+      "10%",
+      "80%",
+      "90%"
+    ],
+    "answer": "12.5%",
+    "explanation": "(90 - 80) / 80 × 100 = 12.5%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Queue A resolves 85% of 200 eligible contacts first time; queue B resolves 65% of 600. What is combined FCR?",
+    "options": [
+      "70%",
+      "75%",
+      "85%",
+      "65%"
+    ],
+    "answer": "70%",
+    "explanation": "(200 × 85 + 600 × 65) / 800 = 70%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A 90% SLA target applies to 400 eligible tickets; 350 meet it. How many more must meet it, with denominator fixed?",
+    "options": [
+      "10",
+      "50",
+      "360",
+      "15"
+    ],
+    "answer": "10",
+    "explanation": "Required 360; shortfall 360 - 350 = 10.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 600 offered calls, 90 abandon, including 40 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "options": [
+      "8.93%",
+      "15%",
+      "8.33%",
+      "16.07%"
+    ],
+    "answer": "8.93%",
+    "explanation": "(90 - 40) / (600 - 40) × 100 = 8.93%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "12 agents each have 8 paid hours. Shrinkage is 25% of paid hours. What is total contact-available staffing time?",
+    "options": [
+      "72 h",
+      "96 h",
+      "24 h",
+      "64 h"
+    ],
+    "answer": "72 h",
+    "explanation": "12 × 8 × (1 - 25/100) = 72 hours.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test plan has 120 cases: 15 blocked, 25 not run, 8 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "options": [
+      "90%",
+      "60%",
+      "66.67%",
+      "10%"
+    ],
+    "answer": "90%",
+    "explanation": "72 / 80 × 100 = 90%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA compliance rises from 75% to 85%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "options": [
+      "13.33%",
+      "10%",
+      "75%",
+      "85%"
+    ],
+    "answer": "13.33%",
+    "explanation": "(85 - 75) / 75 × 100 = 13.33%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Queue A resolves 80% of 300 eligible contacts first time; queue B resolves 60% of 900. What is combined FCR?",
+    "options": [
+      "65%",
+      "70%",
+      "80%",
+      "60%"
+    ],
+    "answer": "65%",
+    "explanation": "(300 × 80 + 900 × 60) / 1200 = 65%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A 95% SLA target applies to 600 eligible tickets; 540 meet it. How many more must meet it, with denominator fixed?",
+    "options": [
+      "30",
+      "60",
+      "570",
+      "35"
+    ],
+    "answer": "30",
+    "explanation": "Required 570; shortfall 570 - 540 = 30.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 800 offered calls, 120 abandon, including 50 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "options": [
+      "9.33%",
+      "15%",
+      "8.75%",
+      "16%"
+    ],
+    "answer": "9.33%",
+    "explanation": "(120 - 50) / (800 - 50) × 100 = 9.33%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "15 agents each have 8 paid hours. Shrinkage is 30% of paid hours. What is total contact-available staffing time?",
+    "options": [
+      "84 h",
+      "120 h",
+      "36 h",
+      "76 h"
+    ],
+    "answer": "84 h",
+    "explanation": "15 × 8 × (1 - 30/100) = 84 hours.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test plan has 150 cases: 20 blocked, 30 not run, 10 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "options": [
+      "90%",
+      "60%",
+      "66.67%",
+      "10%"
+    ],
+    "answer": "90%",
+    "explanation": "90 / 100 × 100 = 90%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA compliance rises from 60% to 70%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "options": [
+      "16.67%",
+      "10%",
+      "60%",
+      "70%"
+    ],
+    "answer": "16.67%",
+    "explanation": "(70 - 60) / 60 × 100 = 16.67%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Queue A resolves 95% of 400 eligible contacts first time; queue B resolves 75% of 1200. What is combined FCR?",
+    "options": [
+      "80%",
+      "85%",
+      "95%",
+      "75%"
+    ],
+    "answer": "80%",
+    "explanation": "(400 × 95 + 1200 × 75) / 1600 = 80%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A 95% SLA target applies to 800 eligible tickets; 720 meet it. How many more must meet it, with denominator fixed?",
+    "options": [
+      "40",
+      "80",
+      "760",
+      "45"
+    ],
+    "answer": "40",
+    "explanation": "Required 760; shortfall 760 - 720 = 40.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 1000 offered calls, 150 abandon, including 60 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "options": [
+      "9.57%",
+      "15%",
+      "9%",
+      "15.96%"
+    ],
+    "answer": "9.57%",
+    "explanation": "(150 - 60) / (1000 - 60) × 100 = 9.57%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "18 agents each have 8 paid hours. Shrinkage is 25% of paid hours. What is total contact-available staffing time?",
+    "options": [
+      "108 h",
+      "144 h",
+      "36 h",
+      "100 h"
+    ],
+    "answer": "108 h",
+    "explanation": "18 × 8 × (1 - 25/100) = 108 hours.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test plan has 180 cases: 25 blocked, 35 not run, 12 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "options": [
+      "90%",
+      "60%",
+      "66.67%",
+      "10%"
+    ],
+    "answer": "90%",
+    "explanation": "108 / 120 × 100 = 90%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA compliance rises from 85% to 95%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "options": [
+      "11.76%",
+      "10%",
+      "85%",
+      "95%"
+    ],
+    "answer": "11.76%",
+    "explanation": "(95 - 85) / 85 × 100 = 11.76%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Queue A resolves 75% of 500 eligible contacts first time; queue B resolves 55% of 1500. What is combined FCR?",
+    "options": [
+      "60%",
+      "65%",
+      "75%",
+      "55%"
+    ],
+    "answer": "60%",
+    "explanation": "(500 × 75 + 1500 × 55) / 2000 = 60%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A 98% SLA target applies to 1000 eligible tickets; 910 meet it. How many more must meet it, with denominator fixed?",
+    "options": [
+      "70",
+      "90",
+      "980",
+      "75"
+    ],
+    "answer": "70",
+    "explanation": "Required 980; shortfall 980 - 910 = 70.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 1200 offered calls, 180 abandon, including 80 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "options": [
+      "8.93%",
+      "15%",
+      "8.33%",
+      "16.07%"
+    ],
+    "answer": "8.93%",
+    "explanation": "(180 - 80) / (1200 - 80) × 100 = 8.93%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "20 agents each have 8 paid hours. Shrinkage is 20% of paid hours. What is total contact-available staffing time?",
+    "options": [
+      "128 h",
+      "160 h",
+      "32 h",
+      "120 h"
+    ],
+    "answer": "128 h",
+    "explanation": "20 × 8 × (1 - 20/100) = 128 hours.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A test plan has 200 cases: 30 blocked, 40 not run, 15 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "options": [
+      "88.46%",
+      "57.5%",
+      "65%",
+      "11.54%"
+    ],
+    "answer": "88.46%",
+    "explanation": "115 / 130 × 100 = 88.46%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  },
+  {
+    "question": "SLA compliance rises from 70% to 80%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "options": [
+      "14.29%",
+      "10%",
+      "70%",
+      "80%"
+    ],
+    "answer": "14.29%",
+    "explanation": "(80 - 70) / 70 × 100 = 14.29%.",
+    "difficulty": "Hard",
+    "category": "Incident Management"
+  }
+]

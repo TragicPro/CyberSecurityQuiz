@@ -1,0 +1,1107 @@
+[
+  {
+    "question": "A user cannot launch Citrix after it worked yesterday. What ticket type fits?",
+    "options": [
+      "Incident",
+      "Standard service request",
+      "Approved change",
+      "Project requirement"
+    ],
+    "answer": "Incident",
+    "explanation": "An unexpected interruption is an incident.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A new starter requests approved catalogue software. What ticket type fits?",
+    "options": [
+      "Service request",
+      "Problem",
+      "Major incident",
+      "Emergency change"
+    ],
+    "answer": "Service request",
+    "explanation": "A standard offering is fulfilled through request management.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Several callers report one outage. What supports coordinated tracking?",
+    "options": [
+      "Link related incidents to a central record",
+      "Create separate major incidents",
+      "Delete individual reports",
+      "Convert reports to requests"
+    ],
+    "answer": "Link related incidents to a central record",
+    "explanation": "Linking preserves impact information while coordinating restoration.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What makes an effective technical handoff?",
+    "options": [
+      "Impact, symptoms, diagnostics and evidence",
+      "Ticket number only",
+      "User department only",
+      "Closure code only"
+    ],
+    "answer": "Impact, symptoms, diagnostics and evidence",
+    "explanation": "A complete handoff avoids repeated diagnostics.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An analyst finds an undocumented workaround. What next?",
+    "options": [
+      "Validate and submit it for knowledge approval",
+      "Publish without testing",
+      "Replace every existing article",
+      "Keep it private"
+    ],
+    "answer": "Validate and submit it for knowledge approval",
+    "explanation": "Validated reusable knowledge helps future restoration.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A small critical department loses its service. What determines priority?",
+    "options": [
+      "Business impact and time sensitivity",
+      "Number of callers alone",
+      "Laptop age",
+      "Analyst seniority"
+    ],
+    "answer": "Business impact and time sensitivity",
+    "explanation": "A small user count can still represent critical business impact.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What belongs in incident resolution notes?",
+    "options": [
+      "Restoration evidence and actions taken",
+      "Assignment group only",
+      "Original symptoms only",
+      "Closure timestamp only"
+    ],
+    "answer": "Restoration evidence and actions taken",
+    "explanation": "Resolution notes support audit and knowledge reuse.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An incident awaits a vendor response. What should the owner do?",
+    "options": [
+      "Track the dependency and communicate progress",
+      "Assume ownership ended",
+      "Close on reassignment",
+      "Remove SLA tracking"
+    ],
+    "answer": "Track the dependency and communicate progress",
+    "explanation": "External dependency does not remove incident ownership.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An alert detects a failed redundant server but no reported disruption. What should be assessed?",
+    "options": [
+      "Service impact and response requirements",
+      "Automatically declare a major incident",
+      "Ignore all alerts without calls",
+      "Classify as a request"
+    ],
+    "answer": "Service impact and response requirements",
+    "explanation": "Assess the service effect and applicable procedure.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Two reports use different resolution dates. What should be agreed?",
+    "options": [
+      "A documented reporting date definition",
+      "A chart colour",
+      "A larger staff sample",
+      "A report title"
+    ],
+    "answer": "A documented reporting date definition",
+    "explanation": "Consistent definitions enable comparison.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which chart best shows monthly incident volume across a year?",
+    "options": [
+      "Chronological line chart",
+      "Pie chart",
+      "Ticket ID list",
+      "Current-month scorecard"
+    ],
+    "answer": "Chronological line chart",
+    "explanation": "A time series reveals trends.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which chart compares incident counts by five assignment groups?",
+    "options": [
+      "Bar chart",
+      "Scatter plot of ticket IDs",
+      "Calendar without labels",
+      "Single overall average"
+    ],
+    "answer": "Bar chart",
+    "explanation": "Bars show categorical comparisons.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Three percent of records have no assignment group. What should you do?",
+    "options": [
+      "Quantify missing data and investigate",
+      "Assume they belong to Service Desk",
+      "Exclude silently",
+      "Replace with most common group"
+    ],
+    "answer": "Quantify missing data and investigate",
+    "explanation": "Missing data must be handled transparently.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "How can Excel identify the top ten incident categories?",
+    "options": [
+      "Group, count and sort descending",
+      "Sort ticket IDs alphabetically",
+      "Average ticket IDs",
+      "Remove repeated categories"
+    ],
+    "answer": "Group, count and sort descending",
+    "explanation": "Aggregation identifies largest contributors.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An export repeats incident IDs. What must be established before deduplication?",
+    "options": [
+      "Whether each row is an incident or related record",
+      "Whether repetition is always an error",
+      "Whether rows use the same colour",
+      "Whether row numbers match"
+    ],
+    "answer": "Whether each row is an incident or related record",
+    "explanation": "The grain determines whether repetition is legitimate.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What belongs in a management summary of a missed target?",
+    "options": [
+      "Actual versus target, evidence, actions and owner",
+      "Raw exports only",
+      "Chart without definitions",
+      "A claim the team was busy"
+    ],
+    "answer": "Actual versus target, evidence, actions and owner",
+    "explanation": "A useful summary connects results to evidence and accountability.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Offered calls increase with unchanged staffing. Which measure helps test capacity?",
+    "options": [
+      "Interval answer delays and abandonment",
+      "Ticket number sequence",
+      "Article publication dates",
+      "Change approval counts"
+    ],
+    "answer": "Interval answer delays and abandonment",
+    "explanation": "Queue delay and abandonment reveal capacity pressure.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What is typical after-call work?",
+    "options": [
+      "Completing ticket documentation",
+      "Waiting for calls while available",
+      "Scheduled lunch",
+      "Answering the next call"
+    ],
+    "answer": "Completing ticket documentation",
+    "explanation": "Wrap-up completes tasks linked to a contact.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "How should Monday and Friday demand be compared?",
+    "options": [
+      "Offered calls in matching time intervals",
+      "Annual totals only",
+      "Average priority only",
+      "Knowledge article counts"
+    ],
+    "answer": "Offered calls in matching time intervals",
+    "explanation": "Matching intervals reveal demand peaks.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "CSAT is low with only five responses. What should be reported?",
+    "options": [
+      "Score, response count and limitations",
+      "Score as a reliable population estimate",
+      "Agent opinion instead",
+      "Nothing until 100 responses"
+    ],
+    "answer": "Score, response count and limitations",
+    "explanation": "Small samples may be unstable.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which is a business objective?",
+    "options": [
+      "Reduce repeat contacts by 15%",
+      "Add a blue portal button",
+      "Create a database column",
+      "Name a queue Reset"
+    ],
+    "answer": "Reduce repeat contacts by 15%",
+    "explanation": "An objective states an outcome rather than a prescribed solution.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which is a non-functional requirement?",
+    "options": [
+      "Search responds within two seconds under agreed load",
+      "User can submit a request",
+      "Analyst can assign a ticket",
+      "Manager can export a report"
+    ],
+    "answer": "Search responds within two seconds under agreed load",
+    "explanation": "Response time is a quality attribute.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "How can a BA discover undocumented analyst steps?",
+    "options": [
+      "Observe representative analysts at work",
+      "Review the organisation chart only",
+      "Survey unrelated departments",
+      "Skip discovery"
+    ],
+    "answer": "Observe representative analysts at work",
+    "explanation": "Observation reveals the actual process.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Stakeholders disagree about completed-request definitions. What next?",
+    "options": [
+      "Facilitate agreement and document the definition",
+      "Pick the shorter definition",
+      "Use both interchangeably",
+      "Leave it to developers"
+    ],
+    "answer": "Facilitate agreement and document the definition",
+    "explanation": "A shared definition supports reporting and acceptance.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What does requirements traceability achieve?",
+    "options": [
+      "Links requirements to design, tests and outcomes",
+      "Lists staff holidays",
+      "Replaces release approval",
+      "Counts unanswered calls"
+    ],
+    "answer": "Links requirements to design, tests and outcomes",
+    "explanation": "Traceability supports coverage and impact analysis.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A sponsor adds a feature after scope agreement. What should a BA do?",
+    "options": [
+      "Assess impact and follow change control",
+      "Add without recording",
+      "Reject every change",
+      "Delete another feature without approval"
+    ],
+    "answer": "Assess impact and follow change control",
+    "explanation": "Scope changes require assessment and governance.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which interview question best uncovers business needs?",
+    "options": [
+      "What outcome do you need and what prevents it today?",
+      "Which colour should every screen be?",
+      "Do you agree with my solution?",
+      "Can we skip exceptions?"
+    ],
+    "answer": "What outcome do you need and what prevents it today?",
+    "explanation": "Open questions reveal the need before prescribing a solution.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which flowchart symbol shows approval or rejection branching?",
+    "options": [
+      "Diamond",
+      "Terminator",
+      "Process rectangle",
+      "Document symbol"
+    ],
+    "answer": "Diamond",
+    "explanation": "A decision diamond shows alternative paths.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What should swimlanes show in a five-team process?",
+    "options": [
+      "Role ownership and handoffs",
+      "Only monthly cost",
+      "Sponsor names only",
+      "Highest priorities only"
+    ],
+    "answer": "Role ownership and handoffs",
+    "explanation": "Swimlanes expose role boundaries.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An SOP omits prerequisites. What should be added?",
+    "options": [
+      "Required access, inputs and starting conditions",
+      "Author biography",
+      "Approval date only",
+      "Duplicate title"
+    ],
+    "answer": "Required access, inputs and starting conditions",
+    "explanation": "Prerequisites support correct execution.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "An obsolete SOP is still available. What next?",
+    "options": [
+      "Retire or mark obsolete copies and publish the approved version",
+      "Delete the current version",
+      "Leave both unlabelled",
+      "Rely on memory"
+    ],
+    "answer": "Retire or mark obsolete copies and publish the approved version",
+    "explanation": "Controlled distribution avoids outdated instructions.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Which test verifies rejection of empty mandatory input?",
+    "options": [
+      "Negative test",
+      "Load test",
+      "Disaster recovery test",
+      "User survey"
+    ],
+    "answer": "Negative test",
+    "explanation": "Negative testing exercises invalid inputs.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A UAT defect is fixed. How do you verify that specific fix?",
+    "options": [
+      "Retest the failed case",
+      "Run an unrelated test",
+      "Only read requirements",
+      "Skip testing"
+    ],
+    "answer": "Retest the failed case",
+    "explanation": "Retesting verifies the specific defect.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "The test environment is unavailable. Which execution status fits?",
+    "options": [
+      "Blocked",
+      "Passed",
+      "Failed functional assertion",
+      "Permanently not applicable"
+    ],
+    "answer": "Blocked",
+    "explanation": "Blocked describes an execution obstacle.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "How can a vague portal UAT script be improved?",
+    "options": [
+      "Specify steps, inputs and expected results",
+      "Add a browser preference only",
+      "Rename the script",
+      "Duplicate the script"
+    ],
+    "answer": "Specify steps, inputs and expected results",
+    "explanation": "Explicit steps enable repeatable pass or fail decisions.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Who should provide business acceptance?",
+    "options": [
+      "An authorised business representative",
+      "Any tester",
+      "First available analyst",
+      "Vendor automatically"
+    ],
+    "answer": "An authorised business representative",
+    "explanation": "Sign-off requires delegated authority.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Closure notes are often incomplete. How can prevalence be measured?",
+    "options": [
+      "Representative audit sample with a consistent checklist",
+      "One complaint",
+      "Average call duration",
+      "Change count"
+    ],
+    "answer": "Representative audit sample with a consistent checklist",
+    "explanation": "Consistent sampling helps quantify the issue.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What belongs in a corrective action?",
+    "options": [
+      "Owner, due date and measurable evidence",
+      "Vague instruction to improve",
+      "Audit date only",
+      "Finder's name only"
+    ],
+    "answer": "Owner, due date and measurable evidence",
+    "explanation": "Accountability supports follow-through.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A pilot process is ready for wider adoption. What should be checked?",
+    "options": [
+      "Outcomes, side effects and controls versus baseline",
+      "Participant count only",
+      "Positive comments only",
+      "Meeting count"
+    ],
+    "answer": "Outcomes, side effects and controls versus baseline",
+    "explanation": "Pilot evaluation must cover benefits and risks.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What belongs in a continual improvement register?",
+    "options": [
+      "Opportunities, expected value, owners and status",
+      "Closed incidents only",
+      "Complaints without actions",
+      "Only unfunded ideas"
+    ],
+    "answer": "Opportunities, expected value, owners and status",
+    "explanation": "A register makes improvement work manageable.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A report contains unnecessary employee identifiers. What next?",
+    "options": [
+      "Minimise data and use approved sharing channels",
+      "Share complete exports broadly",
+      "Publish publicly",
+      "Use personal email"
+    ],
+    "answer": "Minimise data and use approved sharing channels",
+    "explanation": "Only necessary data should reach authorised recipients.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "A planned change fails and disrupts service. Which relationship is useful?",
+    "options": [
+      "Link incident to relevant change",
+      "Delete change history",
+      "Convert incident to request",
+      "Mark change successful"
+    ],
+    "answer": "Link incident to relevant change",
+    "explanation": "Traceability supports investigation.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What meeting output drives follow-up?",
+    "options": [
+      "Action, owner and deadline",
+      "Attendees only",
+      "Recording without actions",
+      "Unrelated agenda"
+    ],
+    "answer": "Action, owner and deadline",
+    "explanation": "Action logs turn decisions into accountable work.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "What should a manager know when interpreting MTTR?",
+    "options": [
+      "Exact start and end events used by the metric",
+      "It always means repair time",
+      "It means time between failures",
+      "Only the acronym"
+    ],
+    "answer": "Exact start and end events used by the metric",
+    "explanation": "MTTR has several meanings, so define the calculation.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "How should a team share an unresolved incident status?",
+    "options": [
+      "Known impact, current actions and next update time",
+      "An invented ETA",
+      "Only the technical logs",
+      "No update until resolution"
+    ],
+    "answer": "Known impact, current actions and next update time",
+    "explanation": "Transparent updates manage expectations.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 250 eligible incidents, 225 meet the response target. What percentage meet it?",
+    "options": [
+      "90%",
+      "85%",
+      "93%",
+      "10%"
+    ],
+    "answer": "90%",
+    "explanation": "225 / 250 × 100 = 90%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "There are 160 offered calls and 24 abandon before answer. All offered calls are included. What is abandonment?",
+    "options": [
+      "15%",
+      "20%",
+      "7.5%",
+      "85%"
+    ],
+    "answer": "15%",
+    "explanation": "24 / 160 × 100 = 15%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Opening backlog is 45, 90 tickets arrive and 100 close. No other changes occur. What is closing backlog?",
+    "options": [
+      "35",
+      "135",
+      "45",
+      "100"
+    ],
+    "answer": "35",
+    "explanation": "45 + 90 - 100 = 35.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "20 handled calls total 100 minutes talk, 20 hold and 40 wrap-up. What is AHT?",
+    "options": [
+      "8 min",
+      "5 min",
+      "6 min",
+      "3 min"
+    ],
+    "answer": "8 min",
+    "explanation": "(100 + 20 + 40) / 20 = 8 minutes.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 80 eligible contacts, 60 are resolved at first contact. What is FCR?",
+    "options": [
+      "75%",
+      "65%",
+      "80%",
+      "25%"
+    ],
+    "answer": "75%",
+    "explanation": "60 / 80 × 100 = 75%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Monthly incident volume moves from 100 to 120. What is the percentage change relative to the earlier month?",
+    "options": [
+      "20%",
+      "10%",
+      "-20%",
+      "30%"
+    ],
+    "answer": "20%",
+    "explanation": "(120 - 100) / 100 × 100 = 20%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 200 eligible closed tickets, 12 are reopened. What is the reopen rate?",
+    "options": [
+      "6%",
+      "10%",
+      "12%",
+      "94%"
+    ],
+    "answer": "6%",
+    "explanation": "12 / 200 × 100 = 6%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "40 answered calls accumulated 800 seconds of pre-answer wait. What is ASA?",
+    "options": [
+      "20 sec",
+      "30 sec",
+      "10 sec",
+      "40 sec"
+    ],
+    "answer": "20 sec",
+    "explanation": "800 / 40 = 20 seconds.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "36 of 40 executed test cases pass. What is the pass rate?",
+    "options": [
+      "90%",
+      "10%",
+      "85%",
+      "92%"
+    ],
+    "answer": "90%",
+    "explanation": "36 / 40 × 100 = 90%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Five resolution durations in hours are 3, 4, 5, 8, 20. What is the median?",
+    "options": [
+      "5 h",
+      "4 h",
+      "8 h",
+      "20 h"
+    ],
+    "answer": "5 h",
+    "explanation": "The third value in the ordered set is 5 hours.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 400 eligible incidents, 368 meet the response target. What percentage meet it?",
+    "options": [
+      "92%",
+      "87%",
+      "95%",
+      "8%"
+    ],
+    "answer": "92%",
+    "explanation": "368 / 400 × 100 = 92%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "There are 240 offered calls and 36 abandon before answer. All offered calls are included. What is abandonment?",
+    "options": [
+      "15%",
+      "20%",
+      "7.5%",
+      "85%"
+    ],
+    "answer": "15%",
+    "explanation": "36 / 240 × 100 = 15%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Opening backlog is 70, 160 tickets arrive and 140 close. No other changes occur. What is closing backlog?",
+    "options": [
+      "90",
+      "230",
+      "70",
+      "140"
+    ],
+    "answer": "90",
+    "explanation": "70 + 160 - 140 = 90.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "30 handled calls total 180 minutes talk, 30 hold and 60 wrap-up. What is AHT?",
+    "options": [
+      "9 min",
+      "6 min",
+      "7 min",
+      "3 min"
+    ],
+    "answer": "9 min",
+    "explanation": "(180 + 30 + 60) / 30 = 9 minutes.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 150 eligible contacts, 120 are resolved at first contact. What is FCR?",
+    "options": [
+      "80%",
+      "70%",
+      "85%",
+      "20%"
+    ],
+    "answer": "80%",
+    "explanation": "120 / 150 × 100 = 80%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Monthly incident volume moves from 200 to 250. What is the percentage change relative to the earlier month?",
+    "options": [
+      "25%",
+      "12.5%",
+      "-25%",
+      "35%"
+    ],
+    "answer": "25%",
+    "explanation": "(250 - 200) / 200 × 100 = 25%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 300 eligible closed tickets, 27 are reopened. What is the reopen rate?",
+    "options": [
+      "9%",
+      "13%",
+      "18%",
+      "91%"
+    ],
+    "answer": "9%",
+    "explanation": "27 / 300 × 100 = 9%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "60 answered calls accumulated 1800 seconds of pre-answer wait. What is ASA?",
+    "options": [
+      "30 sec",
+      "40 sec",
+      "15 sec",
+      "60 sec"
+    ],
+    "answer": "30 sec",
+    "explanation": "1800 / 60 = 30 seconds.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "40 of 50 executed test cases pass. What is the pass rate?",
+    "options": [
+      "80%",
+      "20%",
+      "75%",
+      "82%"
+    ],
+    "answer": "80%",
+    "explanation": "40 / 50 × 100 = 80%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Five resolution durations in hours are 2, 7, 9, 10, 22. What is the median?",
+    "options": [
+      "9 h",
+      "7 h",
+      "10 h",
+      "22 h"
+    ],
+    "answer": "9 h",
+    "explanation": "The third value in the ordered set is 9 hours.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 600 eligible incidents, 570 meet the response target. What percentage meet it?",
+    "options": [
+      "95%",
+      "90%",
+      "98%",
+      "5%"
+    ],
+    "answer": "95%",
+    "explanation": "570 / 600 × 100 = 95%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "There are 500 offered calls and 40 abandon before answer. All offered calls are included. What is abandonment?",
+    "options": [
+      "8%",
+      "13%",
+      "4%",
+      "92%"
+    ],
+    "answer": "8%",
+    "explanation": "40 / 500 × 100 = 8%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Opening backlog is 130, 240 tickets arrive and 270 close. No other changes occur. What is closing backlog?",
+    "options": [
+      "100",
+      "370",
+      "130",
+      "270"
+    ],
+    "answer": "100",
+    "explanation": "130 + 240 - 270 = 100.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "40 handled calls total 280 minutes talk, 40 hold and 80 wrap-up. What is AHT?",
+    "options": [
+      "10 min",
+      "7 min",
+      "8 min",
+      "3 min"
+    ],
+    "answer": "10 min",
+    "explanation": "(280 + 40 + 80) / 40 = 10 minutes.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 250 eligible contacts, 190 are resolved at first contact. What is FCR?",
+    "options": [
+      "76%",
+      "66%",
+      "81%",
+      "24%"
+    ],
+    "answer": "76%",
+    "explanation": "190 / 250 × 100 = 76%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Monthly incident volume moves from 400 to 460. What is the percentage change relative to the earlier month?",
+    "options": [
+      "15%",
+      "7.5%",
+      "-15%",
+      "25%"
+    ],
+    "answer": "15%",
+    "explanation": "(460 - 400) / 400 × 100 = 15%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 400 eligible closed tickets, 32 are reopened. What is the reopen rate?",
+    "options": [
+      "8%",
+      "12%",
+      "16%",
+      "92%"
+    ],
+    "answer": "8%",
+    "explanation": "32 / 400 × 100 = 8%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "80 answered calls accumulated 3200 seconds of pre-answer wait. What is ASA?",
+    "options": [
+      "40 sec",
+      "50 sec",
+      "20 sec",
+      "80 sec"
+    ],
+    "answer": "40 sec",
+    "explanation": "3200 / 80 = 40 seconds.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "72 of 80 executed test cases pass. What is the pass rate?",
+    "options": [
+      "90%",
+      "10%",
+      "85%",
+      "92%"
+    ],
+    "answer": "90%",
+    "explanation": "72 / 80 × 100 = 90%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Five resolution durations in hours are 1, 6, 8, 12, 33. What is the median?",
+    "options": [
+      "8 h",
+      "6 h",
+      "12 h",
+      "33 h"
+    ],
+    "answer": "8 h",
+    "explanation": "The third value in the ordered set is 8 hours.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 800 eligible incidents, 744 meet the response target. What percentage meet it?",
+    "options": [
+      "93%",
+      "88%",
+      "96%",
+      "7%"
+    ],
+    "answer": "93%",
+    "explanation": "744 / 800 × 100 = 93%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "There are 900 offered calls and 108 abandon before answer. All offered calls are included. What is abandonment?",
+    "options": [
+      "12%",
+      "17%",
+      "6%",
+      "88%"
+    ],
+    "answer": "12%",
+    "explanation": "108 / 900 × 100 = 12%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Opening backlog is 220, 330 tickets arrive and 310 close. No other changes occur. What is closing backlog?",
+    "options": [
+      "240",
+      "550",
+      "220",
+      "310"
+    ],
+    "answer": "240",
+    "explanation": "220 + 330 - 310 = 240.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "50 handled calls total 400 minutes talk, 50 hold and 100 wrap-up. What is AHT?",
+    "options": [
+      "11 min",
+      "8 min",
+      "9 min",
+      "3 min"
+    ],
+    "answer": "11 min",
+    "explanation": "(400 + 50 + 100) / 50 = 11 minutes.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 400 eligible contacts, 360 are resolved at first contact. What is FCR?",
+    "options": [
+      "90%",
+      "80%",
+      "95%",
+      "10%"
+    ],
+    "answer": "90%",
+    "explanation": "360 / 400 × 100 = 90%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Monthly incident volume moves from 500 to 450. What is the percentage change relative to the earlier month?",
+    "options": [
+      "-10%",
+      "-5%",
+      "10%",
+      "0%"
+    ],
+    "answer": "-10%",
+    "explanation": "(450 - 500) / 500 × 100 = -10%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Of 500 eligible closed tickets, 55 are reopened. What is the reopen rate?",
+    "options": [
+      "11%",
+      "15%",
+      "22%",
+      "89%"
+    ],
+    "answer": "11%",
+    "explanation": "55 / 500 × 100 = 11%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "100 answered calls accumulated 4500 seconds of pre-answer wait. What is ASA?",
+    "options": [
+      "45 sec",
+      "55 sec",
+      "22.5 sec",
+      "90 sec"
+    ],
+    "answer": "45 sec",
+    "explanation": "4500 / 100 = 45 seconds.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "95 of 100 executed test cases pass. What is the pass rate?",
+    "options": [
+      "95%",
+      "5%",
+      "90%",
+      "97%"
+    ],
+    "answer": "95%",
+    "explanation": "95 / 100 × 100 = 95%.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  },
+  {
+    "question": "Five resolution durations in hours are 5, 10, 15, 20, 50. What is the median?",
+    "options": [
+      "15 h",
+      "10 h",
+      "20 h",
+      "50 h"
+    ],
+    "answer": "15 h",
+    "explanation": "The third value in the ordered set is 15 hours.",
+    "difficulty": "Medium",
+    "category": "Incident Management"
+  }
+]
