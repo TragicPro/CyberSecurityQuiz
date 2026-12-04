@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="formating.css?v=1.6.1">
+    <link rel="stylesheet" href="formating.css?v=1.7.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
@@ -46,7 +46,7 @@
                 <option value="revision">REVISION - MISSED QUESTIONS</option>
             </select>
             <label for="quiz-length">Questions per session:</label>
-            <select id="quiz-length"><option value="10">10</option><option value="20">20</option><option value="50">50</option></select>
+            <select id="quiz-length"><option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="50">50</option></select>
             <button id="start-quiz">Start Quiz</button>
             <div id="learning-progress" class="learning-progress" aria-live="polite"></div>
         </section>
@@ -70,7 +70,7 @@
 
     <footer>
         <div id="version-info">
-            <p>Version: 1.6.1 (Wizard Edition)</p>
+            <p>Version: 1.7.0</p>
             <button id="view-changelog">View Changelog</button>
         </div>
 
@@ -78,10 +78,13 @@
             <h3>Changelog</h3>
             <ul>
                 <li>
+                    <b>Version 1.7.0</b> - Consistent learning progress, 30-question sessions, and 52 reviewed advanced networking questions with explanations.
+                </li>
+                <li>
                     <b>Version 1.6.1</b> - Prefer unseen questions across subjects, then least-practiced questions; normalize duplicate question text.
                 </li>
                 <li>
-                    <b>Version 1.6.0</b> - Wizard Edition: 300 ITSM questions, study and revision modes, variable session length and local progress tracking.
+                    <b>Version 1.6.0</b> - Added 300 ITSM questions, study and revision modes, variable session length and local progress tracking.
                 </li>
                 <li>
                     <b>Version 1.5.0</b> - ITSM pilot: 45 questions, untimed practice and answer explanations.
@@ -131,7 +134,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=1.6.1"></script>
+    <script src="script.js?v=1.7.0"></script>
 </body>
 
 </html>
