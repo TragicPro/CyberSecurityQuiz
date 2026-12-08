@@ -1,112 +1,177 @@
 [
   {
     "question": "A user notices their browser redirects to a fake website after typing in the correct URL. What type of attack is this?",
-    "options": [ "Pharming", "Phishing", "Impersonation", "Spoofing" ],
+    "options": [
+      "Pharming",
+      "Phishing",
+      "Impersonation",
+      "Spoofing"
+    ],
     "answer": "Pharming",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Pharming redirects users to an unintended fraudulent destination, commonly through manipulated name resolution or local configuration."
   },
   {
-    "question": "Which of the following BEST describes the purpose of a Security Information and Event Management (SIEM) system?",
+    "question": "A SOC analyst needs to find repeated failed logins across multiple applications. Which tool is best suited to aggregate these events?",
     "options": [
-      "Monitoring logs and providing alerts for security events",
-      "Encrypting sensitive data",
-      "Scanning for network vulnerabilities",
-      "Blocking malicious emails"
+      "SIEM",
+      "DHCP server",
+      "Certificate authority",
+      "File compression tool"
     ],
-    "answer": "Monitoring logs and providing alerts for security events",
+    "answer": "SIEM",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SIEM collects and correlates security logs from multiple sources to support investigation."
   },
   {
-    "question": "True or False: A firewall can both block unauthorized traffic and allow legitimate traffic.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A firewall rule permitting a port proves that the application on that port is safe.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A firewall rule permits traffic under its conditions; the application still requires appropriate security controls."
   },
   {
-    "question": "Which of the following authentication methods uses physical tokens to grant access?",
-    "options": [ "Password authentication", "Biometric authentication", "Token-based authentication", "Challenge-response authentication" ],
-    "answer": "Token-based authentication",
+    "question": "Which factor is demonstrated by possession of an issued smart card?",
+    "options": [
+      "Something you have",
+      "Something you know",
+      "Something you are",
+      "Somewhere you work"
+    ],
+    "answer": "Something you have",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A physical smart card is a possession factor. A separate PIN may provide a knowledge factor."
   },
   {
-    "question": "Which security principle ensures that only authorized users can access sensitive data?",
-    "options": [ "Integrity", "Availability", "Confidentiality", "Non-repudiation" ],
+    "question": "A confidential report is encrypted before sharing. Which CIA objective does this primarily support?",
+    "options": [
+      "Confidentiality",
+      "Availability",
+      "Integrity",
+      "Resilience"
+    ],
     "answer": "Confidentiality",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Encryption primarily protects against unauthorized disclosure, though some encryption modes also provide integrity."
   },
   {
-    "question": "An organization requires employees to change their passwords every 90 days. What type of control is this?",
-    "options": [ "Technical control", "Administrative control", "Physical control", "Preventive control" ],
-    "answer": "Administrative control",
+    "question": "A written policy defines who may approve access to financial records. What type of control is the written policy?",
+    "options": [
+      "Administrative",
+      "Technical",
+      "Physical",
+      "Environmental"
+    ],
+    "answer": "Administrative",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Administrative controls include documented policies and procedures; technical controls enforce many of those policies."
   },
   {
     "question": "True or False: Network segmentation can prevent attackers from accessing sensitive resources in unrelated segments.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Network segmentation can limit lateral movement when enforced through appropriate controls; segmentation alone is not a guarantee."
   },
   {
-    "question": "Which type of malware disguises itself as legitimate software to trick users into installing it?",
-    "options": [ "Trojan", "Ransomware", "Spyware", "Worm" ],
-    "answer": "Trojan",
+    "question": "Which malware type primarily attempts to conceal its presence or maintain privileged access?",
+    "options": [
+      "Rootkit",
+      "Worm",
+      "Adware",
+      "Ransomware"
+    ],
+    "answer": "Rootkit",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A rootkit is intended to hide activity or maintain unauthorized privileged access, rather than being defined by replication or ransom demands."
   },
   {
     "question": "What is the purpose of a data loss prevention (DLP) solution?",
     "options": [
-      "To detect malicious activity in real time",
-      "To prevent sensitive data from leaving the network",
-      "To encrypt all data in transit",
-      "To monitor user access to public websites"
+      "Detect or restrict unauthorized movement of sensitive data",
+      "Identify missing operating system updates",
+      "Assign user accounts to roles",
+      "Measure network latency"
     ],
-    "answer": "To prevent sensitive data from leaving the network",
+    "answer": "Detect or restrict unauthorized movement of sensitive data",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DLP identifies sensitive data and can monitor or prevent unauthorized use or transfer across configured channels."
   },
   {
-    "question": "True or False: The principle of least privilege ensures users only have access to the resources necessary for their job.",
-    "options": [ "True", "False" ],
+    "question": "True or False: A user's permissions should be reviewed when their job responsibilities change.",
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A role change can leave unnecessary privileges behind; access reviews help maintain least privilege."
   },
-
   {
-    "question": "An employee connects their personal laptop to the company network without permission. What is this an example of?",
-    "options": [ "Shadow IT", "Phishing", "Rogue device", "Impersonation" ],
+    "question": "Employees adopt an unapproved cloud application to store company data without the IT team's knowledge. What does this illustrate?",
+    "options": [
+      "Shadow IT",
+      "Credential stuffing",
+      "Data masking",
+      "Network tunnelling"
+    ],
     "answer": "Shadow IT",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Shadow IT refers to technology used outside established organizational approval and oversight."
   },
   {
     "question": "Which tool is commonly used to capture and analyze network traffic?",
-    "options": [ "Firewall", "Packet sniffer", "SIEM", "Vulnerability scanner" ],
+    "options": [
+      "Firewall",
+      "Packet sniffer",
+      "SIEM",
+      "Vulnerability scanner"
+    ],
     "answer": "Packet sniffer",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Packet capture tools record network traffic for authorized analysis; encrypted payloads may not be readable without appropriate keys."
   },
   {
     "question": "True or False: Public key cryptography uses the same key for both encryption and decryption.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Public-key cryptography uses related public and private keys, unlike symmetric cryptography which uses a shared secret."
   },
   {
-    "question": "Which protocol is used to encrypt web traffic?",
-    "options": [ "FTP", "SMTP", "HTTPS", "IMAP" ],
-    "answer": "HTTPS",
+    "question": "Which protocol commonly provides an encrypted interactive remote administration session?",
+    "options": [
+      "SSH",
+      "Telnet",
+      "TFTP",
+      "HTTP"
+    ],
+    "answer": "SSH",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SSH protects remote administration sessions with cryptographic authentication and encryption; Telnet is unencrypted."
   },
   {
     "question": "What is the primary purpose of a network-based intrusion detection system (NIDS)?",
@@ -118,108 +183,134 @@
     ],
     "answer": "Monitor and alert on suspicious network activity",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A NIDS monitors network activity for suspicious patterns and alerts analysts. Blocking is associated with prevention capabilities."
   },
   {
     "question": "Which type of backup involves copying all data regardless of previous backups?",
-    "options": [ "Incremental", "Differential", "Full", "Snapshot" ],
-    "answer": "Full",
+    "options": [
+      "Full backup",
+      "Incremental backup",
+      "Differential backup",
+      "Transaction log backup"
+    ],
+    "answer": "Full backup",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A full backup copies the complete selected data set. Incremental and differential backups copy changes based on their backup strategy."
   },
   {
     "question": "True or False: A demilitarized zone (DMZ) is used to isolate public-facing services from an internal network.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A DMZ is a segmented network commonly used to host exposed services while restricting access to internal resources."
   },
   {
-    "question": "What does the term 'phishing' refer to?",
+    "question": "Which form of social engineering targets senior executives specifically?",
     "options": [
-      "A social engineering attack using deceptive emails",
-      "An attack that redirects DNS traffic",
-      "A technique for cracking passwords",
-      "A method of encrypting sensitive data"
+      "Whaling",
+      "Smishing",
+      "Tailgating",
+      "Shoulder surfing"
     ],
-    "answer": "A social engineering attack using deceptive emails",
+    "answer": "Whaling",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Whaling is a form of targeted phishing aimed at high-profile individuals such as executives."
   },
   {
     "question": "Which security measure prevents users from visiting malicious websites?",
-    "options": [ "Content filtering", "Antivirus software", "Firewalls", "Spam filtering" ],
-    "answer": "Content filtering",
+    "options": [
+      "Web content filtering",
+      "Disk encryption",
+      "Password hashing",
+      "Data retention"
+    ],
+    "answer": "Web content filtering",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Web filtering can restrict access to known malicious or disallowed destinations according to policy."
   },
   {
-    "question": "True or False: The primary function of encryption is to ensure data availability.",
-    "options": [ "True", "False" ],
+    "question": "True or False: Encryption alone guarantees that information will remain recoverable after accidental deletion.",
+    "options": [
+      "False",
+      "True"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
-  },
-
-  {
-    "question": "A user accidentally leaves their unlocked laptop in a public café. What is the MOST effective control to prevent unauthorized access to the device?",
-    "options": [
-      "Enable full disk encryption",
-      "Require a strong login password",
-      "Set up automatic screen locking after inactivity",
-      "Install antivirus software"
-    ],
-    "answer": "Set up automatic screen locking after inactivity",
-    "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Encryption protects confidentiality, not recoverability. Backups and tested restoration procedures support availability."
   },
   {
-    "question": "A company executive receives a call from someone claiming to be from the IT department, asking for their login credentials to fix an issue. What is the BEST course of action?",
+    "question": "A laptop is stolen while shut down. Which control most directly protects its stored files against offline reading?",
     "options": [
-      "Provide the credentials since it’s the IT department",
-      "Verify the caller's identity before proceeding",
-      "Ignore the call and contact IT to confirm",
-      "Change their password immediately"
+      "Full disk encryption",
+      "Screen lock timer",
+      "Browser content filtering",
+      "Network monitoring"
     ],
-    "answer": "Ignore the call and contact IT to confirm",
+    "answer": "Full disk encryption",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Full disk encryption protects stored files when a device is powered off and keys are protected. A screen lock alone does not protect a removed drive."
   },
   {
-    "question": "An employee working remotely notices their internet connection is unstable while accessing sensitive company files. What is the MOST secure action they should take?",
+    "question": "A caller claiming to be IT asks for a one-time sign-in code. What should the employee do?",
     "options": [
-      "Retry the download after reconnecting to the network",
-      "Use a personal device to download the files",
-      "Report the issue to IT and avoid accessing sensitive files",
-      "Connect to a public Wi-Fi network to improve speed"
+      "Decline and report through official IT channels",
+      "Provide the code after checking the caller's name",
+      "Read only the first half of the code",
+      "Approve a second request instead"
     ],
-    "answer": "Report the issue to IT and avoid accessing sensitive files",
+    "answer": "Decline and report through official IT channels",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "One-time codes and approval prompts are authentication credentials; legitimate support should use approved verification methods rather than requesting them."
   },
   {
-    "question": "A security analyst finds that several employees are using the same weak password across multiple accounts. What should the analyst recommend FIRST?",
+    "question": "A remote worker's connection drops repeatedly. Which option maintains the approved security boundary while troubleshooting?",
     "options": [
-      "Enable password complexity requirements",
-      "Require employees to use two-factor authentication",
-      "Reset all employee passwords immediately",
-      "Disable password reuse across systems"
+      "Use an approved connection and contact support",
+      "Disable the required VPN permanently",
+      "Send files to a personal mailbox",
+      "Switch to an unapproved remote-access tool"
     ],
-    "answer": "Enable password complexity requirements",
+    "answer": "Use an approved connection and contact support",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Connectivity problems do not justify bypassing security controls. Use approved troubleshooting and access methods."
   },
   {
-    "question": "A receptionist receives an email attachment from an unknown sender. The attachment is labeled 'Invoice'. What is the BEST action to take?",
+    "question": "A company finds employees using known compromised passwords. Which control directly reduces reuse of those exposed passwords?",
     "options": [
-      "Open the attachment to verify the content",
-      "Forward the email to the finance department",
-      "Delete the email and report it as suspicious",
-      "Reply to the sender to confirm the invoice details"
+      "Block known breached passwords at selection",
+      "Increase the maximum session duration",
+      "Require frequent username changes",
+      "Disable account recovery"
     ],
-    "answer": "Delete the email and report it as suspicious",
+    "answer": "Block known breached passwords at selection",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Screening candidate passwords against known compromised values helps prevent selection of exposed credentials."
+  },
+  {
+    "question": "An unexpected invoice attachment arrives from an unfamiliar sender. Which action best verifies whether it is legitimate?",
+    "options": [
+      "Contact the supplier through established details",
+      "Reply to the address on the message",
+      "Enable macros to inspect the document",
+      "Open it on a personal device"
+    ],
+    "answer": "Contact the supplier through established details",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Verify unexpected requests through an independently known contact, not through the potentially fraudulent message."
   },
   {
     "question": "An employee is using a shared office computer to access sensitive company data. What should be done to ensure their session remains secure?",
@@ -231,31 +322,34 @@
     ],
     "answer": "Log out of the system after use",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Signing out of shared devices ends the authenticated session and helps prevent another person from using it."
   },
   {
-    "question": "A network administrator detects that employees are using unauthorized cloud storage services to share files. What is the BEST solution to prevent this?",
+    "question": "Employees upload confidential files to an unapproved cloud service. Which control can identify sensitive file transfers based on content?",
     "options": [
-      "Block access to unauthorized services using a firewall",
-      "Conduct training sessions on acceptable use policies",
-      "Monitor all employee internet activity",
-      "Require employees to use VPNs for file sharing"
+      "Data loss prevention",
+      "Network time protocol",
+      "Password rotation",
+      "Load balancing"
     ],
-    "answer": "Block access to unauthorized services using a firewall",
+    "answer": "Data loss prevention",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DLP can inspect and control sensitive data transfers according to policy, including supported cloud channels."
   },
   {
-    "question": "An employee leaves their desk without locking their workstation. What is the BEST policy to enforce in this scenario?",
+    "question": "Which control automatically reduces the risk from an unattended but signed-in workstation?",
     "options": [
-      "Enable a screen lock after a short inactivity period",
-      "Install monitoring software on all workstations",
-      "Require employees to use complex passwords",
-      "Implement mandatory training on security awareness"
+      "Inactivity screen lock",
+      "Full disk backup",
+      "DNS filtering",
+      "Certificate renewal"
     ],
-    "answer": "Enable a screen lock after a short inactivity period",
+    "answer": "Inactivity screen lock",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An inactivity lock requires reauthentication after a configured period, reducing unattended session exposure."
   },
   {
     "question": "A technician discovers that several employees have administrator privileges on their workstations. What is the BEST immediate action to take?",
@@ -267,27 +361,34 @@
     ],
     "answer": "Revoke administrator privileges for employees who don’t need them",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Review privileges against business need and revoke unnecessary access through the approved change or access-management process."
   },
   {
-    "question": "A user receives a pop-up notification on their computer saying that their files have been encrypted and payment is required for decryption. What type of attack is this?",
-    "options": [ "Trojan", "Ransomware", "Spyware", "Phishing" ],
-    "answer": "Ransomware",
-    "difficulty": "Easy",
-    "category": "SecurityPlus"
-  },
-
-  {
-    "question": "An employee receives an email that appears to be from their manager, asking for an urgent wire transfer. The email address looks slightly different from the manager's official address. What is the BEST way to handle this situation?",
+    "question": "A ransomware group threatens to publish stolen files as well as encrypting systems. Which tactic is this?",
     "options": [
-      "Complete the wire transfer to avoid delays",
-      "Reply to the email asking for clarification",
-      "Report the email to the IT security team",
-      "Mark the email as spam and delete it"
+      "Double extortion",
+      "Credential stuffing",
+      "Password spraying",
+      "Session replay"
     ],
-    "answer": "Report the email to the IT security team",
+    "answer": "Double extortion",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Double extortion combines disruption or encryption with threatened disclosure of stolen data."
+  },
+  {
+    "question": "An urgent payment email appears to come from a manager but uses a lookalike domain. What should happen before any payment?",
+    "options": [
+      "Verify independently and report the suspected fraud",
+      "Reply to confirm the payment deadline",
+      "Pay using the details in the message",
+      "Forward it to an external mailing list"
+    ],
+    "answer": "Verify independently and report the suspected fraud",
+    "difficulty": "Easy",
+    "category": "SecurityPlus",
+    "explanation": "Business email compromise often impersonates trusted people; payment changes require independent verification and reporting."
   },
   {
     "question": "A company enforces a policy that requires employees to use a company-issued VPN when accessing internal systems remotely. What is the PRIMARY purpose of this policy?",
@@ -299,78 +400,85 @@
     ],
     "answer": "To encrypt network traffic between remote users and the company",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An approved corporate VPN can provide protected connectivity to permitted internal systems. Encryption applies between tunnel endpoints."
   },
   {
-    "question": "A technician finds a USB drive in the parking lot and wants to investigate its contents. What is the BEST course of action?",
+    "question": "An unknown USB device is found inside a restricted office. What should the employee do with it?",
     "options": [
-      "Plug it into a secure computer to check for malware",
-      "Report the USB drive to the IT security team",
-      "Use antivirus software to scan the USB drive",
-      "Plug it into a personal device to avoid company network risks"
+      "Follow the security reporting and handling process",
+      "Connect it to an unused workstation",
+      "Use it to store non-sensitive files",
+      "Take it home for investigation"
     ],
-    "answer": "Report the USB drive to the IT security team",
+    "answer": "Follow the security reporting and handling process",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unknown USB devices can contain malicious software or hardware; authorized security personnel should handle them."
   },
   {
     "question": "A user reports that their computer is running unusually slow after downloading software from an unverified website. What is the FIRST action the IT team should take?",
     "options": [
-      "Run a full antivirus scan on the computer",
-      "Disconnect the computer from the network",
-      "Reboot the computer in safe mode",
-      "Uninstall the recently downloaded software"
+      "Follow the incident procedure and arrange approved isolation",
+      "Immediately reinstall the operating system",
+      "Delete all logs before investigating",
+      "Copy the suspicious software to other devices"
     ],
-    "answer": "Disconnect the computer from the network",
+    "answer": "Follow the incident procedure and arrange approved isolation",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Suspected compromised devices should be contained using approved procedures while preserving evidence and escalating to the appropriate team."
   },
   {
     "question": "A company introduces a clean desk policy to reduce the risk of sensitive information being exposed. Which of the following actions BEST supports this policy?",
     "options": [
-      "Employees must lock their computer screens when leaving their desks",
-      "Require employees to use encrypted USB drives",
-      "Implement strict visitor access controls",
-      "Install surveillance cameras in office areas"
+      "Secure confidential paperwork when leaving the desk",
+      "Keep printed records on the desk for convenience",
+      "Store confidential papers in public meeting rooms",
+      "Leave visitor badges unattended"
     ],
-    "answer": "Employees must lock their computer screens when leaving their desks",
+    "answer": "Secure confidential paperwork when leaving the desk",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A clean desk policy reduces exposure of physical information and materials; a clear screen policy complements it."
   },
   {
     "question": "An attacker uses a fake Wi-Fi hotspot to intercept communications between users and a legitimate network. What type of attack is this?",
     "options": [
-      "Man-in-the-Middle (MitM)",
-      "Evil Twin",
-      "Replay Attack",
-      "DNS Spoofing"
+      "Evil twin",
+      "Rogue DHCP lease",
+      "DNS cache poisoning",
+      "Session replay"
     ],
-    "answer": "Evil Twin",
+    "answer": "Evil twin",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An evil twin is a fraudulent wireless access point that imitates a legitimate network; it may enable interception."
   },
   {
-    "question": "A small business wants to ensure their customer data is protected even if their database server is physically stolen. Which solution is MOST effective?",
+    "question": "A database backup is stored off-site. Which control most directly protects the backup's confidentiality if the storage medium is lost?",
     "options": [
-      "Implement full disk encryption on the database server",
-      "Use a firewall to block unauthorized access",
-      "Require employees to use strong passwords",
-      "Enable multifactor authentication for database administrators"
+      "Encrypt the backup with protected keys",
+      "Reduce the backup frequency",
+      "Store more copies without access controls",
+      "Increase the retention period"
     ],
-    "answer": "Implement full disk encryption on the database server",
+    "answer": "Encrypt the backup with protected keys",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Backup encryption protects stored contents when media is lost, provided keys are separately protected and recovery remains possible."
   },
   {
     "question": "An organization uses a biometric authentication system for employees to access secure areas. What is the PRIMARY benefit of this approach?",
     "options": [
-      "It reduces the cost of maintaining access systems",
-      "It provides a unique identifier that cannot be easily replicated",
-      "It ensures faster logins compared to password-based systems",
-      "It eliminates the need for multi-factor authentication"
+      "Verify a characteristic associated with the individual",
+      "Guarantee no false acceptance",
+      "Eliminate the need for access reviews",
+      "Remove every physical security risk"
     ],
-    "answer": "It provides a unique identifier that cannot be easily replicated",
+    "answer": "Verify a characteristic associated with the individual",
     "difficulty": "Easy",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Biometric authentication compares a measured characteristic with an enrolled reference; accuracy and spoof resistance vary."
   }
 ]
