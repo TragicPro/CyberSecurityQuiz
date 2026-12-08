@@ -477,17 +477,17 @@
     "explanation": "Distributed attacks can rotate sources and saturate upstream links; use proportionate upstream filtering and application controls."
   },
   {
-    "question": "Under UK GDPR, a personal data breach is likely to pose a high risk to affected individuals. What notification distinction applies?",
+    "question": "Under UK GDPR, a personal data breach is likely to pose a high risk to affected individuals. When must the affected individuals be informed?",
     "options": [
-      "Notify individuals without undue delay; report a notifiable breach to the ICO within 72 hours where feasible",
-      "Notify individuals only after 72 hours and never contact the ICO",
-      "Notify the ICO only if every affected person requests it",
-      "Wait until the entire investigation is completed before any notification"
+      "Without undue delay",
+      "Exactly 72 hours after awareness",
+      "Only after the ICO investigates",
+      "Only after the incident is resolved"
     ],
-    "answer": "Notify individuals without undue delay; report a notifiable breach to the ICO within 72 hours where feasible",
+    "answer": "Without undue delay",
     "difficulty": "Hard",
     "category": "Cybersecurity",
-    "explanation": "ICO guidance distinguishes notification of individuals without undue delay for high-risk breaches from the 72-hour reporting duty for notifiable breaches. https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/"
+    "explanation": "The UK GDPR requires notifying affected individuals without undue delay when the breach is likely to pose a high risk. Separately, notifiable breaches must be reported to the ICO without undue delay and within 72 hours of awareness where feasible. Source: https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/"
   },
   {
     "question": "A confirmed compromised web server still serves critical customers. Which response best balances containment and continuity?",

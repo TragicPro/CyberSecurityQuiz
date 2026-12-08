@@ -33,15 +33,17 @@
     "explanation": "DNSSEC authenticates signed DNS records without encrypting queries; encrypted DNS transports serve a separate purpose."
   },
   {
-    "question": "True or False: A botnet is a network of infected devices controlled by an attacker.",
+    "question": "A compromised device uses several interchangeable command servers, and blocking one domain does not stop communication. What defensive conclusion follows?",
     "options": [
-      "True",
-      "False"
+      "Investigate alternate infrastructure and contain the device",
+      "One successful domain block establishes eradication",
+      "The device must be using a single fixed command server",
+      "The command servers must be legitimate because they change"
     ],
-    "answer": "True",
+    "answer": "Investigate alternate infrastructure and contain the device",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "A botnet consists of compromised devices under coordinated unauthorized control."
+    "explanation": "Botnet infrastructure may be redundant or change over time; endpoint containment and investigation are required rather than relying on a single indicator."
   },
   {
     "question": "A recovery exercise reveals that ransomware can access the backup administrator account. Which change most directly protects the backups?",
@@ -83,15 +85,17 @@
     "explanation": "Stolen credential use establishes credential compromise, not the precise acquisition or guessing method."
   },
   {
-    "question": "True or False: Multi-factor authentication (MFA) combines at least two different factors for authentication, such as something you know and something you have.",
+    "question": "A contractor uses a password and a software authenticator on a compromised phone. Which assumption should the access team avoid?",
     "options": [
-      "True",
-      "False"
+      "MFA alone proves the phone and session are trustworthy",
+      "Independent factors improve resistance to password-only attacks",
+      "A compromised authenticator may need revocation",
+      "Device and session risk can affect the access decision"
     ],
-    "answer": "True",
+    "answer": "MFA alone proves the phone and session are trustworthy",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "Password plus a distinct possession factor qualifies as MFA; multiple passwords alone do not."
+    "explanation": "MFA improves authentication assurance but cannot establish the integrity of an already compromised device or session."
   },
   {
     "question": "True or False: An Advanced Persistent Threat (APT) is a short-term, opportunistic attack targeting random vulnerabilities.",
@@ -118,15 +122,17 @@
     "explanation": "A traffic spike may be legitimate or malicious; investigate traffic patterns, service impact and context before classification."
   },
   {
-    "question": "True or False: Encrypting sensitive data in transit protects against eavesdropping attacks.",
+    "question": "A service uses TLS to a proxy, then sends a customer's records through a plaintext message queue. Which assessment is correct?",
     "options": [
-      "True",
-      "False"
+      "Review protection separately on the queue path",
+      "The first TLS connection protects every subsequent copy",
+      "The queue is encrypted because the client used HTTPS",
+      "The service certificate protects all stored messages"
     ],
-    "answer": "True",
+    "answer": "Review protection separately on the queue path",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "Properly configured and authenticated transport encryption helps prevent passive reading of traffic between its endpoints."
+    "explanation": "Transport encryption protects a specific connection; downstream hops and message storage require appropriate controls."
   },
   {
     "question": "True or False: A vulnerability known to the vendor for years automatically becomes a zero-day each time a customer fails to install its patch.",
@@ -317,15 +323,17 @@
     "explanation": "Expiry can undermine normal certificate validation; it does not itself prove a confidentiality breach."
   },
   {
-    "question": "True or False: A DMZ is designed to isolate public-facing services from the internal network.",
+    "question": "A DMZ server can resolve internal DNS names but must not contact most internal systems. Which control should be reviewed?",
     "options": [
-      "True",
-      "False"
+      "Explicit permitted flows at the DMZ boundary",
+      "The server's public DNS record TTL alone",
+      "Only the external website's certificate expiration",
+      "The DHCP lease duration on the public subnet"
     ],
-    "answer": "True",
+    "answer": "Explicit permitted flows at the DMZ boundary",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "A DMZ is a separate zone for exposed services; restrictive routing and access policies enforce its boundaries."
+    "explanation": "Restrict routed access from exposed services to approved internal dependencies. Name resolution alone neither grants nor denies access to internal systems."
   },
   {
     "question": "An attacker compromises a domain name server, redirecting users to a malicious website. What type of attack is this?",
@@ -483,15 +491,17 @@
     "explanation": "Only traffic routed through the protected tunnel receives its VPN protection."
   },
   {
-    "question": "True or False: The use of salt in password hashing protects against rainbow table attacks.",
+    "question": "Two password hashing systems both use random salts. One uses an inexpensive fast hash and the other an appropriately configured adaptive password hash. Which is more resistant to offline guessing, assuming equal passwords?",
     "options": [
-      "True",
-      "False"
+      "The adaptive password hash",
+      "The fast hash because its computation finishes sooner",
+      "Both are equally resistant because both use salts",
+      "Neither can be compared without knowing the DNS configuration"
     ],
-    "answer": "True",
+    "answer": "The adaptive password hash",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "Unique salts prevent reuse of precomputed password hash tables; they do not prevent all offline guesses."
+    "explanation": "Salts prevent reusable precomputation, whereas an appropriate work factor increases the cost of each individual password guess."
   },
   {
     "question": "True or False: Stored XSS can originate from unsafe server-side rendering of attacker-controlled data.",
@@ -518,15 +528,17 @@
     "explanation": "Lateral movement expands access from an existing compromised identity or system to additional resources."
   },
   {
-    "question": "True or False: Digital certificates provide a mechanism for authenticating the identity of entities over a network.",
+    "question": "An internal service certificate has a trusted issuer and valid dates but lacks the hostname requested by the client. Which decision is correct?",
     "options": [
-      "True",
-      "False"
+      "Reject the identity mismatch",
+      "Accept it because its issuer is trusted",
+      "Accept it because the certificate has not expired",
+      "Use the certificate's serial number as the hostname"
     ],
-    "answer": "True",
+    "answer": "Reject the identity mismatch",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "A digital certificate supports identity authentication when the chain, identity, validity and appropriate usage are verified."
+    "explanation": "A valid trust chain and time period do not replace identity verification. The requested identity must match a permitted certificate name."
   },
   {
     "question": "An attacker exploits a vulnerability in the software supply chain to inject malicious code. What is this type of attack called?",
@@ -542,15 +554,17 @@
     "explanation": "Supply-chain attacks compromise a trusted supplier, dependency, build or distribution process to reach downstream targets."
   },
   {
-    "question": "True or False: A honeypot is used to actively engage with attackers to gather intelligence.",
+    "question": "A decoy identity is accessible to legitimate security scanners but otherwise never used. How should its alert policy be designed?",
     "options": [
-      "True",
-      "False"
+      "Correlate activity against approved scanners and investigate unexpected use",
+      "Treat every scanner event as a confirmed account compromise",
+      "Disable alerting for every internal source",
+      "Allow the decoy identity to access production data"
     ],
-    "answer": "True",
+    "answer": "Correlate activity against approved scanners and investigate unexpected use",
     "difficulty": "Hard",
     "category": "Security+",
-    "explanation": "Honeypots are monitored decoys used for defensive detection and research; interactions must be contained and lawfully managed."
+    "explanation": "Decoy alerts are strongest when expected interactions are explicitly accounted for and the decoy cannot expose production assets."
   },
   {
     "question": "True or False: A VPN prevents eavesdropping on unencrypted traffic after it leaves the VPN tunnel endpoint.",
