@@ -35,17 +35,17 @@
     "explanation": "DHCP commonly assigns IP configuration; DNS resolves names to resource records."
   },
   {
-    "question": "Which command displays a Windows computer's current IP configuration?",
+    "question": "Which Windows command lists active TCP connections and listening ports when used with suitable options?",
     "options": [
-      "ipconfig",
+      "netstat",
       "nslookup",
       "hostname",
-      "netstat"
+      "ipconfig"
     ],
-    "answer": "ipconfig",
+    "answer": "netstat",
     "difficulty": "Easy",
     "category": "Networking Basics",
-    "explanation": "Ipconfig displays IP addresses, subnet masks and default gateways for Windows network interfaces."
+    "explanation": "Netstat can display network connections and listening ports, which is useful for basic diagnostics."
   },
   {
     "question": "True or False: The IP address 127.0.0.1 is used to test the loopback interface on a device.",
@@ -59,17 +59,17 @@
     "explanation": "127.0.0.1 is the conventional IPv4 loopback address; it tests local TCP/IP communication without using a physical network."
   },
   {
-    "question": "A browser connects to an ordinary HTTP website rather than HTTPS. Which default port is expected?",
+    "question": "Which IPv4 header field limits how many routing hops a packet can traverse?",
     "options": [
-      "80",
-      "443",
-      "53",
-      "22"
+      "Time to live (TTL)",
+      "Source port",
+      "Frame check sequence",
+      "DNS record type"
     ],
-    "answer": "80",
+    "answer": "Time to live (TTL)",
     "difficulty": "Easy",
     "category": "Networking Basics",
-    "explanation": "HTTP normally uses TCP 80, whereas HTTPS commonly uses port 443."
+    "explanation": "Routers decrement the IPv4 TTL when forwarding packets. A packet with an exhausted TTL is discarded, preventing indefinite routing loops."
   },
   {
     "question": "True or False: Changing a device's IP address necessarily changes its MAC address.",
@@ -309,7 +309,7 @@
     "answer": "Default gateway configuration",
     "difficulty": "Easy",
     "category": "Networking Basics",
-    "explanation": "Without an appropriate route, a workstation may reach its local subnet but not remote networks."
+    "explanation": "When a workstation has no route to remote networks, it cannot normally reach them. A default gateway provides a route for destinations without a more specific match."
   },
   {
     "question": "True or False: Ethernet is a standard communication protocol for wired networks.",

@@ -143,17 +143,17 @@
     "explanation": "Endpoint security protects individual computing devices using controls such as configuration, malware prevention and monitoring."
   },
   {
-    "question": "A firewall rule permits TCP port 443 but denies port 23. Which service is explicitly permitted by that rule?",
+    "question": "Which fields can a basic IP packet filter use to decide whether to allow traffic?",
     "options": [
-      "HTTPS",
-      "Telnet",
-      "DNS",
-      "SSH"
+      "Source address and destination port",
+      "User's display name and profile image",
+      "File modification date and document title",
+      "Screen resolution and keyboard layout"
     ],
-    "answer": "HTTPS",
+    "answer": "Source address and destination port",
     "difficulty": "Easy",
     "category": "Cybersecurity",
-    "explanation": "HTTPS conventionally uses TCP 443; Telnet conventionally uses TCP 23. A port number alone does not prove which application is running."
+    "explanation": "A basic packet filter can evaluate network addresses, transport ports and protocol information."
   },
   {
     "question": "A colleague leaves an unlocked workstation in a public office. Which action protects the session without closing applications?",
@@ -247,30 +247,30 @@
     "explanation": "An inventory helps teams know what assets exist, who owns them and what must be protected."
   },
   {
-    "question": "Which action is appropriate when an email unexpectedly requests confidential payroll data?",
+    "question": "Which term describes a security event that is not noticed by a detection tool even though it meets the malicious activity criteria?",
     "options": [
-      "Verify the request independently",
-      "Send the data to the reply address",
-      "Open every attachment first",
-      "Ask for the sender's password"
+      "False negative",
+      "False positive",
+      "True negative",
+      "True positive"
     ],
-    "answer": "Verify the request independently",
+    "answer": "False negative",
     "difficulty": "Easy",
     "category": "Cybersecurity",
-    "explanation": "Independent verification via a known contact method reduces impersonation risk."
+    "explanation": "A false negative occurs when a real threat or target event is missed."
   },
   {
-    "question": "Which security objective is affected when a legitimate user cannot reach a required service?",
+    "question": "What is the term for a service remaining operational despite the failure of one component?",
     "options": [
-      "Availability",
-      "Confidentiality",
+      "Fault tolerance",
+      "Data masking",
       "Non-repudiation",
-      "Authenticity"
+      "Password rotation"
     ],
-    "answer": "Availability",
+    "answer": "Fault tolerance",
     "difficulty": "Easy",
     "category": "Cybersecurity",
-    "explanation": "Availability concerns reliable access to information and services by authorized users."
+    "explanation": "Fault tolerance allows a system to continue operating despite certain component failures."
   },
   {
     "question": "What is residual risk?",
@@ -416,17 +416,17 @@
     "explanation": "EDR monitors endpoint activity and supports investigation and response, including isolation where supported."
   },
   {
-    "question": "Which feature of a password manager helps users avoid creating predictable passwords?",
+    "question": "Which type of authentication uses a time-limited code generated from a shared secret and the current time?",
     "options": [
-      "Random password generation",
-      "Automatic screen brightness",
-      "Browser history removal",
-      "Certificate inspection"
+      "TOTP",
+      "TLS",
+      "SAML",
+      "DNSSEC"
     ],
-    "answer": "Random password generation",
+    "answer": "TOTP",
     "difficulty": "Easy",
     "category": "Cybersecurity",
-    "explanation": "A password generator creates random credentials, reducing predictability and helping users maintain unique passwords."
+    "explanation": "Time-based one-time passwords are derived from a shared secret and the current time interval."
   },
   {
     "question": "An attacker impersonates a supplier using a convincing fabricated story. What is the name for that invented scenario?",

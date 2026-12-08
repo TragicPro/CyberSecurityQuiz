@@ -299,17 +299,17 @@
     "explanation": "A bus topology uses a shared backbone medium connecting the nodes."
   },
   {
-    "question": "Which type of network is most suitable for connecting devices within a home?",
+    "question": "Which term describes a network that connects computers, printers and phones within one home?",
     "options": [
-      "LAN",
-      "WAN",
-      "MAN",
-      "SAN"
+      "Local area network",
+      "Metropolitan area network",
+      "Wide area network",
+      "Storage area network"
     ],
-    "answer": "LAN",
+    "answer": "Local area network",
     "difficulty": "Easy",
     "category": "Networking Basics",
-    "explanation": "A home network is normally a LAN, including both wired and wireless devices. A PAN connects devices within a person's immediate vicinity."
+    "explanation": "A home network is a LAN, including wired and wireless devices."
   },
   {
     "question": "What is the main purpose of the ARP protocol?",
@@ -520,17 +520,17 @@
     "explanation": "Network Time Protocol synchronizes clocks, which is important for logs, authentication and time-sensitive services."
   },
   {
-    "question": "Which protocol is specifically designed to resolve host names to IPv6 or IPv4 address records?",
+    "question": "Which address is the IPv6 loopback address?",
     "options": [
-      "DNS",
-      "DHCP",
-      "SMTP",
-      "SNMP"
+      "::1",
+      "fe80::1",
+      "2001:db8::1",
+      "ff02::1"
     ],
-    "answer": "DNS",
+    "answer": "::1",
     "difficulty": "Easy",
     "category": "Networking Basics",
-    "explanation": "DNS provides name resolution through records such as A and AAAA."
+    "explanation": "The IPv6 loopback address is ::1. It identifies the local host without requiring network transmission."
   },
   {
     "question": "What does a switch learn from the source MAC address of an incoming Ethernet frame?",

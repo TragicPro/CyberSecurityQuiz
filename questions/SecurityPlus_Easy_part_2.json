@@ -50,17 +50,17 @@
     "explanation": "A physical smart card is a possession factor. A separate PIN may provide a knowledge factor."
   },
   {
-    "question": "A confidential report is encrypted before sharing. Which CIA objective does this primarily support?",
+    "question": "A company keeps two independent copies of a critical service in separate locations. Which objective does this primarily support?",
     "options": [
-      "Confidentiality",
       "Availability",
-      "Integrity",
-      "Resilience"
+      "Confidentiality",
+      "Non-repudiation",
+      "Authenticity"
     ],
-    "answer": "Confidentiality",
+    "answer": "Availability",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Encryption primarily protects against unauthorized disclosure, though some encryption modes also provide integrity."
+    "explanation": "Redundancy helps maintain service access when one instance or location fails."
   },
   {
     "question": "A written policy defines who may approve access to financial records. What type of control is the written policy?",
@@ -404,17 +404,17 @@
     "explanation": "An approved corporate VPN can provide protected connectivity to permitted internal systems. Encryption applies between tunnel endpoints."
   },
   {
-    "question": "An unknown USB device is found inside a restricted office. What should the employee do with it?",
+    "question": "A visitor needs temporary access to a restricted facility. Which control best limits physical access to the authorized visit?",
     "options": [
-      "Follow the security reporting and handling process",
-      "Connect it to an unused workstation",
-      "Use it to store non-sensitive files",
-      "Take it home for investigation"
+      "Issue a time-limited visitor badge",
+      "Provide a permanent employee badge",
+      "Share another visitor's access card",
+      "Leave the facility doors unlocked"
     ],
-    "answer": "Follow the security reporting and handling process",
+    "answer": "Issue a time-limited visitor badge",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Unknown USB devices can contain malicious software or hardware; authorized security personnel should handle them."
+    "explanation": "Time-limited visitor credentials and appropriate escort procedures limit access to authorized periods and areas."
   },
   {
     "question": "A user reports that their computer is running unusually slow after downloading software from an unverified website. What is the FIRST action the IT team should take?",

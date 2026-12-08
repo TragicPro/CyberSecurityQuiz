@@ -1,16 +1,16 @@
 [
   {
-    "question": "What is the primary purpose of the CIA triad?",
+    "question": "Which document establishes management's expectations for protecting organizational information?",
     "options": [
-      "To ensure confidentiality, integrity, and availability",
-      "To enforce network security policies",
-      "To detect and prevent malware",
-      "To monitor access control"
+      "Information security policy",
+      "Asset depreciation schedule",
+      "Network cabling plan",
+      "Software release calendar"
     ],
-    "answer": "To ensure confidentiality, integrity, and availability",
+    "answer": "Information security policy",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "The CIA triad describes three core information security objectives: confidentiality, integrity and availability."
+    "explanation": "An information security policy sets high-level direction and responsibilities for protecting information."
   },
   {
     "question": "Which objective protects information from unauthorized disclosure?",
@@ -26,43 +26,43 @@
     "explanation": "Confidentiality means preventing unauthorized disclosure of information."
   },
   {
-    "question": "Which attack manipulates human psychology to gain access?",
+    "question": "Which attack involves a person watching someone enter a PIN at a payment terminal?",
     "options": [
-      "Social Engineering",
-      "Phishing",
-      "Man-in-the-Middle",
-      "SQL Injection"
+      "Shoulder surfing",
+      "Tailgating",
+      "Password spraying",
+      "Pharming"
     ],
-    "answer": "Social Engineering",
+    "answer": "Shoulder surfing",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Social engineering exploits human trust and behavior rather than relying solely on technical vulnerabilities."
+    "explanation": "Shoulder surfing captures information by observing another person's actions or screen."
   },
   {
-    "question": "Which example uses distinct authentication factor types?",
+    "question": "A user enters a correct password but has no access to a restricted folder. Which process decides whether they may open it?",
     "options": [
-      "A password and a hardware security key",
-      "A password and a PIN",
-      "Two passwords",
-      "Two security questions"
+      "Authorization",
+      "Authentication",
+      "Identification",
+      "Encryption"
     ],
-    "answer": "A password and a hardware security key",
+    "answer": "Authorization",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "MFA combines two or more distinct factor types, such as knowledge and possession."
+    "explanation": "Authentication establishes identity; authorization determines which actions and resources that identity may access."
   },
   {
-    "question": "What does a vulnerability scanner do?",
+    "question": "Which term measures how quickly an organization can restore a disrupted service?",
     "options": [
-      "Identifies potential weaknesses in a system",
-      "Monitors network traffic for suspicious activity",
-      "Encrypts data for secure transmission",
-      "Blocks unauthorized access"
+      "Recovery time objective",
+      "Recovery point objective",
+      "Mean time between failures",
+      "Data retention period"
     ],
-    "answer": "Identifies potential weaknesses in a system",
+    "answer": "Recovery time objective",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "A vulnerability scanner identifies potential weaknesses for investigation and remediation; findings may need verification."
+    "explanation": "RTO is the target time for restoring a service after a disruption. RPO measures the acceptable data loss window."
   },
   {
     "question": "What is the purpose of hashing in cybersecurity?",
@@ -78,17 +78,17 @@
     "explanation": "A cryptographic hash can be compared with a trusted reference to detect changes; it is not encryption."
   },
   {
-    "question": "What does a firewall do?",
+    "question": "Which security concept uses several independent protective controls so one failure does not expose everything?",
     "options": [
-      "Blocks unauthorized access to a network",
-      "Encrypts sensitive data",
-      "Manages user permissions",
-      "Scans for malware"
+      "Defence in depth",
+      "Risk acceptance",
+      "Single sign-on",
+      "Data deduplication"
     ],
-    "answer": "Blocks unauthorized access to a network",
+    "answer": "Defence in depth",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Firewalls allow or block traffic according to rules and policy."
+    "explanation": "Defence in depth combines multiple complementary safeguards so failure of one does not remove all protection."
   },
   {
     "question": "Which security concept requires two employees to approve a sensitive financial transaction?",
@@ -104,30 +104,30 @@
     "explanation": "Separation of duties divides sensitive responsibilities so one person cannot complete the entire process alone."
   },
   {
-    "question": "What does encryption do?",
+    "question": "Which cryptographic operation transforms data into a fixed-length digest without providing a decryption operation?",
     "options": [
-      "Transforms data into a secure format",
-      "Detects malicious network traffic",
-      "Prevents unauthorized access to a system",
-      "Monitors network activity"
+      "Hashing",
+      "Symmetric encryption",
+      "Asymmetric encryption",
+      "Compression"
     ],
-    "answer": "Transforms data into a secure format",
+    "answer": "Hashing",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Encryption uses a cryptographic key to transform plaintext into ciphertext."
+    "explanation": "A cryptographic hash maps input to a digest. Hashing is not reversible encryption."
   },
   {
-    "question": "What is a phishing attack?",
+    "question": "A company uses dummy customer records in a development environment rather than copying production data. Which benefit is intended?",
     "options": [
-      "An attempt to trick users into revealing sensitive information",
-      "A malware infection through email",
-      "A brute force attack on passwords",
-      "An attempt to flood a network with traffic"
+      "Reduced exposure of real personal data",
+      "Increased application network speed",
+      "Stronger password authentication",
+      "Faster certificate renewal"
     ],
-    "answer": "An attempt to trick users into revealing sensitive information",
+    "answer": "Reduced exposure of real personal data",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Phishing uses deceptive communications to elicit information or unsafe actions."
+    "explanation": "Synthetic or appropriately de-identified test data can reduce unnecessary exposure of sensitive production data."
   },
   {
     "question": "A caller impersonates a director and requests a password reset for someone else's account. What is the safest first action?",
@@ -143,17 +143,17 @@
     "explanation": "Social engineering often exploits authority and urgency. Follow approved identity and authorization procedures regardless of claimed seniority."
   },
   {
-    "question": "Which protocol is used to establish a secure connection over the internet?",
+    "question": "A browser checks the certificate chain to a trusted authority. What does that help establish?",
     "options": [
-      "HTTPS",
-      "FTP",
-      "SMTP",
-      "Telnet"
+      "The certificate's trust relationship",
+      "The website's business reputation",
+      "The user's account permissions",
+      "The server's available storage"
     ],
-    "answer": "HTTPS",
+    "answer": "The certificate's trust relationship",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "HTTPS uses TLS to protect HTTP communications in transit."
+    "explanation": "Certificate chains establish whether the certificate is signed through a trusted authority, subject to other identity and validity checks."
   },
   {
     "question": "What is an example of a corrective security control?",
@@ -195,17 +195,17 @@
     "explanation": "Access controls enforce which identities may access which resources and actions."
   },
   {
-    "question": "What is a Trojan horse in cybersecurity?",
+    "question": "Which software practice reduces the risk of using a dependency with known vulnerabilities?",
     "options": [
-      "Malware disguised as legitimate software",
-      "A self-replicating virus",
-      "A type of phishing attack",
-      "A brute force attack"
+      "Maintain and scan a dependency inventory",
+      "Disable dependency update notifications",
+      "Copy dependency files from unknown websites",
+      "Remove version information from build logs"
     ],
-    "answer": "Malware disguised as legitimate software",
+    "answer": "Maintain and scan a dependency inventory",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "A Trojan masquerades as legitimate software to persuade someone to execute it."
+    "explanation": "Tracking and scanning dependencies helps identify vulnerable versions and informs timely remediation."
   },
   {
     "question": "What does a digital signature help verify?",
@@ -299,43 +299,43 @@
     "explanation": "Full-disk encryption protects data at rest when the device is secured; it does not replace backups or endpoint protection."
   },
   {
-    "question": "Which type of malware collects sensitive information such as keystrokes and sends it to attackers?",
+    "question": "Which type of software records keys pressed on a keyboard?",
     "options": [
-      "Spyware",
-      "Trojan Horse",
-      "Adware",
-      "Rootkit"
+      "Keylogger",
+      "Network scanner",
+      "File archiver",
+      "Packet router"
     ],
-    "answer": "Spyware",
+    "answer": "Keylogger",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Spyware secretly collects information or monitors activity; a keylogger is one possible form."
+    "explanation": "A keylogger captures keystrokes and can expose typed credentials or other sensitive information."
   },
   {
-    "question": "What does the principle of least privilege enforce?",
+    "question": "Which control requires a second person to review a privileged configuration change before deployment?",
     "options": [
-      "Users are granted only the access necessary to perform their jobs",
-      "All users have full access to all resources",
-      "Only administrators have access to the network",
-      "Users must change passwords frequently"
+      "Independent change approval",
+      "Password reuse prevention",
+      "Automatic log deletion",
+      "Public key encryption"
     ],
-    "answer": "Users are granted only the access necessary to perform their jobs",
+    "answer": "Independent change approval",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Least privilege limits access to what is necessary for authorized duties."
+    "explanation": "Independent review reduces the chance that one person makes an unauthorized or erroneous privileged change."
   },
   {
-    "question": "What does the term 'shoulder surfing' refer to?",
+    "question": "Which physical control helps prevent printed confidential records being read after disposal?",
     "options": [
-      "Observing someone's screen or keyboard to steal information",
-      "Hacking into a network via a physical connection",
-      "Interfering with network signals",
-      "Using malware to monitor email traffic"
+      "Secure document shredding",
+      "Badge-based entrance access",
+      "Screen privacy filter",
+      "Automatic screen locking"
     ],
-    "answer": "Observing someone's screen or keyboard to steal information",
+    "answer": "Secure document shredding",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Shoulder surfing means observing screens, keyboards or other activity to capture sensitive information."
+    "explanation": "Secure destruction protects sensitive physical records after their useful life."
   },
   {
     "question": "Which technique helps prevent identical passwords from producing identical stored password hashes?",
@@ -377,17 +377,17 @@
     "explanation": "A risk register records risks and their assessment, ownership and planned treatment."
   },
   {
-    "question": "What is the purpose of patch management in cybersecurity?",
+    "question": "Which action verifies whether a security patch was successfully applied to a managed computer?",
     "options": [
-      "To apply updates that fix security vulnerabilities and bugs",
-      "To encrypt network traffic for secure transmission",
-      "To monitor the performance of applications",
-      "To track and manage user permissions"
+      "Check installed version and compliance status",
+      "Read only the change request title",
+      "Count the number of restart notifications",
+      "Compare the computer's screen resolution"
     ],
-    "answer": "To apply updates that fix security vulnerabilities and bugs",
+    "answer": "Check installed version and compliance status",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Patch management identifies, tests, deploys and verifies updates according to risk and organizational policy."
+    "explanation": "Patch verification checks that the intended update or version is actually installed and meets the applicable policy."
   },
   {
     "question": "Which recovery metric defines the maximum acceptable period of data loss measured in time?",
