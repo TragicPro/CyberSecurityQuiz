@@ -38,14 +38,15 @@
   {
     "question": "What is a zero-day vulnerability?",
     "options": [
-      "A flaw exploited before a fix is available",
-      "A vulnerability discovered on the day of attack",
-      "An unpatched system vulnerability",
-      "An old vulnerability that is re-exploited"
+      "A previously unknown flaw with no available fix",
+      "A documented flaw with a widely deployed patch",
+      "A planned change with no known defect",
+      "A failed login with no identified vulnerability"
     ],
-    "answer": "A flaw exploited before a fix is available",
+    "answer": "A previously unknown flaw with no available fix",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A zero-day vulnerability is a flaw not yet known to those responsible for fixing it; exploitation is not required for the flaw to exist."
   },
   {
     "question": "What is SQL Injection?",
@@ -62,14 +63,15 @@
   {
     "question": "What is a buffer overflow attack?",
     "options": [
-      "Exploiting excessive memory allocation",
-      "Flooding the network with data",
-      "Decrypting secure traffic",
-      "Injecting SQL commands"
+      "Writing beyond the bounds of an allocated buffer",
+      "Requesting a larger allocation within allowed limits",
+      "Exhausting CPU resources with normal requests",
+      "Reading an encrypted file without its key"
     ],
-    "answer": "Exploiting excessive memory allocation",
+    "answer": "Writing beyond the bounds of an allocated buffer",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A buffer overflow occurs when data exceeds a buffer's bounds and can corrupt adjacent memory."
   },
   {
     "question": "Which tool monitors network traffic for suspicious activity?",
@@ -371,7 +373,6 @@
     "difficulty": "Hard",
     "category": "Cybersecurity"
   },
-
   {
     "question": "Your organization’s database logs show repeated failed login attempts from a single IP address outside business hours. What should the immediate action be?",
     "options": [

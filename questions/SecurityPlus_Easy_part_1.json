@@ -91,17 +91,17 @@
     "explanation": "Firewalls allow or block traffic according to rules and policy."
   },
   {
-    "question": "What is a brute force attack?",
+    "question": "Which security concept requires two employees to approve a sensitive financial transaction?",
     "options": [
-      "An attack that tries all possible password combinations",
-      "An attack that floods a network with traffic",
-      "An attack that exploits a software vulnerability",
-      "An attack that manipulates users to reveal sensitive information"
+      "Separation of duties",
+      "Single sign-on",
+      "Implicit trust",
+      "Risk acceptance"
     ],
-    "answer": "An attack that tries all possible password combinations",
+    "answer": "Separation of duties",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "Brute force systematically tries possible passwords or keys."
+    "explanation": "Separation of duties divides sensitive responsibilities so one person cannot complete the entire process alone."
   },
   {
     "question": "What does encryption do?",
@@ -364,17 +364,17 @@
     "explanation": "An IDS detects and alerts on potential intrusions; an intrusion prevention system can also take blocking actions."
   },
   {
-    "question": "What does the acronym VPN stand for?",
+    "question": "Which document records the identified risks, their owners and planned treatments?",
     "options": [
-      "Virtual Private Network",
-      "Virtual Protocol Node",
-      "Verified Private Network",
-      "Verified Protocol Node"
+      "Risk register",
+      "Network diagram",
+      "Access log",
+      "Service catalogue"
     ],
-    "answer": "Virtual Private Network",
+    "answer": "Risk register",
     "difficulty": "Easy",
     "category": "SecurityPlus",
-    "explanation": "A VPN creates a logical private network, typically with an encrypted tunnel over another network."
+    "explanation": "A risk register records risks and their assessment, ownership and planned treatment."
   },
   {
     "question": "What is the purpose of patch management in cybersecurity?",

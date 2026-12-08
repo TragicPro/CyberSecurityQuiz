@@ -1,15 +1,16 @@
 [
   {
-    "question": "What is a zero-day vulnerability?",
+    "question": "A critical unpatched flaw affects an internet-facing service. A vendor fix is not yet available. What is the best interim risk treatment?",
     "options": [
-      "A flaw exploited before a patch is available",
-      "A misconfiguration in a system",
-      "An outdated operating system vulnerability",
-      "An attack that occurs without warning"
+      "Restrict exposure and apply verified compensating controls",
+      "Wait for the next routine patch cycle",
+      "Disable logging to reduce overhead",
+      "Publish the affected service on additional interfaces"
     ],
-    "answer": "A flaw exploited before a patch is available",
+    "answer": "Restrict exposure and apply verified compensating controls",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Compensating controls can reduce exploitability while a permanent fix is unavailable; validate mitigations and monitor for compromise."
   },
   {
     "question": "What is the main purpose of a honeypot?",
@@ -60,16 +61,17 @@
     "category": "SecurityPlus"
   },
   {
-    "question": "What is a buffer overflow attack?",
+    "question": "A build pipeline must prevent unauthorized changes to software artefacts before deployment. Which control provides the strongest integrity evidence?",
     "options": [
-      "An attack that exploits excessive memory allocation",
-      "An attack that floods a network with data",
-      "An attack that encrypts sensitive files",
-      "An attack that manipulates input fields"
+      "Verify signed artefacts against trusted build provenance",
+      "Require a longer artefact filename",
+      "Compare the artefact size with yesterday's build",
+      "Store the artefact in a compressed archive"
     ],
-    "answer": "An attack that exploits excessive memory allocation",
+    "answer": "Verify signed artefacts against trusted build provenance",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Verified signatures and provenance tie an artefact to a trusted build process and help detect tampering."
   },
   {
     "question": "Which protocol is responsible for securing email communication?",
@@ -168,16 +170,17 @@
     "category": "SecurityPlus"
   },
   {
-    "question": "What is the purpose of an air-gapped system?",
+    "question": "A restricted network permits updates through removable media only. Which control best reduces malware introduction during updates?",
     "options": [
-      "To isolate a computer or network from external connections for security",
-      "To encrypt sensitive data during transit",
-      "To block unauthorized access to applications",
-      "To monitor and log network activity"
+      "Verify signed updates and scan media through an approved transfer process",
+      "Allow any media labelled with the vendor name",
+      "Rely solely on the absence of internet connectivity",
+      "Disable endpoint monitoring during updates"
     ],
-    "answer": "To isolate a computer or network from external connections for security",
+    "answer": "Verify signed updates and scan media through an approved transfer process",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Air gaps reduce network exposure but do not eliminate supply-chain or removable-media risks; controlled transfers and verification are essential."
   },
   {
     "question": "What does a honeynet consist of?",
@@ -191,80 +194,122 @@
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
-
   {
     "question": "True or False: Transport Layer Security (TLS) ensures both encryption and integrity for data in transit.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An employee reports that their email was used to send unauthorized messages. Upon investigation, the attacker used stolen session cookies. What type of attack is this?",
-    "options": [ "Session Hijacking", "Man-in-the-middle", "Credential Stuffing", "Ransomware" ],
+    "options": [
+      "Session Hijacking",
+      "Man-in-the-middle",
+      "Credential Stuffing",
+      "Ransomware"
+    ],
     "answer": "Session Hijacking",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A SIEM system collects and analyzes security events in real time for incident detection and response.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "Your organization needs to enforce policies to ensure employees only access applications relevant to their role. What security model should be implemented?",
-    "options": [ "Role-Based Access Control (RBAC)", "Discretionary Access Control (DAC)", "Mandatory Access Control (MAC)", "Attribute-Based Access Control (ABAC)" ],
+    "options": [
+      "Role-Based Access Control (RBAC)",
+      "Discretionary Access Control (DAC)",
+      "Mandatory Access Control (MAC)",
+      "Attribute-Based Access Control (ABAC)"
+    ],
     "answer": "Role-Based Access Control (RBAC)",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A digital certificate contains the public key and information about the certificate holder.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "A security team uses an IDS to monitor traffic. However, it fails to detect a legitimate attack. What is this an example of?",
-    "options": [ "False Negative", "False Positive", "True Negative", "True Positive" ],
+    "options": [
+      "False Negative",
+      "False Positive",
+      "True Negative",
+      "True Positive"
+    ],
     "answer": "False Negative",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A zero-day exploit targets vulnerabilities that are known and already patched by the vendor.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker sends phishing emails to senior executives with fake invoices to obtain sensitive information. What type of phishing is this?",
-    "options": [ "Whaling", "Spear Phishing", "Vishing", "Pretexting" ],
+    "options": [
+      "Whaling",
+      "Spear Phishing",
+      "Vishing",
+      "Pretexting"
+    ],
     "answer": "Whaling",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Enabling multi-factor authentication (MFA) reduces the risk of account compromise even if credentials are stolen.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker exploits a vulnerability in an IoT device to access other systems on the network. What is this technique called?",
-    "options": [ "Pivoting", "Lateral Movement", "Privilege Escalation", "Phishing" ],
+    "options": [
+      "Pivoting",
+      "Lateral Movement",
+      "Privilege Escalation",
+      "Phishing"
+    ],
     "answer": "Pivoting",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Encrypting data at rest and in transit ensures complete protection from data breaches.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -283,167 +328,256 @@
   },
   {
     "question": "True or False: Disabling unused ports on a switch is a best practice to prevent unauthorized access.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker gains access to a secure network using an employee's stolen credentials. What type of threat is this?",
-    "options": [ "Insider Threat", "Credential Stuffing", "Advanced Persistent Threat (APT)", "Social Engineering" ],
+    "options": [
+      "Insider Threat",
+      "Credential Stuffing",
+      "Advanced Persistent Threat (APT)",
+      "Social Engineering"
+    ],
     "answer": "Credential Stuffing",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A DMZ is used to host public-facing services, isolating them from the internal network.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
-
   {
     "question": "A user receives a pop-up on their computer claiming their system is infected and asking for immediate payment to remove malware. What type of attack is this?",
-    "options": [ "Scareware", "Ransomware", "Adware", "Trojan" ],
+    "options": [
+      "Scareware",
+      "Ransomware",
+      "Adware",
+      "Trojan"
+    ],
     "answer": "Scareware",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A hot site is a fully operational backup location that can be activated immediately during a disaster.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker compromises a public Wi-Fi network and intercepts traffic to capture login credentials. What type of attack is this?",
-    "options": [ "Man-in-the-middle", "Session Fixation", "Brute Force", "DNS Spoofing" ],
+    "options": [
+      "Man-in-the-middle",
+      "Session Fixation",
+      "Brute Force",
+      "DNS Spoofing"
+    ],
     "answer": "Man-in-the-middle",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Implementing data loss prevention (DLP) can prevent sensitive data from being transmitted outside the organization without authorization.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker uses social engineering to gather information about an organization and tailgates into a secure building. What type of threat does this represent?",
-    "options": [ "Physical Security Breach", "Insider Threat", "Privilege Escalation", "Phishing" ],
+    "options": [
+      "Physical Security Breach",
+      "Insider Threat",
+      "Privilege Escalation",
+      "Phishing"
+    ],
     "answer": "Physical Security Breach",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Security baselines are used to establish the minimum acceptable security configurations for systems.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "A security administrator discovers that employees are connecting unauthorized personal devices to the corporate network. Which security measure can prevent this?",
-    "options": [ "Network Access Control (NAC)", "Firewalls", "Antivirus Software", "Intrusion Detection System (IDS)" ],
+    "options": [
+      "Network Access Control (NAC)",
+      "Firewalls",
+      "Antivirus Software",
+      "Intrusion Detection System (IDS)"
+    ],
     "answer": "Network Access Control (NAC)",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: In a risk assessment, a threat is any potential danger to an asset.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker hides malicious code inside an image file and sends it to a victim. What technique is being used?",
-    "options": [ "Steganography", "Polymorphism", "Code Injection", "Ransomware" ],
+    "options": [
+      "Steganography",
+      "Polymorphism",
+      "Code Injection",
+      "Ransomware"
+    ],
     "answer": "Steganography",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Endpoint detection and response (EDR) solutions focus on monitoring and protecting individual devices in real-time.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker uses a compromised account to send malicious emails to other employees within an organization. What is this attack called?",
-    "options": [ "Internal Phishing", "Spoofing", "Watering Hole", "Credential Stuffing" ],
+    "options": [
+      "Internal Phishing",
+      "Spoofing",
+      "Watering Hole",
+      "Credential Stuffing"
+    ],
     "answer": "Internal Phishing",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A sandbox environment is used to safely test suspicious files and applications.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "Your organization needs to ensure secure communication between remote workers and the corporate network. What should be implemented?",
-    "options": [ "VPN", "RADIUS", "TLS", "Antivirus" ],
+    "options": [
+      "VPN",
+      "RADIUS",
+      "TLS",
+      "Antivirus"
+    ],
     "answer": "VPN",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Disabling unnecessary services on a server can reduce the attack surface.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker uses a fake website to mimic a legitimate login page, capturing credentials when users enter them. What type of attack is this?",
-    "options": [ "Pharming", "Spoofing", "Keylogging", "Privilege Escalation" ],
+    "options": [
+      "Pharming",
+      "Spoofing",
+      "Keylogging",
+      "Privilege Escalation"
+    ],
     "answer": "Pharming",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: A full backup includes all files regardless of whether they have been modified since the last backup.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "A security analyst notices a large number of failed login attempts on a system from multiple locations. What type of attack might this indicate?",
-    "options": [ "Brute Force", "Insider Threat", "Phishing", "Privilege Escalation" ],
+    "options": [
+      "Brute Force",
+      "Insider Threat",
+      "Phishing",
+      "Privilege Escalation"
+    ],
     "answer": "Brute Force",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Using a unique, long passphrase for each account improves password security.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "An attacker floods a system with more data than it can handle, causing it to crash. What type of attack is this?",
-    "options": [ "Buffer Overflow", "DDoS", "Logic Bomb", "Man-in-the-middle" ],
+    "options": [
+      "Buffer Overflow",
+      "DDoS",
+      "Logic Bomb",
+      "Man-in-the-middle"
+    ],
     "answer": "Buffer Overflow",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: Token-based authentication provides an additional layer of security by requiring a physical or software token.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
-
   {
     "question": "An attacker exploits a vulnerability in an outdated database server to inject malicious code, enabling unauthorized data access. What is the best immediate action to mitigate this type of threat?",
     "options": [
@@ -458,7 +592,10 @@
   },
   {
     "question": "True or False: Anomaly-based intrusion detection systems (IDS) can generate alerts for new, previously unknown threats.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -489,7 +626,10 @@
   },
   {
     "question": "True or False: A logic bomb is triggered by a specific event or condition, such as a user logging in or a certain date.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -508,7 +648,10 @@
   },
   {
     "question": "True or False: A public key infrastructure (PKI) is necessary for implementing asymmetric encryption.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -527,21 +670,32 @@
   },
   {
     "question": "True or False: A watering hole attack compromises websites commonly visited by the targeted organization.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "Your organization needs to securely transmit sensitive data over an untrusted network. Which protocol should be used?",
-    "options": [ "TLS", "FTP", "HTTP", "ICMP" ],
+    "options": [
+      "TLS",
+      "FTP",
+      "HTTP",
+      "ICMP"
+    ],
     "answer": "TLS",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   },
   {
     "question": "True or False: An advanced persistent threat (APT) refers to a prolonged, targeted attack by a well-resourced adversary.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -560,7 +714,10 @@
   },
   {
     "question": "True or False: A disaster recovery plan (DRP) focuses on restoring critical systems and minimizing downtime after an incident.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
@@ -579,11 +736,12 @@
   },
   {
     "question": "True or False: File integrity monitoring (FIM) helps detect unauthorized changes to critical system files.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
     "category": "SecurityPlus"
   }
- 
- 
 ]

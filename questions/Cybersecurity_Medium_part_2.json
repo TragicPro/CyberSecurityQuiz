@@ -119,7 +119,6 @@
     "difficulty": "Medium",
     "category": "Cybersecurity"
   },
-
   {
     "question": "What is the purpose of penetration testing?",
     "options": [
@@ -133,22 +132,21 @@
     "category": "Cybersecurity"
   },
   {
-    "question": "What is the difference between symmetric and asymmetric encryption?",
+    "question": "An application must encrypt a large archive and let only one recipient decrypt it. Which design is most appropriate?",
     "options": [
-      "Symmetric uses one key for encryption and decryption; asymmetric uses two keys",
-      "Symmetric is slower than asymmetric encryption",
-      "Asymmetric encryption requires a secure channel for key exchange",
-      "Symmetric encryption is only used for digital signatures"
+      "Encrypt the archive symmetrically and protect its key with the recipient's public key",
+      "Encrypt the archive using the sender's private key",
+      "Hash the archive and send only its digest",
+      "Use a shared password published with the archive"
     ],
-    "answer": "Symmetric uses one key for encryption and decryption; asymmetric uses two keys",
+    "answer": "Encrypt the archive symmetrically and protect its key with the recipient's public key",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Hybrid encryption combines efficient symmetric encryption with public-key protection of the session key."
   },
-
   {
     "question": "What is a zero-day exploit?",
     "options": [
-
       "A phishing attack targeting specific individuals",
       "An attack that exploits an unknown software vulnerability",
       "A brute force attack used to crack passwords",
@@ -230,7 +228,6 @@
     "difficulty": "Medium",
     "category": "Cybersecurity"
   },
-
   {
     "question": "What is the purpose of a risk assessment in cybersecurity?",
     "options": [
