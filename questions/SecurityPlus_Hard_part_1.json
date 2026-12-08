@@ -13,52 +13,56 @@
     "explanation": "Compensating controls can reduce exploitability while a permanent fix is unavailable; validate mitigations and monitor for compromise."
   },
   {
-    "question": "What is the main purpose of a honeypot?",
+    "question": "A decoy service has no legitimate users. A vulnerability scanner hits it during an approved scan. What is the appropriate classification?",
     "options": [
-      "To attract attackers and study their methods",
-      "To encrypt sensitive data",
-      "To monitor legitimate network traffic",
-      "To provide high availability of resources"
+      "A known authorized interaction, after verification",
+      "A confirmed intrusion requiring full shutdown",
+      "Proof that the scanner is compromised",
+      "A failed decoy deployment"
     ],
-    "answer": "To attract attackers and study their methods",
+    "answer": "A known authorized interaction, after verification",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Decoy alerts need context; an approved scan can trigger them without malicious activity."
   },
   {
-    "question": "What type of attack exploits input fields to execute malicious code?",
+    "question": "A parameterized query is used for values but a table name is built from user input. What additional safeguard is appropriate?",
     "options": [
-      "SQL Injection",
-      "Cross-Site Scripting (XSS)",
-      "Brute Force Attack",
-      "Man-in-the-Middle Attack"
+      "Map the table selection to an approved identifier allowlist",
+      "Apply HTML encoding to database identifiers",
+      "Disable TLS on the database connection",
+      "Hash every table name at runtime"
     ],
-    "answer": "SQL Injection",
+    "answer": "Map the table selection to an approved identifier allowlist",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Parameters generally bind values rather than SQL identifiers; use an allowlisted mapping for dynamic identifiers."
   },
   {
-    "question": "What is the primary purpose of a DMZ in a network?",
+    "question": "A DMZ service requires outbound access for updates. Which design minimizes exposure?",
     "options": [
-      "To isolate public-facing servers",
-      "To prevent phishing attacks",
-      "To block all external traffic",
-      "To perform vulnerability scans"
+      "Restrict egress to approved update destinations and services",
+      "Allow all outbound connections indefinitely",
+      "Route update traffic directly into every internal subnet",
+      "Share a general-purpose administrator proxy account"
     ],
-    "answer": "To isolate public-facing servers",
+    "answer": "Restrict egress to approved update destinations and services",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Limit the required egress, authenticate updates and monitor exceptions."
   },
   {
-    "question": "What does a botnet consist of?",
+    "question": "A fleet of cameras receives identical commands from a common controller. What evidence supports botnet classification?",
     "options": [
-      "Compromised devices controlled by an attacker",
-      "Encrypted data packets",
-      "A secure network of devices",
-      "A database of malware signatures"
+      "Unauthorized coordinated control of the devices",
+      "Identical firmware versions alone",
+      "A shared vendor domain alone",
+      "Normal scheduled maintenance"
     ],
-    "answer": "Compromised devices controlled by an attacker",
+    "answer": "Unauthorized coordinated control of the devices",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Botnets involve compromised devices under unauthorized coordinated control; shared infrastructure alone is not conclusive."
   },
   {
     "question": "A build pipeline must prevent unauthorized changes to software artefacts before deployment. Which control provides the strongest integrity evidence?",
@@ -74,100 +78,108 @@
     "explanation": "Verified signatures and provenance tie an artefact to a trusted build process and help detect tampering."
   },
   {
-    "question": "Which protocol is responsible for securing email communication?",
+    "question": "Two mail clients exchange digitally signed messages using certificates. Which standard provides message-level signing and encryption?",
     "options": [
-      "Secure/Multipurpose Internet Mail Extensions (S/MIME)",
-      "Post Office Protocol (POP3)",
-      "File Transfer Protocol (FTP)",
-      "Hypertext Transfer Protocol Secure (HTTPS)"
+      "S/MIME",
+      "STARTTLS",
+      "SPF",
+      "DMARC"
     ],
-    "answer": "Secure/Multipurpose Internet Mail Extensions (S/MIME)",
+    "answer": "S/MIME",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "S/MIME provides message-level cryptographic protection using certificates; transport TLS and domain authentication serve different purposes."
   },
   {
-    "question": "Which security model focuses on preventing unauthorized access to information?",
+    "question": "A subject cleared as Secret must not read Top Secret data or write Secret data to an Unclassified file. Which model expresses these confidentiality rules?",
     "options": [
-      "Bell-LaPadula Model",
-      "Clark-Wilson Model",
-      "Biba Model",
-      "Access Control Matrix"
+      "Bell-LaPadula",
+      "Biba",
+      "Clark-Wilson",
+      "Discretionary access control"
     ],
-    "answer": "Bell-LaPadula Model",
+    "answer": "Bell-LaPadula",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Bell-LaPadula's simple-security and star properties are commonly summarized as no read up and no write down."
   },
   {
-    "question": "Which tool is commonly used for analyzing and aggregating security logs?",
+    "question": "A security dashboard must correlate identity, firewall and application records. Which design feature matters more than the vendor name?",
     "options": [
-      "Splunk",
-      "Wireshark",
-      "Metasploit",
-      "Nmap"
+      "Normalized fields and reliable time correlation",
+      "A common chart colour for every source",
+      "Retention of only the highest-volume source",
+      "Storing every event without parsing it"
     ],
-    "answer": "Splunk",
+    "answer": "Normalized fields and reliable time correlation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SIEM products such as Splunk can correlate data; useful results require adequate coverage, parsing and consistent timestamps."
   },
   {
-    "question": "What is the purpose of a hot site in disaster recovery planning?",
+    "question": "A hot recovery site has synchronized data, but its identity provider is unavailable. Which conclusion is correct?",
     "options": [
-      "To provide a fully operational backup site ready for immediate use",
-      "To serve as a secure data storage facility",
-      "To encrypt backup files during transit",
-      "To store archived data indefinitely"
+      "Recovery readiness depends on supporting services too",
+      "A hot site always guarantees immediate service recovery",
+      "All data must be restored from offline tape",
+      "The RPO is automatically breached"
     ],
-    "answer": "To provide a fully operational backup site ready for immediate use",
+    "answer": "Recovery readiness depends on supporting services too",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A hot site reduces preparation time, but dependencies and tested failover determine actual recovery."
   },
   {
-    "question": "What does the term 'man-in-the-browser attack' refer to?",
+    "question": "Malware changes payment details inside a user's browser after a legitimate login. Which control can help detect the manipulation?",
     "options": [
-      "An attack where malware intercepts communication between a user and their browser",
-      "An attack that floods a browser with pop-ups",
-      "An attack where a hacker takes control of a web server",
-      "An attack that exploits outdated browser plugins"
+      "Independent transaction confirmation of amount and recipient",
+      "A valid website certificate alone",
+      "A longer session lifetime",
+      "A browser cache reset alone"
     ],
-    "answer": "An attack where malware intercepts communication between a user and their browser",
+    "answer": "Independent transaction confirmation of amount and recipient",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Man-in-the-browser malware can modify transactions inside a trusted session; independent transaction confirmation helps reveal the change."
   },
   {
-    "question": "What is a rainbow table attack used for?",
+    "question": "Two equal passwords have distinct salts and different hashes. What does this prevent most directly?",
     "options": [
-      "Cracking hashed passwords by using precomputed hash values",
-      "Stealing session tokens during a network transmission",
-      "Executing code on a vulnerable web application",
-      "Flooding a network with traffic to cause downtime"
+      "Reuse of one precomputed password-hash table across both accounts",
+      "All possible offline guessing attempts",
+      "Every online credential stuffing attempt",
+      "Recovery of the salt by a database reader"
     ],
-    "answer": "Cracking hashed passwords by using precomputed hash values",
+    "answer": "Reuse of one precomputed password-hash table across both accounts",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unique salts defeat reusable precomputed mappings; adaptive hashing and strong passwords remain important."
   },
   {
-    "question": "What is the primary function of a rootkit?",
+    "question": "A privileged rootkit is suspected after conflicting process lists appear. Which approach is most reliable?",
     "options": [
-      "To hide malicious activity and maintain privileged access",
-      "To encrypt sensitive data for secure storage",
-      "To monitor network traffic for anomalies",
-      "To analyze system logs for threats"
+      "Compare independent telemetry and trusted forensic acquisition",
+      "Trust only the potentially compromised host's task manager",
+      "Delete the hidden processes immediately without evidence",
+      "Reinstall unrelated workstations"
     ],
-    "answer": "To hide malicious activity and maintain privileged access",
+    "answer": "Compare independent telemetry and trusted forensic acquisition",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A rootkit can conceal local state; independent evidence is valuable."
   },
   {
-    "question": "What is the purpose of a session hijacking attack?",
+    "question": "A stolen browser cookie is replayed from another machine. Which property is missing from this bearer-token design?",
     "options": [
-      "To take control of a user's active session and impersonate them",
-      "To disable an application by overloading its session handling",
-      "To encrypt all session data on the fly",
-      "To block legitimate users from accessing a session"
+      "Binding the token to its legitimate client",
+      "Encryption of the user's stored files",
+      "Rotation of the server's DNS records",
+      "More complex user passwords"
     ],
-    "answer": "To take control of a user's active session and impersonate them",
+    "answer": "Binding the token to its legitimate client",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A bearer token is usable by whoever possesses it until invalidated; sender-constrained tokens can reduce replay where supported."
   },
   {
     "question": "A restricted network permits updates through removable media only. Which control best reduces malware introduction during updates?",
@@ -183,16 +195,17 @@
     "explanation": "Air gaps reduce network exposure but do not eliminate supply-chain or removable-media risks; controlled transfers and verification are essential."
   },
   {
-    "question": "What does a honeynet consist of?",
+    "question": "A honeynet uses several simulated hosts. Why make their interaction patterns realistic?",
     "options": [
-      "Multiple honeypots designed to trap attackers",
-      "A single secure network for storing sensitive data",
-      "A cloud-based security system for monitoring threats",
-      "An automated system for patch management"
+      "To produce credible decoys and useful detection context",
+      "To replace production backups",
+      "To eliminate the need for isolation",
+      "To prove every connection is malicious"
     ],
-    "answer": "Multiple honeypots designed to trap attackers",
+    "answer": "To produce credible decoys and useful detection context",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Realistic decoys can attract meaningful interactions, but alerts still need validation and containment."
   },
   {
     "question": "True or False: Transport Layer Security (TLS) ensures both encryption and integrity for data in transit.",
@@ -202,7 +215,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Correctly configured modern TLS protects confidentiality and integrity between endpoints; it does not protect data after decryption."
   },
   {
     "question": "An employee reports that their email was used to send unauthorized messages. Upon investigation, the attacker used stolen session cookies. What type of attack is this?",
@@ -214,7 +228,8 @@
     ],
     "answer": "Session Hijacking",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Stolen authenticated cookies allow session reuse without necessarily needing the password. Revoke sessions and investigate access."
   },
   {
     "question": "True or False: A SIEM system collects and analyzes security events in real time for incident detection and response.",
@@ -224,7 +239,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SIEM aggregates and correlates security telemetry, subject to ingestion delays and source coverage."
   },
   {
     "question": "Your organization needs to enforce policies to ensure employees only access applications relevant to their role. What security model should be implemented?",
@@ -236,7 +252,8 @@
     ],
     "answer": "Role-Based Access Control (RBAC)",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "RBAC assigns permissions to defined roles; users receive the approved roles appropriate to their work."
   },
   {
     "question": "True or False: A digital certificate contains the public key and information about the certificate holder.",
@@ -246,7 +263,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A public-key certificate binds a public key to identity information under a trust model; it does not contain the private key."
   },
   {
     "question": "A security team uses an IDS to monitor traffic. However, it fails to detect a legitimate attack. What is this an example of?",
@@ -258,7 +276,8 @@
     ],
     "answer": "False Negative",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A false negative occurs when an actual attack or target event is missed."
   },
   {
     "question": "True or False: A zero-day exploit targets vulnerabilities that are known and already patched by the vendor.",
@@ -268,7 +287,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A known flaw with an available patch is not automatically zero-day; assess exploitability and exposure separately."
   },
   {
     "question": "An attacker sends phishing emails to senior executives with fake invoices to obtain sensitive information. What type of phishing is this?",
@@ -280,7 +300,8 @@
     ],
     "answer": "Whaling",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Whaling is targeted phishing aimed at high-profile individuals. The subject matter alone does not establish the target's status."
   },
   {
     "question": "True or False: Enabling multi-factor authentication (MFA) reduces the risk of account compromise even if credentials are stolen.",
@@ -290,7 +311,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "MFA reduces password-only compromise risk, but stolen sessions, deceptive consent and weak factors can still be exploited."
   },
   {
     "question": "An attacker exploits a vulnerability in an IoT device to access other systems on the network. What is this technique called?",
@@ -302,7 +324,8 @@
     ],
     "answer": "Pivoting",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Pivoting uses a compromised foothold to reach additional resources; segmentation and access controls limit this."
   },
   {
     "question": "True or False: Encrypting data at rest and in transit ensures complete protection from data breaches.",
@@ -312,7 +335,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Encryption does not prevent unauthorized access through legitimate decryption paths, loss of availability or all other attack vectors."
   },
   {
     "question": "Your company implements a public key infrastructure (PKI). What is the main role of a Certificate Authority (CA)?",
@@ -324,7 +348,8 @@
     ],
     "answer": "Issue and revoke digital certificates",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A CA issues certificates and supports certificate lifecycle and revocation processes; relying parties must validate trust and identity."
   },
   {
     "question": "True or False: Disabling unused ports on a switch is a best practice to prevent unauthorized access.",
@@ -334,19 +359,21 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Disabling unused switch ports reduces unauthorized physical connectivity; additional admission controls remain necessary."
   },
   {
-    "question": "An attacker gains access to a secure network using an employee's stolen credentials. What type of threat is this?",
+    "question": "A sign-in succeeds using stolen credentials. What evidence is needed to specifically classify the attack as credential stuffing?",
     "options": [
-      "Insider Threat",
-      "Credential Stuffing",
-      "Advanced Persistent Threat (APT)",
-      "Social Engineering"
+      "Evidence of previously leaked credential pairs being reused",
+      "Evidence of a valid password alone",
+      "Evidence that the account has administrative rights",
+      "Evidence that the source IP is external"
     ],
-    "answer": "Credential Stuffing",
+    "answer": "Evidence of previously leaked credential pairs being reused",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Credential stuffing specifically reuses exposed credential pairs; stolen credentials alone do not establish that technique."
   },
   {
     "question": "True or False: A DMZ is used to host public-facing services, isolating them from the internal network.",
@@ -356,7 +383,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A DMZ isolates exposed services using network boundaries and restricted flows; placement alone does not enforce isolation."
   },
   {
     "question": "A user receives a pop-up on their computer claiming their system is infected and asking for immediate payment to remove malware. What type of attack is this?",
@@ -368,17 +396,19 @@
     ],
     "answer": "Scareware",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Scareware uses alarming false or misleading warnings to pressure a user into payment or unsafe actions."
   },
   {
-    "question": "True or False: A hot site is a fully operational backup location that can be activated immediately during a disaster.",
+    "question": "True or False: A hot site guarantees the recovery time objective is met without a failover exercise.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A hot site provides readiness, but dependencies, data consistency and tested procedures determine whether the objective is achieved."
   },
   {
     "question": "An attacker compromises a public Wi-Fi network and intercepts traffic to capture login credentials. What type of attack is this?",
@@ -390,7 +420,8 @@
     ],
     "answer": "Man-in-the-middle",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Interception between communicating parties may indicate an on-path attack; proper endpoint authentication and encryption reduce exposure."
   },
   {
     "question": "True or False: Implementing data loss prevention (DLP) can prevent sensitive data from being transmitted outside the organization without authorization.",
@@ -400,7 +431,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DLP can detect or restrict configured sensitive-data transfers; coverage depends on channels, classification and enforcement."
   },
   {
     "question": "An attacker uses social engineering to gather information about an organization and tailgates into a secure building. What type of threat does this represent?",
@@ -412,7 +444,8 @@
     ],
     "answer": "Physical Security Breach",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unauthorized entry by following an authorized person is tailgating, a physical security breach."
   },
   {
     "question": "True or False: Security baselines are used to establish the minimum acceptable security configurations for systems.",
@@ -422,7 +455,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Baselines define approved minimum configurations and provide a reference for assessing configuration drift."
   },
   {
     "question": "A security administrator discovers that employees are connecting unauthorized personal devices to the corporate network. Which security measure can prevent this?",
@@ -434,7 +468,8 @@
     ],
     "answer": "Network Access Control (NAC)",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "NAC can authenticate devices and evaluate posture before assigning network access; configure enforcement and remediation paths."
   },
   {
     "question": "True or False: In a risk assessment, a threat is any potential danger to an asset.",
@@ -444,19 +479,21 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A threat is a potential cause of harm; risk assessment also considers vulnerability, likelihood and impact."
   },
   {
-    "question": "An attacker hides malicious code inside an image file and sends it to a victim. What technique is being used?",
+    "question": "A file contains concealed information within otherwise ordinary image data. Which concept describes hiding the existence of that information?",
     "options": [
       "Steganography",
-      "Polymorphism",
-      "Code Injection",
-      "Ransomware"
+      "Digital signing",
+      "Key stretching",
+      "Data deduplication"
     ],
     "answer": "Steganography",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Steganography conceals information within another medium; it does not necessarily encrypt it or execute code."
   },
   {
     "question": "True or False: Endpoint detection and response (EDR) solutions focus on monitoring and protecting individual devices in real-time.",
@@ -466,7 +503,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "EDR collects endpoint telemetry and supports detection, investigation and response, subject to configured coverage and capabilities."
   },
   {
     "question": "An attacker uses a compromised account to send malicious emails to other employees within an organization. What is this attack called?",
@@ -478,7 +516,8 @@
     ],
     "answer": "Internal Phishing",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Internal phishing uses compromised or malicious internal identities to target colleagues; trusted-looking origin does not establish legitimacy."
   },
   {
     "question": "True or False: A sandbox environment is used to safely test suspicious files and applications.",
@@ -488,7 +527,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Sandboxes isolate code for analysis, but isolation is only as strong as its configuration and boundaries."
   },
   {
     "question": "Your organization needs to ensure secure communication between remote workers and the corporate network. What should be implemented?",
@@ -500,7 +540,8 @@
     ],
     "answer": "VPN",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A remote-access VPN can protect approved network traffic over an untrusted path; access policy and endpoint security remain necessary."
   },
   {
     "question": "True or False: Disabling unnecessary services on a server can reduce the attack surface.",
@@ -510,19 +551,21 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Disabling unnecessary services reduces exposed functionality and potential attack paths."
   },
   {
-    "question": "An attacker uses a fake website to mimic a legitimate login page, capturing credentials when users enter them. What type of attack is this?",
+    "question": "A fake login page is used to collect passwords after users follow a deceptive link. Which attack is directly supported by this evidence?",
     "options": [
-      "Pharming",
-      "Spoofing",
-      "Keylogging",
-      "Privilege Escalation"
+      "Credential phishing",
+      "DNS pharming",
+      "Password spraying",
+      "Session fixation"
     ],
-    "answer": "Pharming",
+    "answer": "Credential phishing",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A deceptive login lure is phishing; pharming specifically redirects users through manipulated resolution or similar mechanisms."
   },
   {
     "question": "True or False: A full backup includes all files regardless of whether they have been modified since the last backup.",
@@ -532,7 +575,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Full backups copy the complete selected data set regardless of prior backup changes."
   },
   {
     "question": "A security analyst notices a large number of failed login attempts on a system from multiple locations. What type of attack might this indicate?",
@@ -544,7 +588,8 @@
     ],
     "answer": "Brute Force",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Repeated failed sign-ins can indicate guessing, but source diversity alone cannot distinguish brute force, spraying and credential stuffing."
   },
   {
     "question": "True or False: Using a unique, long passphrase for each account improves password security.",
@@ -554,29 +599,32 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unique long unpredictable credentials reduce guessing and reuse risk; a password manager can help."
   },
   {
-    "question": "An attacker floods a system with more data than it can handle, causing it to crash. What type of attack is this?",
+    "question": "A program copies 500 bytes into a 128-byte buffer without checking capacity. What defect is present?",
     "options": [
-      "Buffer Overflow",
-      "DDoS",
-      "Logic Bomb",
-      "Man-in-the-middle"
+      "Buffer overflow",
+      "Volumetric denial of service",
+      "SQL injection",
+      "DNS amplification"
     ],
-    "answer": "Buffer Overflow",
+    "answer": "Buffer overflow",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An overflow is an out-of-bounds memory write, not merely high traffic or resource consumption."
   },
   {
-    "question": "True or False: Token-based authentication provides an additional layer of security by requiring a physical or software token.",
+    "question": "True or False: A standalone possession token necessarily constitutes multi-factor authentication.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A token is one factor unless a distinct factor is required as part of the authentication process."
   },
   {
     "question": "An attacker exploits a vulnerability in an outdated database server to inject malicious code, enabling unauthorized data access. What is the best immediate action to mitigate this type of threat?",
@@ -588,7 +636,8 @@
     ],
     "answer": "Disconnect the server from the network",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A database is confirmed compromised but supports a critical service. Coordinate containment with incident owners, restrict affected access and preserve evidence; blanket disconnection may disrupt critical functions."
   },
   {
     "question": "True or False: Anomaly-based intrusion detection systems (IDS) can generate alerts for new, previously unknown threats.",
@@ -598,7 +647,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Anomaly detection can flag deviations from expected behaviour, including previously unseen threats, but may generate false positives."
   },
   {
     "question": "During a forensic investigation, you discover that an attacker has used a rootkit to maintain persistent access to a compromised server. What should be your first step?",
@@ -610,7 +660,8 @@
     ],
     "answer": "Isolate the server to prevent further compromise",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Approved isolation of a confirmed compromised server limits additional harm and supports forensic investigation; preserve relevant evidence."
   },
   {
     "question": "A CISO mandates the implementation of network segmentation to secure sensitive data. What is the primary benefit of this approach?",
@@ -622,7 +673,8 @@
     ],
     "answer": "Limits lateral movement of attackers",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Enforced segmentation limits unauthorized movement between network zones and reduces blast radius."
   },
   {
     "question": "True or False: A logic bomb is triggered by a specific event or condition, such as a user logging in or a certain date.",
@@ -632,7 +684,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A logic bomb triggers malicious actions when a condition is satisfied, such as a specified event or time."
   },
   {
     "question": "Your organization detects suspicious outbound traffic from a high-value asset. Upon investigation, you discover data exfiltration via an encrypted channel. What should be the next step?",
@@ -644,17 +697,19 @@
     ],
     "answer": "Block the traffic at the firewall",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Confirmed exfiltration requires prompt containment, evidence preservation and scope assessment. A network block may be one appropriate step."
   },
   {
-    "question": "True or False: A public key infrastructure (PKI) is necessary for implementing asymmetric encryption.",
+    "question": "True or False: Asymmetric encryption cannot operate without a certificate authority or PKI.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Public-key cryptography can operate with directly trusted keys or other trust models; PKI manages identity and trust at scale."
   },
   {
     "question": "An attacker uses a legitimate user's compromised credentials to access systems undetected. What security feature can reduce the risk of such attacks?",
@@ -666,7 +721,8 @@
     ],
     "answer": "Multi-factor authentication",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "MFA reduces password-only access risk; use phishing-resistant methods and session protections to address additional paths."
   },
   {
     "question": "True or False: A watering hole attack compromises websites commonly visited by the targeted organization.",
@@ -676,7 +732,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Watering-hole attacks compromise a resource frequented by the intended targets."
   },
   {
     "question": "Your organization needs to securely transmit sensitive data over an untrusted network. Which protocol should be used?",
@@ -688,7 +745,8 @@
     ],
     "answer": "TLS",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "TLS protects application traffic over a suitable transport when configured with trusted identity validation."
   },
   {
     "question": "True or False: An advanced persistent threat (APT) refers to a prolonged, targeted attack by a well-resourced adversary.",
@@ -698,7 +756,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "APT describes sustained, targeted adversary activity; resources and objectives vary, and attribution requires evidence."
   },
   {
     "question": "During a security audit, an administrator discovers that several servers are using default passwords. What is the most effective immediate action?",
@@ -710,7 +769,8 @@
     ],
     "answer": "Change all default passwords",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Replace default credentials through an approved process, check for reuse and investigate whether they were exploited."
   },
   {
     "question": "True or False: A disaster recovery plan (DRP) focuses on restoring critical systems and minimizing downtime after an incident.",
@@ -720,19 +780,21 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Disaster recovery focuses on restoring technology and data according to recovery objectives; business continuity addresses broader operations."
   },
   {
-    "question": "An attacker uses stolen credentials and bypasses authentication to access an administrator account. Which security principle was violated?",
+    "question": "An attacker accesses an administrative account with a stolen valid password. Which security control failed to distinguish the legitimate user from the impostor?",
     "options": [
-      "Least privilege",
-      "Separation of duties",
-      "Authentication integrity",
-      "Multi-factor enforcement"
+      "Authentication assurance",
+      "Network availability",
+      "File integrity verification",
+      "Data retention"
     ],
-    "answer": "Authentication integrity",
+    "answer": "Authentication assurance",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A valid stolen secret may satisfy weak authentication; stronger factors and risk controls improve assurance."
   },
   {
     "question": "True or False: File integrity monitoring (FIM) helps detect unauthorized changes to critical system files.",
@@ -742,6 +804,7 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "FIM detects deviations from monitored file state or expected hashes; investigate whether a change was authorized."
   }
 ]

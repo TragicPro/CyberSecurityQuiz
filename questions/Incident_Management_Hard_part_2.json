@@ -715,392 +715,392 @@
     "category": "Incident Management"
   },
   {
-    "question": "Queue A resolves 90% of 100 eligible contacts first time; queue B resolves 70% of 300. What is combined FCR?",
+    "question": "An executive asks whether a lower monthly MTTR proves the new incident workflow succeeded. The incident mix changed substantially. What comparison is strongest?",
     "options": [
-      "75%",
-      "80%",
-      "90%",
-      "70%"
+      "Compare matched incident types, severity and timing definitions",
+      "Compare the headline mean alone",
+      "Compare only the highest-priority outage",
+      "Compare different months without adjusting scope"
     ],
-    "answer": "75%",
-    "explanation": "(100 × 90 + 300 × 70) / 400 = 75%.",
+    "answer": "Compare matched incident types, severity and timing definitions",
+    "explanation": "Changes in case mix can confound a metric. Compare consistent populations and use supporting quality measures.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A 95% SLA target applies to 200 eligible tickets; 174 meet it. How many more must meet it, with denominator fixed?",
+    "question": "A report joins one incident to three SLA records, then sums the incident's duration. What is the analytical defect?",
     "options": [
-      "16",
-      "26",
-      "190",
-      "21"
+      "The duration is multiplied by the join's one-to-many relationship",
+      "The duration is divided by the number of incidents",
+      "The join necessarily deletes all SLA records",
+      "The incident becomes three independent service failures"
     ],
-    "answer": "16",
-    "explanation": "Required 190; shortfall 190 - 174 = 16.",
+    "answer": "The duration is multiplied by the join's one-to-many relationship",
+    "explanation": "Define the metric grain before joining tables; aggregate SLA tasks appropriately or use distinct incident-level measures.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Of 500 offered calls, 80 abandon, including 20 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "question": "Two channels count the same customer issue as separate contacts. Management wants to measure unique demand. Which design is most defensible?",
     "options": [
-      "12.5%",
-      "16%",
-      "12%",
-      "16.67%"
+      "Link related contacts to a defined issue identifier and document matching rules",
+      "Count every channel event as a distinct issue",
+      "Count only phone calls and ignore all other channels",
+      "Deduplicate all records solely by customer name"
     ],
-    "answer": "12.5%",
-    "explanation": "(80 - 20) / (500 - 20) × 100 = 12.5%.",
+    "answer": "Link related contacts to a defined issue identifier and document matching rules",
+    "explanation": "Unique-demand measurement requires a defined unit of analysis and reliable linking, not arbitrary deletion.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "10 agents each have 8 paid hours. Shrinkage is 20% of paid hours. What is total contact-available staffing time?",
+    "question": "A monthly KPI misses target by two points, but its input extract is incomplete. What should the reporting owner communicate?",
     "options": [
-      "64 h",
-      "80 h",
-      "16 h",
-      "56 h"
+      "Flag the data-quality limitation and defer firm conclusions pending reconciliation",
+      "Publish the figure as confirmed and omit the missing rows",
+      "Change the target to match the incomplete result",
+      "Exclude the entire KPI from all future reports"
     ],
-    "answer": "64 h",
-    "explanation": "10 × 8 × (1 - 20/100) = 64 hours.",
+    "answer": "Flag the data-quality limitation and defer firm conclusions pending reconciliation",
+    "explanation": "Unreconciled source gaps limit confidence. State the provisional result, scope, impact and follow-up.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A test plan has 100 cases: 10 blocked, 20 not run, 5 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "question": "A service desk must decide whether to replace a manual verification step with automation. What evidence supports an informed decision?",
     "options": [
-      "92.86%",
-      "65%",
-      "70%",
-      "7.14%"
+      "Control objective, exception cases, error rates and measurable benefits",
+      "Only the number of clicks removed",
+      "Only the vendor's expected implementation date",
+      "Only the preference of the largest stakeholder group"
     ],
-    "answer": "92.86%",
-    "explanation": "65 / 70 × 100 = 92.86%.",
+    "answer": "Control objective, exception cases, error rates and measurable benefits",
+    "explanation": "Assess both benefit and control effectiveness, including failure modes and residual risk.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "SLA compliance rises from 80% to 90%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "question": "A UAT tester has administrative access that ordinary users will not have in production. Which validation gap is most significant?",
     "options": [
-      "12.5%",
-      "10%",
-      "80%",
-      "90%"
+      "Tests may not reveal permission failures for representative users",
+      "The tester cannot verify any interface wording",
+      "The test data must contain real customer records",
+      "Every successful test automatically becomes invalid"
     ],
-    "answer": "12.5%",
-    "explanation": "(90 - 80) / 80 × 100 = 12.5%.",
+    "answer": "Tests may not reveal permission failures for representative users",
+    "explanation": "UAT should use representative roles and permissions; privileged testing can mask access-control failures.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Queue A resolves 85% of 200 eligible contacts first time; queue B resolves 65% of 600. What is combined FCR?",
+    "question": "A workflow has three approved variants for different regions. A developer proposes one universal process. What should happen first?",
     "options": [
-      "70%",
-      "75%",
-      "85%",
-      "65%"
+      "Validate mandatory variations and agree common versus regional rules",
+      "Remove all regional steps without consulting owners",
+      "Adopt the shortest variant across every region",
+      "Require every region to retain identical exceptions indefinitely"
     ],
-    "answer": "70%",
-    "explanation": "(200 × 85 + 600 × 65) / 800 = 70%.",
+    "answer": "Validate mandatory variations and agree common versus regional rules",
+    "explanation": "Standardization requires distinguishing mandatory local controls from avoidable variation and obtaining appropriate approval.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A 90% SLA target applies to 400 eligible tickets; 350 meet it. How many more must meet it, with denominator fixed?",
+    "question": "A new dashboard's totals differ from the official source after an automated refresh. Which validation design would catch this repeatedly?",
     "options": [
-      "10",
-      "50",
-      "360",
-      "15"
+      "Reconcile source counts, control totals and refresh status before publication",
+      "Manually inspect one chart after every release",
+      "Check whether the dashboard's title matches the source",
+      "Compare the current report only with last month's PDF"
     ],
-    "answer": "10",
-    "explanation": "Required 360; shortfall 360 - 350 = 10.",
+    "answer": "Reconcile source counts, control totals and refresh status before publication",
+    "explanation": "Automated reconciliation and refresh monitoring help detect missing data, transformation errors and stale inputs.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Of 600 offered calls, 90 abandon, including 40 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "question": "A major incident's reported impact falls from 2,000 users to 200 after a workaround. Which update is most useful?",
     "options": [
-      "8.93%",
-      "15%",
-      "8.33%",
-      "16.07%"
+      "State the remaining verified impact and restoration status by affected group",
+      "Declare full resolution because most users recovered",
+      "Report only the original impact until root cause is known",
+      "Withdraw all prior updates without explanation"
     ],
-    "answer": "8.93%",
-    "explanation": "(90 - 40) / (600 - 40) × 100 = 8.93%.",
+    "answer": "State the remaining verified impact and restoration status by affected group",
+    "explanation": "Partial restoration is not full resolution. Communicate remaining impact, actions and the next update.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "12 agents each have 8 paid hours. Shrinkage is 25% of paid hours. What is total contact-available staffing time?",
+    "question": "A proposed routing automation saves two minutes per ticket but incorrectly routes 3% of high-priority incidents. How should adoption be evaluated?",
     "options": [
-      "72 h",
-      "96 h",
-      "24 h",
-      "64 h"
+      "Compare benefit against misrouting impact, safeguards and acceptable risk",
+      "Adopt it solely because average handling time improves",
+      "Reject all automation because some errors occurred",
+      "Remove high-priority incidents from the outcome report"
     ],
-    "answer": "72 h",
-    "explanation": "12 × 8 × (1 - 25/100) = 72 hours.",
+    "answer": "Compare benefit against misrouting impact, safeguards and acceptable risk",
+    "explanation": "Evaluate efficiency and risk together; targeted controls or a scoped pilot may be needed.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A test plan has 120 cases: 15 blocked, 25 not run, 8 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "question": "A weekly audit reports 95% compliance from tickets handpicked by team leaders. What change improves the reliability of the estimate?",
     "options": [
-      "90%",
-      "60%",
-      "66.67%",
-      "10%"
+      "Use a defined representative sampling method and consistent criteria",
+      "Ask the same leaders to select more compliant examples",
+      "Increase the report's numerical precision",
+      "Report only tickets with complete closure notes"
     ],
-    "answer": "90%",
-    "explanation": "72 / 80 × 100 = 90%.",
+    "answer": "Use a defined representative sampling method and consistent criteria",
+    "explanation": "Selection bias can make a result unrepresentative; design the sample and document limitations.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "SLA compliance rises from 75% to 85%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "question": "A supplier misses an incident response target, but contractual and internal SLA clocks differ. What should the coordinator reconcile?",
     "options": [
-      "13.33%",
-      "10%",
-      "75%",
-      "85%"
+      "Applicable obligations, timing events and exclusions",
+      "Only the supplier's ticket reference format",
+      "The number of internal analyst shifts",
+      "Only the time zone displayed on the dashboard"
     ],
-    "answer": "13.33%",
-    "explanation": "(85 - 75) / 75 × 100 = 13.33%.",
+    "answer": "Applicable obligations, timing events and exclusions",
+    "explanation": "Different commitments may have different clocks and eligibility. Reconcile them rather than assuming identical metrics.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Queue A resolves 80% of 300 eligible contacts first time; queue B resolves 60% of 900. What is combined FCR?",
+    "question": "A PIR identifies that monitoring alerts arrived but were assigned to an unstaffed queue. Which action addresses the underlying control failure?",
     "options": [
-      "65%",
-      "70%",
-      "80%",
-      "60%"
+      "Redesign ownership and escalation coverage, then test routing",
+      "Add a reminder to the incident's final notes only",
+      "Increase the severity of every monitoring alert",
+      "Close the PIR when the alert is acknowledged"
     ],
-    "answer": "65%",
-    "explanation": "(300 × 80 + 900 × 60) / 1200 = 65%.",
+    "answer": "Redesign ownership and escalation coverage, then test routing",
+    "explanation": "Improve the failed control, assign ownership and validate that the change works under realistic conditions.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A 95% SLA target applies to 600 eligible tickets; 540 meet it. How many more must meet it, with denominator fixed?",
+    "question": "A BA documents that an approval takes two days but cannot establish why it exists. What is the strongest next action?",
     "options": [
-      "30",
-      "60",
-      "570",
-      "35"
+      "Identify the control owner, purpose and evidence of risk",
+      "Remove it because it is the slowest step",
+      "Automate approval for every request immediately",
+      "Assume the step has no business value"
     ],
-    "answer": "30",
-    "explanation": "Required 570; shortfall 570 - 540 = 30.",
+    "answer": "Identify the control owner, purpose and evidence of risk",
+    "explanation": "Process steps may satisfy security, compliance or business controls. Understand the purpose before changing them.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Of 800 offered calls, 120 abandon, including 50 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "question": "A test dataset includes only correctly formatted records. Which additional cases best assess an import process?",
     "options": [
-      "9.33%",
-      "15%",
-      "8.75%",
-      "16%"
+      "Malformed fields, duplicates, missing values and boundary cases",
+      "More copies of the same valid record",
+      "Only larger file names",
+      "Only records created by the development team"
     ],
-    "answer": "9.33%",
-    "explanation": "(120 - 50) / (800 - 50) × 100 = 9.33%.",
+    "answer": "Malformed fields, duplicates, missing values and boundary cases",
+    "explanation": "Negative and boundary tests reveal validation and recovery weaknesses not exercised by happy paths.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "15 agents each have 8 paid hours. Shrinkage is 30% of paid hours. What is total contact-available staffing time?",
+    "question": "A report shows strong SLA performance but many unresolved incidents are old enough to be at risk. Which supplementary indicator helps management?",
     "options": [
-      "84 h",
-      "120 h",
-      "36 h",
-      "76 h"
+      "Open backlog age and approaching or breached SLA obligations",
+      "Closed-ticket SLA results alone",
+      "The total number of analysts with active accounts",
+      "The number of categories in the incident form"
     ],
-    "answer": "84 h",
-    "explanation": "15 × 8 × (1 - 30/100) = 84 hours.",
+    "answer": "Open backlog age and approaching or breached SLA obligations",
+    "explanation": "Closed-only measures can hide pending risk; combine completed performance with live backlog and SLA exposure.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A test plan has 150 cases: 20 blocked, 30 not run, 10 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "question": "A service change has no named owner for monitoring its benefits after rollout. What governance gap exists?",
     "options": [
-      "90%",
-      "60%",
-      "66.67%",
-      "10%"
+      "Accountability for measuring and sustaining the outcome",
+      "Insufficient detail about the developer's coding environment",
+      "A missing count of pre-release meeting attendees",
+      "A need to raise every related incident priority"
     ],
-    "answer": "90%",
-    "explanation": "90 / 100 × 100 = 90%.",
+    "answer": "Accountability for measuring and sustaining the outcome",
+    "explanation": "Improvements require accountable ownership, baseline measures and post-implementation review.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "SLA compliance rises from 60% to 70%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "question": "A requirement states that the portal must be available 99.9% of the time. What must be clarified to test it?",
     "options": [
-      "16.67%",
-      "10%",
-      "60%",
-      "70%"
+      "Measurement window, service boundary and permitted exclusions",
+      "The colour of the availability dashboard",
+      "The name of the first tester",
+      "The number of screenshots in the test plan"
     ],
-    "answer": "16.67%",
-    "explanation": "(70 - 60) / 60 × 100 = 16.67%.",
+    "answer": "Measurement window, service boundary and permitted exclusions",
+    "explanation": "Availability targets are only testable with defined service scope, period and measurement rules.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Queue A resolves 95% of 400 eligible contacts first time; queue B resolves 75% of 1200. What is combined FCR?",
+    "question": "A process redesign reduces agent handling time by shifting tasks to users. What measurement avoids overstating the benefit?",
     "options": [
-      "80%",
-      "85%",
-      "95%",
-      "75%"
+      "End-to-end effort, resolution and customer outcomes",
+      "Only agent time per handled contact",
+      "Only the number of fields agents complete",
+      "Only the new portal's page-load time"
     ],
-    "answer": "80%",
-    "explanation": "(400 × 95 + 1200 × 75) / 1600 = 80%.",
+    "answer": "End-to-end effort, resolution and customer outcomes",
+    "explanation": "Local efficiency can shift effort elsewhere; evaluate the full customer journey and operational outcomes.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A 95% SLA target applies to 800 eligible tickets; 720 meet it. How many more must meet it, with denominator fixed?",
+    "question": "A new knowledge article reduces escalations for one issue, but a simultaneous software patch removed many failures. How should impact be reported?",
     "options": [
-      "40",
-      "80",
-      "760",
-      "45"
+      "Acknowledge the confounding change and compare relevant cohorts",
+      "Attribute every avoided escalation to the article",
+      "Attribute every improvement to the software patch",
+      "Delete the baseline because two interventions occurred"
     ],
-    "answer": "40",
-    "explanation": "Required 760; shortfall 760 - 720 = 40.",
+    "answer": "Acknowledge the confounding change and compare relevant cohorts",
+    "explanation": "Multiple simultaneous changes make attribution uncertain; use suitable comparisons and report limitations.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Of 1000 offered calls, 150 abandon, including 60 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "question": "A UAT defect is accepted for release under a temporary workaround. What record should accompany that decision?",
     "options": [
-      "9.57%",
-      "15%",
-      "9%",
-      "15.96%"
+      "Authorized risk acceptance, workaround, owner and review date",
+      "Only a verbal statement from the developer",
+      "A passing result replacing the original failed test",
+      "A deleted defect record to simplify the release notes"
     ],
-    "answer": "9.57%",
-    "explanation": "(150 - 60) / (1000 - 60) × 100 = 9.57%.",
+    "answer": "Authorized risk acceptance, workaround, owner and review date",
+    "explanation": "Document the residual risk and authorized decision, preserve the defect, and assign follow-up.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "18 agents each have 8 paid hours. Shrinkage is 25% of paid hours. What is total contact-available staffing time?",
+    "question": "A dashboard's customer-satisfaction score improves while survey response rate collapses. What should be investigated?",
     "options": [
-      "108 h",
-      "144 h",
-      "36 h",
-      "100 h"
+      "Response bias and the representativeness of respondents",
+      "Only the numerical score's decimal precision",
+      "The formatting of the survey button",
+      "Whether the target should immediately increase"
     ],
-    "answer": "108 h",
-    "explanation": "18 × 8 × (1 - 25/100) = 108 hours.",
+    "answer": "Response bias and the representativeness of respondents",
+    "explanation": "Changes in response rate and respondent mix can affect the score; report sample size and limitations.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A test plan has 180 cases: 25 blocked, 35 not run, 12 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "question": "A service owner wants to know whether demand can be handled with current staffing. Which metric set is most useful?",
     "options": [
-      "90%",
-      "60%",
-      "66.67%",
-      "10%"
+      "Interval arrivals, handling time, staffing, occupancy and service outcomes",
+      "Monthly ticket closures and analyst tenure only",
+      "Total headcount and annual training hours only",
+      "Average incident priority and number of suppliers"
     ],
-    "answer": "90%",
-    "explanation": "108 / 120 × 100 = 90%.",
+    "answer": "Interval arrivals, handling time, staffing, occupancy and service outcomes",
+    "explanation": "Capacity decisions require arrival patterns, workload duration and available staffing, together with queue outcomes.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "SLA compliance rises from 85% to 95%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "question": "A recurring incident has a workaround but a permanent fix competes with other investments. What should the problem owner compare?",
     "options": [
-      "11.76%",
-      "10%",
-      "85%",
-      "95%"
+      "Cumulative impact, workaround cost, residual risk and fix effort",
+      "Only the number of times the incident occurred",
+      "Only the developer's preferred solution",
+      "Only the age of the problem record"
     ],
-    "answer": "11.76%",
-    "explanation": "(95 - 85) / 85 × 100 = 11.76%.",
+    "answer": "Cumulative impact, workaround cost, residual risk and fix effort",
+    "explanation": "Problem prioritization weighs cumulative business value, risk, cost and feasibility of sustainable treatment.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Queue A resolves 75% of 500 eligible contacts first time; queue B resolves 55% of 1500. What is combined FCR?",
+    "question": "An improvement is implemented, and its intended KPI changes in the right direction for one week. What is needed before declaring sustained success?",
     "options": [
-      "60%",
-      "65%",
-      "75%",
-      "55%"
+      "Monitor across a representative period and verify balancing measures",
+      "Declare success based on the first favourable observation",
+      "Replace the baseline with the new result immediately",
+      "Stop monitoring other related outcomes"
     ],
-    "answer": "60%",
-    "explanation": "(500 × 75 + 1500 × 55) / 2000 = 60%.",
+    "answer": "Monitor across a representative period and verify balancing measures",
+    "explanation": "Sustained improvements need representative evidence and checks for unintended consequences.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A 98% SLA target applies to 1000 eligible tickets; 910 meet it. How many more must meet it, with denominator fixed?",
+    "question": "A report uses local timestamps from regions with different daylight-saving rules. What approach reduces errors around month-end?",
     "options": [
-      "70",
-      "90",
-      "980",
-      "75"
+      "Preserve source timestamps and normalize to a documented reporting time zone",
+      "Strip every time zone before aggregating records",
+      "Assume all clocks are in the headquarters time zone",
+      "Assign records by the analyst's current location"
     ],
-    "answer": "70",
-    "explanation": "Required 980; shortfall 980 - 910 = 70.",
+    "answer": "Preserve source timestamps and normalize to a documented reporting time zone",
+    "explanation": "Time-zone normalization must preserve meaning and use a defined reporting boundary, including daylight-saving changes.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "Of 1200 offered calls, 180 abandon, including 80 short abandons. Exclude short abandons from numerator and denominator. What is the rate, rounded to two decimals?",
+    "question": "An incident coordinator receives contradictory technical status reports. What action best supports a reliable stakeholder update?",
     "options": [
-      "8.93%",
-      "15%",
-      "8.33%",
-      "16.07%"
+      "Reconcile evidence with owners and label remaining uncertainty",
+      "Select the most optimistic status as confirmed",
+      "Publish every unverified hypothesis as a fact",
+      "Stop communicating until every cause is known"
     ],
-    "answer": "8.93%",
-    "explanation": "(180 - 80) / (1200 - 80) × 100 = 8.93%.",
+    "answer": "Reconcile evidence with owners and label remaining uncertainty",
+    "explanation": "Coordinate evidence and distinguish confirmed information from hypotheses while maintaining the update cadence.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "20 agents each have 8 paid hours. Shrinkage is 20% of paid hours. What is total contact-available staffing time?",
+    "question": "A process requires a control that analysts frequently bypass because the tool offers no supported exception path. What is the best improvement?",
     "options": [
-      "128 h",
-      "160 h",
-      "32 h",
-      "120 h"
+      "Design a controlled exception workflow with approval and auditability",
+      "Remove the control from the SOP without risk review",
+      "Increase the number of reminders without changing the workflow",
+      "Accept all bypasses as approved exceptions"
     ],
-    "answer": "128 h",
-    "explanation": "20 × 8 × (1 - 20/100) = 128 hours.",
+    "answer": "Design a controlled exception workflow with approval and auditability",
+    "explanation": "Investigate the operational barrier and design authorized exceptions rather than normalizing untracked bypasses.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "A test plan has 200 cases: 30 blocked, 40 not run, 15 failed and the rest passed. What is pass rate among executed cases, to two decimals?",
+    "question": "A dashboard compares percentage compliance between teams with 10 and 1,000 eligible records. What should the report include?",
     "options": [
-      "88.46%",
-      "57.5%",
-      "65%",
-      "11.54%"
+      "Both denominators and appropriate context alongside rates",
+      "Only the percentages rounded to whole numbers",
+      "A ranking that ignores eligible record counts",
+      "The arithmetic mean of percentages as the overall result"
     ],
-    "answer": "88.46%",
-    "explanation": "115 / 130 × 100 = 88.46%.",
+    "answer": "Both denominators and appropriate context alongside rates",
+    "explanation": "Small denominators create volatile rates; report volumes and use weighted aggregation where appropriate.",
     "difficulty": "Hard",
     "category": "Incident Management"
   },
   {
-    "question": "SLA compliance rises from 70% to 80%. What is the relative percentage increase, not percentage-point change, to two decimals?",
+    "question": "A release decision depends on an unresolved defect that affects a critical but rare workflow. Which assessment is appropriate?",
     "options": [
-      "14.29%",
-      "10%",
-      "70%",
-      "80%"
+      "Evaluate business impact, likelihood, workaround and acceptance authority",
+      "Classify it as minor solely because it occurs rarely",
+      "Approve release because most executed tests passed",
+      "Delete the test case and recalculate pass rate"
     ],
-    "answer": "14.29%",
-    "explanation": "(80 - 70) / 70 × 100 = 14.29%.",
+    "answer": "Evaluate business impact, likelihood, workaround and acceptance authority",
+    "explanation": "Defect rarity does not eliminate potential impact. Release decisions must consider risk and authorized acceptance.",
     "difficulty": "Hard",
     "category": "Incident Management"
   }

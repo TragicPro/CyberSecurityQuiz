@@ -1,15 +1,16 @@
 [
   {
-    "question": "An administrator detects unusual outbound traffic from a server after a recent software update. What is the FIRST step the administrator should take?",
+    "question": "A server's outbound traffic changes after an update. What should the analyst first correlate, absent evidence requiring emergency isolation?",
     "options": [
-      "Disconnect the server from the network",
-      "Roll back the recent software update",
-      "Perform a full system malware scan",
-      "Check the server's firewall rules"
+      "Update provenance, expected behaviour and destination telemetry",
+      "Only the server's current hostname",
+      "The number of recently closed tickets",
+      "Only the age of the server hardware"
     ],
-    "answer": "Disconnect the server from the network",
+    "answer": "Update provenance, expected behaviour and destination telemetry",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unexpected traffic warrants triage against change records, trusted baselines and threat evidence; contain promptly if risk justifies it."
   },
   {
     "question": "Which of the following is a PRIMARY goal of implementing a honeypot in a corporate network?",
@@ -21,52 +22,71 @@
     ],
     "answer": "Lure attackers to analyze their behavior",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A honeypot attracts and records interactions with a decoy resource for detection or research; isolate it from production and validate alerts."
   },
   {
-    "question": "Which authentication protocol is commonly used with WPA3 to secure wireless networks?",
-    "options": [ "EAP", "CHAP", "Kerberos", "PAP" ],
-    "answer": "EAP",
+    "question": "A corporate WPA3-Enterprise network authenticates managed clients with certificates. Which EAP method supports mutual certificate authentication?",
+    "options": [
+      "EAP-TLS",
+      "WPA3-Personal SAE alone",
+      "WEP shared-key authentication",
+      "Unencrypted HTTP Basic authentication"
+    ],
+    "answer": "EAP-TLS",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "EAP-TLS supports certificate-based mutual authentication in enterprise networks. WPA3-Personal uses SAE instead."
   },
   {
     "question": "True or False: Implementing a vulnerability scanner is sufficient to ensure the organization's network is secure.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A scanner identifies possible weaknesses but does not itself remediate them, verify every control or eliminate unknown vulnerabilities."
   },
   {
-    "question": "A security team needs to monitor the organization\u2019s critical infrastructure for unauthorized changes. Which tool would BEST meet this requirement?",
+    "question": "A security team needs to detect unauthorized changes to critical configuration files. Which control is most directly suited?",
     "options": [
-      "Intrusion Prevention System (IPS)",
-      "Security Information and Event Management (SIEM)",
-      "Vulnerability Scanner",
-      "Data Loss Prevention (DLP)"
+      "File integrity monitoring",
+      "Network address translation",
+      "Certificate enrollment",
+      "Load balancing"
     ],
-    "answer": "Security Information and Event Management (SIEM)",
+    "answer": "File integrity monitoring",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "FIM compares monitored files or hashes with expected baselines. SIEM can collect and correlate the resulting events."
   },
   {
-    "question": "Which type of malware specifically encrypts files and demands payment for the decryption key?",
-    "options": [ "Trojan", "Ransomware", "Rootkit", "Adware" ],
-    "answer": "Ransomware",
-    "difficulty": "Hard",
-    "category": "SecurityPlus"
-  },
-  {
-    "question": "A web developer wants to prevent attackers from using malicious input in web forms. Which technique BEST mitigates this risk?",
+    "question": "A ransomware campaign also steals customer data before encryption. What recovery limitation should management recognize?",
     "options": [
-      "Implementing HTTPS",
-      "Using input validation",
-      "Encrypting web form data",
-      "Deploying a firewall"
+      "A restore cannot reverse the disclosure",
+      "Every backup is necessarily compromised",
+      "Data theft ends when the ransom demand arrives",
+      "Encryption at rest guarantees stolen records are unreadable"
     ],
-    "answer": "Using input validation",
+    "answer": "A restore cannot reverse the disclosure",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Restoration addresses availability, not the separate confidentiality impact of confirmed exfiltration."
+  },
+  {
+    "question": "A developer needs to prevent untrusted comments executing as script in a browser. Which control is most directly applicable?",
+    "options": [
+      "Context-appropriate output encoding or safe sanitization",
+      "Only generic network input filtering",
+      "Only TLS encryption",
+      "Only longer password requirements"
+    ],
+    "answer": "Context-appropriate output encoding or safe sanitization",
+    "difficulty": "Hard",
+    "category": "SecurityPlus",
+    "explanation": "Output handling must match the context in which untrusted data is rendered; generic input validation alone is not sufficient."
   },
   {
     "question": "An attacker is exploiting a known vulnerability in a web server that has not been patched. What type of attack is this?",
@@ -78,21 +98,32 @@
     ],
     "answer": "Known exploit",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Exploitation of a publicly known flaw for which remediation exists is exploitation of a known vulnerability, not necessarily a zero-day."
   },
   {
     "question": "Which type of backup only stores the changes made since the last backup, regardless of type?",
-    "options": [ "Incremental", "Differential", "Full", "Snapshot" ],
+    "options": [
+      "Incremental",
+      "Differential",
+      "Full",
+      "Snapshot"
+    ],
     "answer": "Incremental",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Incremental backup captures changes since the most recent backup; recovery generally requires the full base and required increments."
   },
   {
-    "question": "True or False: Enabling port security on a switch can prevent MAC address spoofing attacks.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: Switch port security based only on MAC addresses guarantees that a device cannot impersonate an approved MAC address.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "MAC addresses can be spoofed. Port-security limits can help, but strong admission authentication such as 802.1X provides additional assurance."
   },
   {
     "question": "A network administrator discovers that users are frequently accessing an unauthorized website. Which tool would BEST prevent this behavior?",
@@ -104,7 +135,8 @@
     ],
     "answer": "URL filtering",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "URL filtering can restrict web destinations using configured policy. Coverage may be incomplete if users bypass the controlled channel."
   },
   {
     "question": "Which of the following is the BEST solution to ensure data is recoverable in case of a ransomware attack?",
@@ -116,47 +148,73 @@
     ],
     "answer": "Maintain regular offline backups",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Offline or immutable backups protected by separate credentials reduce ransomware exposure; test restorations and recovery procedures."
   },
   {
     "question": "Which type of penetration test involves testing without prior knowledge of the network or systems?",
-    "options": [ "Black box", "White box", "Gray box", "Blue team" ],
+    "options": [
+      "Black box",
+      "White box",
+      "Gray box",
+      "Blue team"
+    ],
     "answer": "Black box",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Black-box testing begins with little internal knowledge. Authorization, scope and safety constraints still apply."
   },
   {
-    "question": "Which protocol uses TCP port 22 to provide secure file transfer and remote login?",
-    "options": [ "FTPS", "SFTP", "HTTPS", "RDP" ],
-    "answer": "SFTP",
+    "question": "Which protocol provides encrypted interactive remote login on TCP 22 and can carry the SFTP file-transfer subsystem?",
+    "options": [
+      "SSH",
+      "FTP",
+      "TLS-protected SMTP",
+      "Telnet"
+    ],
+    "answer": "SSH",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SSH provides secure remote sessions; SFTP is a separate file transfer protocol operating over SSH."
   },
   {
-    "question": "True or False: VLAN hopping attacks can be prevented by disabling unused switch ports and enabling trunking on required ports.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "A switch connects ordinary endpoint devices. Which configuration reduces unintended VLAN trunk negotiation?",
+    "options": [
+      "Set endpoint ports explicitly to access mode and disable dynamic trunk negotiation",
+      "Enable automatic trunk negotiation on every endpoint port",
+      "Configure every access port as an unrestricted trunk",
+      "Use the same native VLAN for all security zones without review"
+    ],
+    "answer": "Set endpoint ports explicitly to access mode and disable dynamic trunk negotiation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Explicit access modes, restricted trunk configuration and suitable native VLAN handling reduce common VLAN-hopping opportunities."
   },
   {
     "question": "A user receives a fake email that mimics a trusted organization's branding to steal their login credentials. What type of attack is this?",
-    "options": [ "Phishing", "Whaling", "Spear phishing", "Impersonation" ],
+    "options": [
+      "Phishing",
+      "Whaling",
+      "Spear phishing",
+      "Impersonation"
+    ],
     "answer": "Phishing",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Phishing impersonates trusted entities to manipulate recipients; independent verification and phishing-resistant authentication reduce risk."
   },
   {
-    "question": "An attacker successfully compromises an admin account and uses it to create new accounts with elevated privileges. Which type of attack does this represent?",
+    "question": "An already privileged compromised account creates new administrator accounts to retain access. Which objective is most directly demonstrated?",
     "options": [
-      "Privilege escalation",
-      "Lateral movement",
-      "Social engineering",
-      "Credential stuffing"
+      "Persistence through additional privileged identities",
+      "Privilege escalation by definition",
+      "Password spraying against many accounts",
+      "A volumetric denial-of-service attack"
     ],
-    "answer": "Privilege escalation",
+    "answer": "Persistence through additional privileged identities",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Creating additional accounts can establish persistence. An already privileged account need not escalate its own privileges."
   },
   {
     "question": "Which security policy specifies how employees should handle sensitive data to prevent unauthorized disclosure?",
@@ -168,7 +226,8 @@
     ],
     "answer": "Data Classification Policy",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Data classification policy defines categories and handling expectations based on sensitivity; access, retention and transfer controls implement them."
   },
   {
     "question": "What is the PRIMARY reason for implementing geofencing in a mobile device management (MDM) solution?",
@@ -180,32 +239,34 @@
     ],
     "answer": "Restrict access to corporate systems based on location",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
-  },
-
-  {
-    "question": "An attacker compromises a database server and exfiltrates customer records. Which security control would have BEST prevented this breach?",
-    "options": [
-      "Encrypt sensitive database records",
-      "Use a SIEM to detect unusual activity",
-      "Implement multifactor authentication for administrators",
-      "Disable public access to the database"
-    ],
-    "answer": "Encrypt sensitive database records",
-    "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Geofencing can apply location-based conditions, but location signals have limitations and privacy implications. It should not be the sole access control."
   },
   {
-    "question": "During a routine security audit, an administrator discovers that some user accounts have not been disabled despite the users leaving the organization months ago. What is the BEST course of action?",
+    "question": "A compromised application reads decrypted database records using its authorized account. Which design would reduce the data exposed by that account?",
     "options": [
-      "Immediately disable the inactive accounts",
-      "Notify the HR department of the oversight",
-      "Review the accounts for suspicious activity",
-      "Create a policy to disable accounts automatically"
+      "Restrict row and field access to required business operations",
+      "Encrypt the same database at rest with the same access path",
+      "Increase the application account's session duration",
+      "Share the database administrator account with the application"
     ],
-    "answer": "Review the accounts for suspicious activity",
+    "answer": "Restrict row and field access to required business operations",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "At-rest encryption does not stop an authorized decryption path. Least privilege and data-access controls limit the exposed scope."
+  },
+  {
+    "question": "A leaver's account remains enabled months after departure. What should be done first through approved identity procedures?",
+    "options": [
+      "Disable unauthorized access and preserve evidence for investigation",
+      "Review the account but keep it active indefinitely",
+      "Delete all audit records and the account immediately",
+      "Reset unrelated employees' credentials without review"
+    ],
+    "answer": "Disable unauthorized access and preserve evidence for investigation",
+    "difficulty": "Hard",
+    "category": "SecurityPlus",
+    "explanation": "Contain unauthorized residual access promptly, revoke relevant sessions and investigate prior use while preserving evidence."
   },
   {
     "question": "Which of the following is the BEST solution for ensuring data security in a Bring Your Own Device (BYOD) environment?",
@@ -217,33 +278,45 @@
     ],
     "answer": "Implement Mobile Device Management (MDM)",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "BYOD security may use MDM, application management, conditional access or containerized work profiles. Select proportionate controls that protect business data and personal privacy."
   },
   {
     "question": "True or False: A SIEM solution can detect both known and unknown threats without any manual intervention.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SIEM detection depends on rules, models, telemetry and tuning; it cannot guarantee detection of all unknown threats without oversight."
   },
   {
-    "question": "Which stage of the cyber kill chain involves establishing persistent access to a target system?",
+    "question": "An adversary establishes an outbound communication channel to issue instructions to a compromised host. Which attack-stage term fits?",
     "options": [
-      "Weaponization",
-      "Exploitation",
-      "Command and Control",
-      "Delivery"
+      "Command and control",
+      "Initial reconnaissance",
+      "Data recovery",
+      "Vulnerability remediation"
     ],
-    "answer": "Command and Control",
+    "answer": "Command and control",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Command and control establishes communication with compromised systems. Persistence is a separate objective that may coexist."
   },
   {
     "question": "An attacker gains access to a wireless network by exploiting an outdated encryption protocol. Which protocol is MOST likely at fault?",
-    "options": [ "WPA3", "WPA2", "WEP", "802.1X" ],
+    "options": [
+      "WPA3",
+      "WPA2",
+      "WEP",
+      "802.1X"
+    ],
     "answer": "WEP",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "WEP is obsolete due to cryptographic weaknesses. Replace it with an approved modern wireless security configuration."
   },
   {
     "question": "A company implements time-based restrictions on login attempts to reduce brute-force attacks. What type of security control is this?",
@@ -255,14 +328,21 @@
     ],
     "answer": "Preventive",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Time-based rate limiting is preventive because it restricts the rate of attempts before successful compromise; monitor for abuse and availability impacts."
   },
   {
-    "question": "Which type of malware encrypts the user’s files and demands payment for the decryption key?",
-    "options": [ "Trojan", "Ransomware", "Rootkit", "Spyware" ],
-    "answer": "Ransomware",
+    "question": "A ransomware recovery plan requires both system restoration and resumption of normal business. Which evidence best demonstrates successful recovery?",
+    "options": [
+      "Validated service functions, clean data and agreed acceptance checks",
+      "A count of restored file names alone",
+      "A statement that all backups were mounted",
+      "The absence of a ransom message alone"
+    ],
+    "answer": "Validated service functions, clean data and agreed acceptance checks",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Recovery requires verifying clean restored data and operational functionality against business criteria."
   },
   {
     "question": "An organization uses port mirroring to send network traffic to an analysis tool. What is the PRIMARY purpose of this configuration?",
@@ -274,36 +354,56 @@
     ],
     "answer": "Detect malicious activity in real time",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Port mirroring copies selected traffic to a monitoring port for authorized inspection; monitoring tools determine how the copy is analyzed."
   },
   {
     "question": "True or False: Password spraying targets a single account with multiple passwords to gain unauthorized access.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
-  },
-
-  {
-    "question": "An attacker uses a compromised account to scan the network for additional vulnerabilities. Which phase of the cyber kill chain does this BEST represent?",
-    "options": [ "Reconnaissance", "Exploitation", "Lateral Movement", "Command and Control" ],
-    "answer": "Lateral Movement",
-    "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Password spraying typically tries a small set of common passwords across multiple accounts, rather than many passwords against one account."
   },
   {
-    "question": "Which cryptographic algorithm is MOST commonly used to create digital signatures?",
-    "options": [ "RSA", "AES", "SHA-256", "3DES" ],
-    "answer": "RSA",
+    "question": "After compromising an account, an adversary enumerates internal hosts and services but has not yet accessed another host. Which activity is evidenced?",
+    "options": [
+      "Internal discovery",
+      "Confirmed lateral movement",
+      "Data exfiltration",
+      "Initial external reconnaissance"
+    ],
+    "answer": "Internal discovery",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Enumeration is discovery; lateral movement requires expanding access to other systems or resources."
+  },
+  {
+    "question": "An application needs a digital signature scheme rather than encryption or hashing alone. Which listed algorithm is specifically a signature scheme?",
+    "options": [
+      "ECDSA",
+      "AES-GCM",
+      "SHA-256",
+      "ChaCha20"
+    ],
+    "answer": "ECDSA",
+    "difficulty": "Hard",
+    "category": "SecurityPlus",
+    "explanation": "ECDSA generates and verifies digital signatures. AES-GCM and ChaCha20 are encryption mechanisms, and SHA-256 is a hash."
   },
   {
     "question": "True or False: Enabling DNSSEC on a domain prevents all forms of DNS spoofing.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DNSSEC authenticates signed records when properly validated, but does not prevent all DNS abuse, unsigned-zone attacks or endpoint compromise."
   },
   {
     "question": "What is the PRIMARY benefit of using a Trusted Platform Module (TPM) in endpoint devices?",
@@ -315,45 +415,60 @@
     ],
     "answer": "Provides secure storage for cryptographic keys",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A TPM can protect device-bound keys and support measured boot and attestation; key protections depend on platform configuration and usage."
   },
   {
-    "question": "A system administrator implements a split-tunneling configuration for remote users. What is the PRIMARY risk of this approach?",
+    "question": "Split tunnelling routes some traffic outside the corporate tunnel. Which security trade-off follows?",
     "options": [
-      "Slower internet speeds for the user",
-      "Increased vulnerability to data exfiltration",
-      "Incompatibility with legacy VPN protocols",
-      "Higher latency for remote connections"
+      "Some traffic may bypass corporate inspection and policy",
+      "The VPN necessarily exposes its session keys publicly",
+      "All remote network traffic becomes encrypted twice",
+      "Every local application loses internet connectivity"
     ],
-    "answer": "Increased vulnerability to data exfiltration",
+    "answer": "Some traffic may bypass corporate inspection and policy",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Split tunnelling can improve performance but may bypass corporate monitoring and create exposure; evaluate routing and endpoint controls."
   },
   {
     "question": "Which security mechanism uses attributes like user location and device type to enforce access control policies?",
-    "options": [ "RBAC", "ABAC", "MAC", "DAC" ],
+    "options": [
+      "RBAC",
+      "ABAC",
+      "MAC",
+      "DAC"
+    ],
     "answer": "ABAC",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "ABAC evaluates subject, resource, action and environment attributes such as device posture or location to make access decisions."
   },
   {
-    "question": "An attacker exploits a vulnerability in a mobile app to gain access to sensitive data. What type of test would BEST identify this issue?",
+    "question": "A mobile app may expose sensitive data through runtime API behaviour. Which assessment is most directly suited to observing the running application's responses?",
     "options": [
-      "Black-box testing",
-      "Static application security testing (SAST)",
-      "White-box testing",
-      "Dynamic application security testing (DAST)"
+      "Dynamic application security testing within authorized scope",
+      "Static source review alone",
+      "Physical access badge auditing",
+      "A network inventory without application interaction"
     ],
-    "answer": "Dynamic application security testing (DAST)",
+    "answer": "Dynamic application security testing within authorized scope",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Dynamic testing observes a running application; combine it with static analysis, threat modelling and mobile-specific testing for broader coverage."
   },
   {
-    "question": "True or False: A Security Information and Event Management (SIEM) system can automatically respond to detected incidents without manual intervention.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "A SIEM is integrated with an automated response system. Which conclusion is correct?",
+    "options": [
+      "Automated response depends on configured integrations and safeguards",
+      "Every SIEM inherently remediates every incident",
+      "An alert always establishes that containment is justified",
+      "Automated workflows eliminate incident ownership"
+    ],
+    "answer": "Automated response depends on configured integrations and safeguards",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SIEM can trigger integrated response workflows, but automation requires defined policies, guardrails, audit and oversight."
   },
   {
     "question": "Which of the following BEST describes the concept of non-repudiation in cybersecurity?",
@@ -365,7 +480,8 @@
     ],
     "answer": "Ensuring users cannot deny performing an action",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Non-repudiation relies on reliable evidence linking an action to an actor; signatures, protected logs and individual identities can support it without making denial impossible."
   },
   {
     "question": "An organization needs to ensure that unauthorized devices cannot connect to the corporate wireless network. Which security control BEST achieves this goal?",
@@ -377,40 +493,58 @@
     ],
     "answer": "802.1X authentication",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "IEEE 802.1X supports port-based network admission authentication. Strong credentials, correct certificate validation and policy enforcement are still necessary."
   },
   {
-    "question": "A user receives a warning from their browser about a certificate being invalid. What is the MOST likely cause of this warning?",
+    "question": "A browser reports an invalid certificate without providing the specific error. What should the technician establish first?",
     "options": [
-      "The certificate has been revoked",
-      "The certificate's common name does not match the URL",
-      "The certificate authority is untrusted",
-      "The certificate uses outdated encryption algorithms"
+      "The exact validation failure and the expected server identity",
+      "That hostname mismatch is necessarily the cause",
+      "That the site's private key has definitely been stolen",
+      "That every certificate in the trust store is corrupt"
     ],
-    "answer": "The certificate's common name does not match the URL",
+    "answer": "The exact validation failure and the expected server identity",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Warnings can reflect expiry, trust-chain failures, name mismatches or other issues; inspect details before deciding how to remediate."
   },
   {
-    "question": "Which protocol is primarily used to secure communication between email servers?",
-    "options": [ "SMTPS", "SFTP", "IMAPS", "LDAPS" ],
-    "answer": "SMTPS",
+    "question": "Two mail servers require encrypted SMTP transport using a negotiated upgrade on the normal SMTP connection. Which mechanism is used?",
+    "options": [
+      "SMTP STARTTLS",
+      "S/MIME message encryption alone",
+      "IMAP folder synchronization",
+      "SPF record validation"
+    ],
+    "answer": "SMTP STARTTLS",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "STARTTLS upgrades an SMTP connection to TLS; transport policy and certificate validation determine assurance. S/MIME protects message content separately."
   },
   {
     "question": "An attacker sends fraudulent emails to a company’s employees, pretending to be the CEO, to request wire transfers. What type of attack is this?",
-    "options": [ "Spear phishing", "Whaling", "Pretexting", "Impersonation" ],
+    "options": [
+      "Spear phishing",
+      "Whaling",
+      "Pretexting",
+      "Impersonation"
+    ],
     "answer": "Whaling",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "CEO impersonation requesting urgent payment is consistent with business email compromise. Whaling describes targeting senior executives, not simply impersonating one."
   },
   {
     "question": "True or False: A risk register is primarily used to document and track identified vulnerabilities.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A risk register tracks risks, their assessment, ownership and treatment; vulnerabilities may feed it but are not its sole purpose."
   },
   {
     "question": "Which tool is MOST effective for identifying devices on a network that are vulnerable to exploitation?",
@@ -422,6 +556,7 @@
     ],
     "answer": "Vulnerability scanner",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A vulnerability scanner can identify potential exposures across discovered assets; validate findings, scope and prioritization before remediation."
   }
 ]
