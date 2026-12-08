@@ -15,12 +15,12 @@
   {
     "question": "Two technical teams disagree over ownership of an outage. What should the coordinator do?",
     "options": [
-      "Assign evidence-gathering actions, coordinate restoration and escalate ownership if needed",
-      "Wait for agreement before coordinating",
-      "Blame the most recent change owner",
-      "Close the incident and open a problem"
+      "Coordinate restoration and escalate unresolved ownership",
+      "Delay coordination until the teams agree on root cause",
+      "Assign ownership permanently to the latest change owner",
+      "Transfer the outage to problem management before restoration"
     ],
-    "answer": "Assign evidence-gathering actions, coordinate restoration and escalate ownership if needed",
+    "answer": "Coordinate restoration and escalate unresolved ownership",
     "explanation": "Parallel investigation and clear ownership enable restoration.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -28,12 +28,12 @@
   {
     "question": "Monitoring shows recovery but users still report failure. What confirms restoration?",
     "options": [
-      "Representative end-to-end service checks and user validation",
-      "Green monitoring alone",
-      "Vendor ticket closure",
-      "A new incident number"
+      "End-to-end checks and representative user validation",
+      "Monitoring status and infrastructure health checks alone",
+      "A supplier's closure notice without service verification",
+      "Successful login by one privileged technical account"
     ],
-    "answer": "Representative end-to-end service checks and user validation",
+    "answer": "End-to-end checks and representative user validation",
     "explanation": "Component health does not guarantee service health.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -41,12 +41,12 @@
   {
     "question": "A workaround restores only half the affected sites. What status is appropriate?",
     "options": [
-      "Partial restoration with remaining impact and actions",
-      "Fully restored",
-      "No progress at all",
-      "Problem only, no active incident"
+      "Partial restoration; remaining impact and actions",
+      "Full restoration because the workaround is available",
+      "Investigation only, with no restoration acknowledged",
+      "Problem record opened and incident impact marked resolved"
     ],
-    "answer": "Partial restoration with remaining impact and actions",
+    "answer": "Partial restoration; remaining impact and actions",
     "explanation": "Report residual impact and continue restoration efforts.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -54,12 +54,12 @@
   {
     "question": "A timeline contains timestamps from different time zones. What is best?",
     "options": [
-      "Preserve originals and normalise to a common time zone",
-      "Strip time zone information",
-      "Delete earlier events",
-      "Average timestamps"
+      "Preserve source times and normalize them consistently",
+      "Replace original timestamps with receipt times only",
+      "Order events by display time without zone conversion",
+      "Use the largest time-zone offset for every event"
     ],
-    "answer": "Preserve originals and normalise to a common time zone",
+    "answer": "Preserve source times and normalize them consistently",
     "explanation": "Normalisation supports accurate reconstruction.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -67,12 +67,12 @@
   {
     "question": "A team requests a risky production restart during an outage. What is appropriate?",
     "options": [
-      "Evaluate impact, alternatives and required emergency change authority",
-      "Approve automatically due to urgency",
-      "Reject all emergency changes",
-      "Always wait for routine change window"
+      "Assess impact, alternatives and emergency authority",
+      "Approve solely because the incident is high priority",
+      "Wait for routine change approval regardless of impact",
+      "Let the implementing team authorize its own restart"
     ],
-    "answer": "Evaluate impact, alternatives and required emergency change authority",
+    "answer": "Assess impact, alternatives and emergency authority",
     "explanation": "Urgency does not remove risk and authorisation requirements.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -93,12 +93,12 @@
   {
     "question": "Service is restored but the cause is unknown. What should the business receive?",
     "options": [
-      "Confirmed evidence, uncertainty and investigation plan",
-      "A plausible guess as fact",
-      "No update until problem closure",
-      "All analysts' personal details"
+      "Confirmed restoration, uncertainty and investigation plan",
+      "A probable root cause presented as a confirmed finding",
+      "A restoration notice with no mention of unresolved cause",
+      "A technical log extract without business impact context"
     ],
-    "answer": "Confirmed evidence, uncertainty and investigation plan",
+    "answer": "Confirmed restoration, uncertainty and investigation plan",
     "explanation": "Separate facts from hypotheses.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -106,12 +106,12 @@
   {
     "question": "A vendor offers a low-confidence ETA. How should it be conveyed?",
     "options": [
-      "Attribute estimate, state uncertainty and next update time",
-      "Guarantee it",
-      "Suppress all estimates even when useful",
-      "Round down to inspire confidence"
+      "Attribute the estimate and state uncertainty and next update",
+      "Present the supplier estimate as a committed deadline",
+      "Publish an earlier estimate to encourage faster restoration",
+      "Withhold the estimate and cancel the scheduled status update"
     ],
-    "answer": "Attribute estimate, state uncertainty and next update time",
+    "answer": "Attribute the estimate and state uncertainty and next update",
     "explanation": "Stakeholders need honest planning information.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -119,12 +119,12 @@
   {
     "question": "A PIR finds an alert fired but was not acted on. What is the strongest improvement?",
     "options": [
-      "Assess alert ownership, routing and response controls, then test changes",
-      "Remind one analyst only",
-      "Delete the alert",
-      "Make every alert P1"
+      "Assess and test alert ownership, routing and response",
+      "Increase every alert's priority without reviewing routing",
+      "Retrain one responder without addressing queue coverage",
+      "Close the action when monitoring confirms alert generation"
     ],
-    "answer": "Assess alert ownership, routing and response controls, then test changes",
+    "answer": "Assess and test alert ownership, routing and response",
     "explanation": "Address the system conditions that allowed the miss.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -132,12 +132,12 @@
   {
     "question": "Resolved incident counts rise after automated closure. What needs checking?",
     "options": [
-      "Closure rules, statuses and reopen trends",
-      "Chart style",
-      "Only target achievement",
-      "Only staffing count"
+      "Review closure rules, statuses and reopen trends",
+      "Compare the new resolved total with the annual target only",
+      "Exclude automated closures from every measure permanently",
+      "Infer improved service solely from the increase in closures"
     ],
-    "answer": "Closure rules, statuses and reopen trends",
+    "answer": "Review closure rules, statuses and reopen trends",
     "explanation": "Closure counts may increase without better service.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -145,12 +145,12 @@
   {
     "question": "A few very long incidents distort mean resolution time. What should be added?",
     "options": [
-      "Median and high percentile with population defined",
-      "Shortest time only",
-      "New chart colour",
-      "Random subset"
+      "Median and high percentile for the same population",
+      "Mean calculated only after removing all long incidents",
+      "Minimum and maximum without the underlying population",
+      "Median of each analyst's average irrespective of case mix"
     ],
-    "answer": "Median and high percentile with population defined",
+    "answer": "Median and high percentile for the same population",
     "explanation": "Distribution measures reveal typical and tail performance.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -171,12 +171,12 @@
   {
     "question": "Volume uses November creation dates; SLA uses November resolution dates. What matters?",
     "options": [
-      "Clearly label the separate populations and date bases",
-      "Delete rows to force matching totals",
-      "Use both without definitions",
-      "Change all dates to creation dates"
+      "Label distinct date bases and eligible populations",
+      "Force both counts to match by deleting unmatched records",
+      "Present both metrics as the same incident population",
+      "Change the SLA measure to creation date without approval"
     ],
-    "answer": "Clearly label the separate populations and date bases",
+    "answer": "Label distinct date bases and eligible populations",
     "explanation": "Different measures may legitimately use different populations.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -184,12 +184,12 @@
   {
     "question": "An automated spreadsheet refresh imports far fewer rows. What before distribution?",
     "options": [
-      "Reconcile source totals, refresh status and filters",
-      "Publish on schedule regardless",
-      "Invent missing values",
-      "Copy last month silently"
+      "Reconcile source counts, refresh status and filters",
+      "Publish the refresh result and reconcile it next month",
+      "Fill missing rows using last month's average values",
+      "Use the previous export without disclosing its date"
     ],
-    "answer": "Reconcile source totals, refresh status and filters",
+    "answer": "Reconcile source counts, refresh status and filters",
     "explanation": "Validate completeness before sharing.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -210,12 +210,12 @@
   {
     "question": "Abandonment worsens while ASA improves. How could both be true?",
     "options": [
-      "Answered calls wait less while more queued callers abandon",
-      "Both metrics are identical",
-      "ASA always includes abandoned calls",
-      "The dashboard must be wrong"
+      "Answered callers wait less while more callers abandon",
+      "All callers wait less because ASA includes all abandons",
+      "The two metrics must move in the same direction",
+      "The abandoned callers are counted as answered by definition"
     ],
-    "answer": "Answered calls wait less while more queued callers abandon",
+    "answer": "Answered callers wait less while more callers abandon",
     "explanation": "The measures can cover different populations.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -237,9 +237,9 @@
     "question": "Short abandons are excluded from a service level measure. What must be documented?",
     "options": [
       "Threshold, numerator, denominator and exclusions",
-      "Final percentage only",
-      "Agent count only",
-      "Reporting tool name"
+      "Threshold and numerator without the eligible population",
+      "The final result and report period without calculation rules",
+      "Agent count and queue name without treatment of abandons"
     ],
     "answer": "Threshold, numerator, denominator and exclusions",
     "explanation": "Reproducible metrics need explicit definitions.",
@@ -275,12 +275,12 @@
   {
     "question": "Self-service reduces calls but increases total contacts. What should be measured?",
     "options": [
-      "Cross-channel unique demand, repeat contacts, resolution and satisfaction",
-      "Calls alone",
-      "Portal visits as proof of success",
-      "New articles only"
+      "Unique demand, repeats, resolution and satisfaction",
+      "Call deflection and portal visits without issue linking",
+      "Total contacts without distinguishing repeat requests",
+      "Average call time excluding all self-service activity"
     ],
-    "answer": "Cross-channel unique demand, repeat contacts, resolution and satisfaction",
+    "answer": "Unique demand, repeats, resolution and satisfaction",
     "explanation": "Channel shifts may hide unresolved demand.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -288,12 +288,12 @@
   {
     "question": "Business requests automated account unlocks. What should be established first?",
     "options": [
-      "Outcome, identity controls, exceptions and current performance",
-      "Programming language only",
-      "A release date before discovery",
-      "How to bypass every verification"
+      "Outcome, identity controls, exceptions and baseline",
+      "Technology selection and deployment date before discovery",
+      "Current unlock volumes without reviewing identity controls",
+      "A workflow designed solely for successful unlock attempts"
     ],
-    "answer": "Outcome, identity controls, exceptions and current performance",
+    "answer": "Outcome, identity controls, exceptions and baseline",
     "explanation": "Automation must preserve controls and address needs.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -327,12 +327,12 @@
   {
     "question": "A requirement says the process must be faster. How to refine it?",
     "options": [
-      "Agree baseline, target, population and operating conditions",
-      "Require every task to finish immediately",
-      "Define success after release",
-      "Choose a preferred UI"
+      "Define baseline, target, population and conditions",
+      "Set a target without measuring the current process",
+      "Define improvement after observing the release results",
+      "Measure only a single successful transaction at launch"
     ],
-    "answer": "Agree baseline, target, population and operating conditions",
+    "answer": "Define baseline, target, population and conditions",
     "explanation": "Measurable criteria enable acceptance testing.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -340,12 +340,12 @@
   {
     "question": "Speed and stronger identity verification are competing goals. What should the BA do?",
     "options": [
-      "Evaluate options and agree risk-informed trade-offs with authorised owners",
-      "Remove verification",
-      "Ignore speed entirely",
-      "Let the loudest stakeholder decide"
+      "Agree risk-informed trade-offs with authorized owners",
+      "Remove verification to achieve the shortest process",
+      "Retain every existing step without considering alternatives",
+      "Implement the preferred option of one stakeholder group"
     ],
-    "answer": "Evaluate options and agree risk-informed trade-offs with authorised owners",
+    "answer": "Agree risk-informed trade-offs with authorized owners",
     "explanation": "Trade-offs should be explicit and approved.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -353,12 +353,12 @@
   {
     "question": "Observed AS-IS differs from official policy. What should be documented?",
     "options": [
-      "Actual practice and policy separately, with gap and risks validated",
-      "Rewrite observations to match policy",
-      "Treat all deviations as approved",
-      "Discard policy"
+      "Record actual practice, policy, gaps and validated risks",
+      "Record the official policy as the observed process",
+      "Treat informal workarounds as approved regional exceptions",
+      "Document only actual practice without reference to controls"
     ],
-    "answer": "Actual practice and policy separately, with gap and risks validated",
+    "answer": "Record actual practice, policy, gaps and validated risks",
     "explanation": "Distinguish current reality from intended controls.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -379,12 +379,12 @@
   {
     "question": "A requirement changes after tests are written. What needs updating?",
     "options": [
-      "Traceability, affected requirements, tests and approvals",
-      "Only project title",
-      "Only execution date",
-      "Meeting attendees"
+      "Update traceability, affected tests and approvals",
+      "Update only the requirement wording without linked tests",
+      "Keep the original tests but alter the acceptance decision",
+      "Change the release schedule without updating requirements"
     ],
-    "answer": "Traceability, affected requirements, tests and approvals",
+    "answer": "Update traceability, affected tests and approvals",
     "explanation": "Change control keeps artefacts aligned.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -405,12 +405,12 @@
   {
     "question": "A correct SOP still allows a prohibited action in the tool. What improvement is strongest?",
     "options": [
-      "Assess preventive technical controls alongside guidance",
-      "Add bold text only",
-      "Remove the restriction",
-      "Assume compliance because SOP exists"
+      "Assess preventive tool controls alongside guidance",
+      "Reissue the SOP without examining the tool behaviour",
+      "Remove the prohibited action from audit sampling",
+      "Rely on retrospective reporting as the sole safeguard"
     ],
-    "answer": "Assess preventive technical controls alongside guidance",
+    "answer": "Assess preventive tool controls alongside guidance",
     "explanation": "System controls may reduce dependence on manual behaviour.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -418,12 +418,12 @@
   {
     "question": "Regions have different mandatory controls. What should documentation contain?",
     "options": [
-      "Common process and approved regional variations with owners",
-      "One unofficial version for everyone",
-      "No regional guidance",
-      "Unowned contradictory copies"
+      "Common process plus owned, approved regional variations",
+      "A global process that omits local mandatory requirements",
+      "Independent regional procedures without common definitions",
+      "A single unofficial procedure with undocumented exceptions"
     ],
-    "answer": "Common process and approved regional variations with owners",
+    "answer": "Common process plus owned, approved regional variations",
     "explanation": "Controlled variations maintain consistency and local compliance.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -431,12 +431,12 @@
   {
     "question": "An SOP omits required access approval. What should be added?",
     "options": [
-      "Prerequisites, authorised access route and exceptions",
-      "Credential sharing instructions",
-      "Removal of access restrictions",
-      "Deletion of the restricted step"
+      "Prerequisites, approved access route and exceptions",
+      "Only access roles without the approval process",
+      "Only the access request form without prerequisites",
+      "An escalation route that omits required authorization"
     ],
-    "answer": "Prerequisites, authorised access route and exceptions",
+    "answer": "Prerequisites, approved access route and exceptions",
     "explanation": "Document dependencies and legitimate access paths.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -444,12 +444,12 @@
   {
     "question": "Training and process documents contradict each other. What next?",
     "options": [
-      "Reconcile with owner, approve updates and communicate authoritative version",
-      "Let staff choose",
-      "Delete training record without review",
-      "Assume latest file is correct"
+      "Reconcile with owner; approve and communicate one version",
+      "Use whichever document has the newest modification date",
+      "Retire training records before reviewing the discrepancy",
+      "Allow teams to choose between contradictory versions"
     ],
-    "answer": "Reconcile with owner, approve updates and communicate authoritative version",
+    "answer": "Reconcile with owner; approve and communicate one version",
     "explanation": "Governed alignment avoids inconsistent instructions.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -457,12 +457,12 @@
   {
     "question": "Tests cover happy paths but not permissions or failures. What is missing?",
     "options": [
-      "Risk-based negative, exception and access-control coverage",
-      "Duplicate happy-path tests",
-      "A prettier template",
-      "Fewer expected results"
+      "Risk-based negative, exception and permission tests",
+      "Additional normal-path tests using the same privileged role",
+      "More test cases with identical expected successful outcomes",
+      "Performance measurements without functional access checks"
     ],
-    "answer": "Risk-based negative, exception and access-control coverage",
+    "answer": "Risk-based negative, exception and permission tests",
     "explanation": "Important failure modes need testing.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -470,12 +470,12 @@
   {
     "question": "A tester manually fixes data the system should calculate. How should the test be recorded?",
     "options": [
-      "Record unmet expected behaviour as defect or agreed deviation",
-      "Pass because final value is right",
-      "Silently remove requirement",
-      "Ignore intervention"
+      "Record the unmet expectation as a defect or agreed deviation",
+      "Pass the test because the manually corrected value is right",
+      "Remove the original expected result after execution",
+      "Record the case as not run despite observing the failure"
     ],
-    "answer": "Record unmet expected behaviour as defect or agreed deviation",
+    "answer": "Record the unmet expectation as a defect or agreed deviation",
     "explanation": "Manual correction does not prove required behaviour.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -522,12 +522,12 @@
   {
     "question": "A defect occurs only under one configuration. What evidence matters?",
     "options": [
-      "Environment, configuration, steps, expected and actual results",
-      "Screenshot only",
-      "Opinion only",
-      "Release number only"
+      "Configuration, steps, expected and actual results",
+      "Screenshot and severity without reproduction details",
+      "Release number and tester's description without settings",
+      "Defect category and assigned owner without actual outcome"
     ],
-    "answer": "Environment, configuration, steps, expected and actual results",
+    "answer": "Configuration, steps, expected and actual results",
     "explanation": "Reproducible context enables investigation.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -535,12 +535,12 @@
   {
     "question": "An urgent release cannot finish all low-risk regression tests. What is best?",
     "options": [
-      "Document gaps, assess residual risk and obtain authorised decision",
-      "Mark unexecuted tests as passed",
-      "Skip recording decision",
-      "Ask any analyst to approve"
+      "Document gaps and obtain authorized residual-risk decision",
+      "Mark low-risk unexecuted cases as passed for reporting",
+      "Release with an undocumented verbal decision from a tester",
+      "Delay every release until all tests pass regardless of risk"
     ],
-    "answer": "Document gaps, assess residual risk and obtain authorised decision",
+    "answer": "Document gaps and obtain authorized residual-risk decision",
     "explanation": "Acceptance should reflect actual testing and residual risk.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -548,12 +548,12 @@
   {
     "question": "A failed test has an incorrect expected result. What next?",
     "options": [
-      "Validate intended requirement and correct controlled test case",
-      "Mark pass without evidence",
-      "Always classify product as defective",
-      "Delete all related tests"
+      "Validate the requirement and correct the controlled test",
+      "Change the expected result to match actual behaviour blindly",
+      "Classify the software as defective regardless of requirements",
+      "Delete the test case before reviewing the intended outcome"
     ],
-    "answer": "Validate intended requirement and correct controlled test case",
+    "answer": "Validate the requirement and correct the controlled test",
     "explanation": "Test artefacts require validation too.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -561,12 +561,12 @@
   {
     "question": "Compliance remains low after training. What should be investigated?",
     "options": [
-      "Actual workflow, access, incentives and control clarity",
-      "Repeat identical training forever",
-      "Assume unwillingness",
-      "Remove audit requirement"
+      "Investigate workflow, access, incentives and control clarity",
+      "Repeat the same training without measuring barriers",
+      "Increase sanctions before examining actual process constraints",
+      "Remove noncompliant cases from the audit population"
     ],
-    "answer": "Actual workflow, access, incentives and control clarity",
+    "answer": "Investigate workflow, access, incentives and control clarity",
     "explanation": "Structural barriers may cause deviations.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -587,12 +587,12 @@
   {
     "question": "A corrective action is closed because an email was sent. How to verify effectiveness?",
     "options": [
-      "Repeat relevant measurement or audit after implementation",
-      "Count email recipients",
-      "Close related risks automatically",
-      "Assume behaviour changed"
+      "Repeat relevant measurement after implementation",
+      "Confirm the action email was received by every analyst",
+      "Treat completion of training as evidence of changed outcomes",
+      "Close the action on its planned deadline without retesting"
     ],
-    "answer": "Repeat relevant measurement or audit after implementation",
+    "answer": "Repeat relevant measurement after implementation",
     "explanation": "Activity completion is not proof of effectiveness.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -600,12 +600,12 @@
   {
     "question": "An improvement saves time but increases security exceptions. What next?",
     "options": [
-      "Review benefits and control impact with owners before scaling",
-      "Scale immediately",
-      "Exclude exceptions from analysis",
-      "Stop measuring savings permanently"
+      "Review benefits and control impact before scaling",
+      "Scale based on saved handling time without reviewing exceptions",
+      "Exclude security exceptions from the improvement baseline",
+      "Stop the improvement before assessing the cause of exceptions"
     ],
-    "answer": "Review benefits and control impact with owners before scaling",
+    "answer": "Review benefits and control impact before scaling",
     "explanation": "Balance efficiency with risk.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -614,9 +614,9 @@
     "question": "Ten improvement proposals compete for limited capacity. How to prioritise?",
     "options": [
       "Compare value, risk, effort, dependencies and strategic fit",
-      "Choose oldest only",
-      "Choose shortest title",
-      "Choose randomly"
+      "Rank by projected savings without assessing dependencies",
+      "Rank by oldest submission regardless of business impact",
+      "Select solely by lowest implementation cost and duration"
     ],
     "answer": "Compare value, risk, effort, dependencies and strategic fit",
     "explanation": "Transparent criteria align resources with outcomes.",
@@ -626,12 +626,12 @@
   {
     "question": "Manual reporting transformations vary each month. What improves reliability?",
     "options": [
-      "Repeatable documented transformations with validation and ownership",
-      "Keep steps in one person's memory",
-      "Avoid documenting formulas",
-      "Use different definitions per audience"
+      "Document repeatable transformations, checks and ownership",
+      "Allow analysts to adjust formulas independently each month",
+      "Retain only the final spreadsheet without source reconciliation",
+      "Use different transformation rules for each reporting audience"
     ],
-    "answer": "Repeatable documented transformations with validation and ownership",
+    "answer": "Document repeatable transformations, checks and ownership",
     "explanation": "Repeatability improves reproducibility.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -639,12 +639,12 @@
   {
     "question": "An action owner leaves. What should governance ensure?",
     "options": [
-      "Reassignment, confirmed deadlines and traceability",
-      "Mark action complete",
-      "Delete history",
-      "Leave owner blank indefinitely"
+      "Reassign ownership, confirm deadlines and preserve history",
+      "Close the action when its original owner leaves",
+      "Leave the action unassigned until the next annual review",
+      "Create a replacement record without linking previous decisions"
     ],
-    "answer": "Reassignment, confirmed deadlines and traceability",
+    "answer": "Reassign ownership, confirm deadlines and preserve history",
     "explanation": "Accountability should survive staffing changes.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -653,9 +653,9 @@
     "question": "Teams resolve similar incidents with different workarounds. What should problem management do?",
     "options": [
       "Compare evidence and risks to identify sustainable treatment",
-      "Mandate fastest workaround untested",
-      "Close every problem",
-      "Assume all causes are identical"
+      "Standardize the quickest workaround without evaluating risk",
+      "Treat each workaround as proof of a separate root cause",
+      "Close related problems because all incidents were restored"
     ],
     "answer": "Compare evidence and risks to identify sustainable treatment",
     "explanation": "Workarounds do not establish root cause.",
@@ -704,12 +704,12 @@
   {
     "question": "A knowledge article suggests bypassing a mandatory approval. What next?",
     "options": [
-      "Reject or revise through authorised process and control owner",
-      "Publish for senior analysts only",
-      "Bypass for senior users",
-      "Hide approval step"
+      "Revise through the authorized process and control owner",
+      "Approve the bypass for experienced analysts without review",
+      "Publish as an informal exception without control ownership",
+      "Delete the approval instruction while keeping the article"
     ],
-    "answer": "Reject or revise through authorised process and control owner",
+    "answer": "Revise through the authorized process and control owner",
     "explanation": "Guidance must reflect authorised controls.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -743,12 +743,12 @@
   {
     "question": "Two channels count the same customer issue as separate contacts. Management wants to measure unique demand. Which design is most defensible?",
     "options": [
-      "Link related contacts to a defined issue identifier and document matching rules",
-      "Count every channel event as a distinct issue",
-      "Count only phone calls and ignore all other channels",
-      "Deduplicate all records solely by customer name"
+      "Link contacts to issue IDs using documented matching rules",
+      "Treat each contact event as unique demand across channels",
+      "Merge records only by customer name and reporting month",
+      "Count calls alone as the baseline for all-channel demand"
     ],
-    "answer": "Link related contacts to a defined issue identifier and document matching rules",
+    "answer": "Link contacts to issue IDs using documented matching rules",
     "explanation": "Unique-demand measurement requires a defined unit of analysis and reliable linking, not arbitrary deletion.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -938,12 +938,12 @@
   {
     "question": "A requirement states that the portal must be available 99.9% of the time. What must be clarified to test it?",
     "options": [
-      "Measurement window, service boundary and permitted exclusions",
-      "The colour of the availability dashboard",
-      "The name of the first tester",
-      "The number of screenshots in the test plan"
+      "Measurement window, service scope and allowed exclusions",
+      "Measurement window and dashboard owner without scope",
+      "Service name and target without the observation period",
+      "Test environment availability and release date only"
     ],
-    "answer": "Measurement window, service boundary and permitted exclusions",
+    "answer": "Measurement window, service scope and allowed exclusions",
     "explanation": "Availability targets are only testable with defined service scope, period and measurement rules.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -1003,12 +1003,12 @@
   {
     "question": "A service owner wants to know whether demand can be handled with current staffing. Which metric set is most useful?",
     "options": [
-      "Interval arrivals, handling time, staffing, occupancy and service outcomes",
-      "Monthly ticket closures and analyst tenure only",
-      "Total headcount and annual training hours only",
-      "Average incident priority and number of suppliers"
+      "Interval arrivals, handling, staffing and queue outcomes",
+      "Monthly arrivals, ticket closures and annual staffing budget",
+      "Average handling time and headcount without interval demand",
+      "Occupancy and agent tenure without actual service outcomes"
     ],
-    "answer": "Interval arrivals, handling time, staffing, occupancy and service outcomes",
+    "answer": "Interval arrivals, handling, staffing and queue outcomes",
     "explanation": "Capacity decisions require arrival patterns, workload duration and available staffing, together with queue outcomes.",
     "difficulty": "Hard",
     "category": "Incident Management"
@@ -1042,12 +1042,12 @@
   {
     "question": "A report uses local timestamps from regions with different daylight-saving rules. What approach reduces errors around month-end?",
     "options": [
-      "Preserve source timestamps and normalize to a documented reporting time zone",
-      "Strip every time zone before aggregating records",
-      "Assume all clocks are in the headquarters time zone",
-      "Assign records by the analyst's current location"
+      "Preserve source times and normalize to the reporting zone",
+      "Strip zone offsets before sorting and aggregating",
+      "Use extraction time as the reporting event for all records",
+      "Apply the headquarters' current offset to every historic date"
     ],
-    "answer": "Preserve source timestamps and normalize to a documented reporting time zone",
+    "answer": "Preserve source times and normalize to the reporting zone",
     "explanation": "Time-zone normalization must preserve meaning and use a defined reporting boundary, including daylight-saving changes.",
     "difficulty": "Hard",
     "category": "Incident Management"

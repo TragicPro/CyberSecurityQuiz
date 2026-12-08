@@ -132,12 +132,12 @@
   {
     "question": "Malware changes payment details inside a user's browser after a legitimate login. Which control can help detect the manipulation?",
     "options": [
-      "Independent transaction confirmation of amount and recipient",
-      "A valid website certificate alone",
-      "A longer session lifetime",
-      "A browser cache reset alone"
+      "Independent confirmation of recipient and amount",
+      "TLS certificate checks before the first login",
+      "Shorter sessions without transaction confirmation",
+      "Reauthentication without showing transaction details"
     ],
-    "answer": "Independent transaction confirmation of amount and recipient",
+    "answer": "Independent confirmation of recipient and amount",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Man-in-the-browser malware can modify transactions inside a trusted session; independent transaction confirmation helps reveal the change."
@@ -145,12 +145,12 @@
   {
     "question": "Two equal passwords have distinct salts and different hashes. What does this prevent most directly?",
     "options": [
-      "Reuse of one precomputed password-hash table across both accounts",
-      "All possible offline guessing attempts",
-      "Every online credential stuffing attempt",
-      "Recovery of the salt by a database reader"
+      "Shared precomputed hash-table reuse",
+      "All offline guessing of individual passwords",
+      "All online reuse of exposed credentials",
+      "Disclosure of the salts to database readers"
     ],
-    "answer": "Reuse of one precomputed password-hash table across both accounts",
+    "answer": "Shared precomputed hash-table reuse",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Unique salts defeat reusable precomputed mappings; adaptive hashing and strong passwords remain important."
@@ -653,12 +653,12 @@
   {
     "question": "During a forensic investigation, you discover that an attacker has used a rootkit to maintain persistent access to a compromised server. What should be your first step?",
     "options": [
-      "Isolate the server to prevent further compromise",
-      "Reboot the server into safe mode",
-      "Run a malware removal tool",
-      "Reinstall the operating system"
+      "Coordinate isolation and preserve evidence",
+      "Restart in safe mode before collecting evidence",
+      "Run removal tools before coordinating containment",
+      "Reinstall the host immediately without acquisition"
     ],
-    "answer": "Isolate the server to prevent further compromise",
+    "answer": "Coordinate isolation and preserve evidence",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Approved isolation of a confirmed compromised server limits additional harm and supports forensic investigation; preserve relevant evidence."

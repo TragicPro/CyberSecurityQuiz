@@ -499,12 +499,12 @@
   {
     "question": "A client reaches an internal server by address but a TLS connection reports a hostname mismatch. What should be checked?",
     "options": [
-      "The certificate subject alternative names and requested hostname",
-      "The client's screen resolution",
-      "The switch's duplex setting",
-      "The DHCP pool size"
+      "Requested hostname and certificate SANs",
+      "Certificate expiry and trust chain only",
+      "TCP window size and negotiated MSS",
+      "DNS resolver cache TTL and zone serial"
     ],
-    "answer": "The certificate subject alternative names and requested hostname",
+    "answer": "Requested hostname and certificate SANs",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "TLS identity validation compares the requested hostname with the certificate's permitted names."
@@ -513,9 +513,9 @@
     "question": "Which IPv6 protocol performs neighbor discovery instead of ARP?",
     "options": [
       "ICMPv6 Neighbor Discovery",
-      "DHCPv4",
-      "OSPFv2",
-      "SMTP"
+      "DHCPv6 address assignment",
+      "IPv6 multicast listener management",
+      "OSPFv3 neighbor adjacency"
     ],
     "answer": "ICMPv6 Neighbor Discovery",
     "difficulty": "Hard",
@@ -525,12 +525,12 @@
   {
     "question": "A switch interface has rising CRC errors. Which physical issue should be investigated?",
     "options": [
-      "Damaged cabling or an impaired physical link",
-      "An expired DNS cache entry",
-      "A full DHCP pool",
-      "A wrong browser bookmark"
+      "Cable, connector or physical-link impairment",
+      "Incorrect IP routing and default gateway",
+      "Expired address lease and DHCP reservation",
+      "Incorrect DNS forwarding and suffix search"
     ],
-    "answer": "Damaged cabling or an impaired physical link",
+    "answer": "Cable, connector or physical-link impairment",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "CRC errors indicate corrupted received frames, often associated with physical-layer problems."
@@ -551,12 +551,12 @@
   {
     "question": "Why might a traceroute show an intermediate hop as unresponsive while the destination still responds?",
     "options": [
-      "That router may filter or rate-limit diagnostic replies",
-      "The destination must be offline",
-      "DNS must be corrupted",
-      "All traffic stops at the silent hop"
+      "The hop may rate-limit diagnostic replies",
+      "The hop has no working forwarding path at all",
+      "The destination requires a different subnet mask",
+      "The packet's transport port has been translated"
     ],
-    "answer": "That router may filter or rate-limit diagnostic replies",
+    "answer": "The hop may rate-limit diagnostic replies",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "Routers can forward ordinary traffic while limiting ICMP or other diagnostic responses."
@@ -564,12 +564,12 @@
   {
     "question": "A TCP connection's receive window is advertised as zero. What does this indicate?",
     "options": [
-      "The receiver currently advertises no buffer space for more data",
-      "The connection has no valid destination IP",
-      "The sender must immediately use UDP",
-      "The Ethernet link has become half-duplex"
+      "No receive buffer space is currently advertised",
+      "The sender's congestion window is always zero",
+      "The connection's negotiated MSS has expired",
+      "The receiver has rejected the destination IP"
     ],
-    "answer": "The receiver currently advertises no buffer space for more data",
+    "answer": "No receive buffer space is currently advertised",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "TCP flow control lets receivers advertise available capacity. A zero window pauses ordinary data transmission until space is advertised."

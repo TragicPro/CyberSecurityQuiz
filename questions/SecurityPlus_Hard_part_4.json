@@ -366,12 +366,12 @@
   {
     "question": "A scanner identifies missing patches on several servers. What must be established before naming a likely attack technique?",
     "options": [
-      "The specific vulnerabilities, exploit prerequisites and exposure",
-      "The number of servers alone",
-      "The department owning the most servers",
-      "The age of the vulnerability report alone"
+      "Specific flaws, exploit conditions and exposure",
+      "Server counts and average patch installation age",
+      "Asset-owner names and total maintenance expenditure",
+      "Scanner severity labels without validation"
     ],
-    "answer": "The specific vulnerabilities, exploit prerequisites and exposure",
+    "answer": "Specific flaws, exploit conditions and exposure",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Missing patches alone do not identify a specific exploitation technique. Validate findings and assess reachability."

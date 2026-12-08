@@ -80,12 +80,12 @@
   {
     "question": "A VPN peer attempts to negotiate a legacy cryptographic suite despite support for stronger options. Which risk is relevant?",
     "options": [
-      "Protocol or algorithm downgrade",
-      "DNS amplification",
-      "Physical tailgating",
-      "Credential spraying"
+      "Cryptographic downgrade",
+      "Replay of an authenticated application request",
+      "Compromise of the peer's identity credential",
+      "Denial of service through failed negotiation"
     ],
-    "answer": "Protocol or algorithm downgrade",
+    "answer": "Cryptographic downgrade",
     "difficulty": "Hard",
     "category": "Network Security",
     "explanation": "Downgrade attacks force or induce weaker negotiated protections; enforce secure minimum versions and authenticated negotiation."
@@ -297,14 +297,14 @@
     "explanation": "TCP 3389 conventionally identifies RDP, but ports alone do not prove the service or intent. Verify exposure and application identity."
   },
   {
-    "question": "What is the primary advantage of elliptic curve cryptography (ECC) over RSA?",
+    "question": "At comparable classical security strength, which property generally distinguishes elliptic-curve cryptography from RSA?",
     "options": [
-      "It uses longer keys for added security.",
-      "It requires less computational power for the same security level.",
-      "It provides faster symmetric key exchange.",
-      "It does not require certificates."
+      "Smaller public-key sizes",
+      "Identical key sizes for every security level",
+      "No need for private-key protection",
+      "Guaranteed faster execution for every operation"
     ],
-    "answer": "It requires less computational power for the same security level.",
+    "answer": "Smaller public-key sizes",
     "difficulty": "Hard",
     "category": "Cryptography",
     "explanation": "ECC can achieve comparable classical security with smaller keys than RSA; relative performance depends on operations and implementations."
@@ -360,14 +360,14 @@
     "explanation": "Authorization must check the actual resource and action; role checks alone may not prevent cross-account access."
   },
   {
-    "question": "A zero-day exploit has been discovered for a popular server software. Which is the best immediate course of action?",
+    "question": "A new web application flaw is being exploited and the vendor has no patch. A WAF rule has been tested and blocks the relevant exploit path. Which temporary control is justified?",
     "options": [
-      "Apply the available patch from the vendor",
-      "Implement a virtual patch using a web application firewall (WAF)",
-      "Wait for more details before acting",
-      "Disable the affected service indefinitely"
+      "Deploy the validated WAF mitigation and track remediation",
+      "Deploy an untested replacement rule and close the risk",
+      "Wait for a vendor patch with no interim controls",
+      "Disable all application monitoring while awaiting the fix"
     ],
-    "answer": "Implement a virtual patch using a web application firewall (WAF)",
+    "answer": "Deploy the validated WAF mitigation and track remediation",
     "difficulty": "Hard",
     "category": "Risk Management",
     "explanation": "A virtual patch may be useful if it demonstrably blocks the exploit path. Validate coverage, monitor and arrange permanent remediation."

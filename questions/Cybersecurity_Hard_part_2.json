@@ -50,12 +50,12 @@
   {
     "question": "A web page accepts user comments and later displays them as HTML. Which control best reduces stored XSS?",
     "options": [
-      "Context-aware encoding or safe sanitization at output",
-      "Only transport encryption",
-      "Only longer session IDs",
-      "Only database encryption"
+      "Context-aware encoding or sanitization",
+      "Parameterized database queries alone",
+      "Session cookie expiration policies",
+      "Transport-layer certificate validation"
     ],
-    "answer": "Context-aware encoding or safe sanitization at output",
+    "answer": "Context-aware encoding or sanitization",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "Stored XSS arises when untrusted content is rendered as executable code; apply context-appropriate output handling."
@@ -305,12 +305,12 @@
   {
     "question": "A browser automatically includes a valid session cookie on a cross-site state-changing request. Which defence targets CSRF?",
     "options": [
-      "Verify a request-bound anti-CSRF token or enforce equivalent protection",
-      "Only encrypt stored passwords",
-      "Only disable file compression",
-      "Only increase DNS TTL"
+      "Request-bound CSRF token validation",
+      "Parameterized database query execution",
+      "Context-aware HTML output encoding alone",
+      "Encryption of session records at rest"
     ],
-    "answer": "Verify a request-bound anti-CSRF token or enforce equivalent protection",
+    "answer": "Request-bound CSRF token validation",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "CSRF abuses ambient browser credentials. Request-bound tokens, appropriate SameSite settings and origin checks can mitigate it."
@@ -342,12 +342,12 @@
   {
     "question": "An authorized vulnerability assessment identifies open ports. What additional evidence establishes whether a service is vulnerable?",
     "options": [
-      "Service configuration, version and relevant security evidence",
-      "The port number alone",
-      "The total number of open ports alone",
-      "A screenshot of the desktop"
+      "Service version, configuration and verified findings",
+      "Open-port counts and historical network inventory",
+      "Operating-system age without configuration evidence",
+      "Service names inferred solely from port numbers"
     ],
-    "answer": "Service configuration, version and relevant security evidence",
+    "answer": "Service version, configuration and verified findings",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "Port discovery identifies exposure, not a verified vulnerability; validate service and configuration findings."
@@ -405,12 +405,12 @@
   {
     "question": "A wireless client accepts a rogue access point with weak authentication. What control is most relevant for enterprise certificate-based Wi-Fi?",
     "options": [
-      "Validate the expected authentication server certificate",
-      "Only hide the SSID",
-      "Only increase transmit power",
-      "Only change the DHCP lease duration"
+      "Validate the expected authentication server identity",
+      "Prefer the access point with the strongest signal",
+      "Use a hidden SSID and MAC address filtering",
+      "Restrict the client to a fixed wireless channel"
     ],
-    "answer": "Validate the expected authentication server certificate",
+    "answer": "Validate the expected authentication server identity",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "Correct server certificate validation helps prevent enterprise authentication from being sent to an impersonating network."
@@ -544,12 +544,12 @@
   {
     "question": "A confirmed data transfer uses encrypted TLS. Which evidence can help determine what was transferred without indiscriminate decryption?",
     "options": [
-      "Endpoint, application and data-access logs correlated with flow metadata",
-      "Only encrypted packet contents without keys",
-      "Only the number of network interfaces",
-      "Only certificate expiry dates"
+      "Correlate endpoint, application and data-access logs",
+      "Inspect only encrypted packets without session keys",
+      "Review only connection byte counts and port numbers",
+      "Review the TLS certificate chain without endpoint logs"
     ],
-    "answer": "Endpoint, application and data-access logs correlated with flow metadata",
+    "answer": "Correlate endpoint, application and data-access logs",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "Encrypted traffic limits payload visibility; endpoint and application telemetry can provide content and identity context."
@@ -570,12 +570,12 @@
   {
     "question": "An administrator login service suffers repeated guesses. Which response reduces risk without assuming broad lockouts are harmless?",
     "options": [
-      "Rate-limit attempts, enforce strong MFA and investigate source patterns",
-      "Lock all administrator accounts indefinitely",
-      "Disable logging to reduce performance load",
-      "Allow unlimited retries for internal IPs"
+      "Rate-limit guesses, use strong MFA and investigate",
+      "Permanently lock all accounts after one failed attempt",
+      "Require frequent password changes without throttling",
+      "Allow unlimited retries from every internal IP address"
     ],
-    "answer": "Rate-limit attempts, enforce strong MFA and investigate source patterns",
+    "answer": "Rate-limit guesses, use strong MFA and investigate",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "Throttling and strong authentication reduce guessing while avoiding easy lockout-based denial of service; tailor containment."

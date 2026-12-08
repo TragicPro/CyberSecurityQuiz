@@ -2,12 +2,12 @@
   {
     "question": "A server's outbound traffic changes after an update. What should the analyst first correlate, absent evidence requiring emergency isolation?",
     "options": [
-      "Update provenance, expected behaviour and destination telemetry",
-      "Only the server's current hostname",
-      "The number of recently closed tickets",
-      "Only the age of the server hardware"
+      "Update provenance, expected activity and destination logs",
+      "Only firewall rule history without application context",
+      "Only the server's resource usage before the update",
+      "Only the update's installation timestamp and file size"
     ],
-    "answer": "Update provenance, expected behaviour and destination telemetry",
+    "answer": "Update provenance, expected activity and destination logs",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Unexpected traffic warrants triage against change records, trusted baselines and threat evidence; contain promptly if risk justifies it."
@@ -78,12 +78,12 @@
   {
     "question": "A developer needs to prevent untrusted comments executing as script in a browser. Which control is most directly applicable?",
     "options": [
-      "Context-appropriate output encoding or safe sanitization",
-      "Only generic network input filtering",
-      "Only TLS encryption",
-      "Only longer password requirements"
+      "Context-aware encoding or sanitization",
+      "Database query parameterization alone",
+      "Network transport encryption alone",
+      "Session expiration and password rotation"
     ],
-    "answer": "Context-appropriate output encoding or safe sanitization",
+    "answer": "Context-aware encoding or sanitization",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Output handling must match the context in which untrusted data is rendered; generic input validation alone is not sufficient."
@@ -334,12 +334,12 @@
   {
     "question": "A ransomware recovery plan requires both system restoration and resumption of normal business. Which evidence best demonstrates successful recovery?",
     "options": [
-      "Validated service functions, clean data and agreed acceptance checks",
-      "A count of restored file names alone",
-      "A statement that all backups were mounted",
-      "The absence of a ransom message alone"
+      "Validated service, clean data and acceptance checks",
+      "A list of restored files without functional verification",
+      "Successful backup mounts without data-integrity checks",
+      "An absence of ransom notices without service testing"
     ],
-    "answer": "Validated service functions, clean data and agreed acceptance checks",
+    "answer": "Validated service, clean data and acceptance checks",
     "difficulty": "Hard",
     "category": "SecurityPlus",
     "explanation": "Recovery requires verifying clean restored data and operational functionality against business criteria."
@@ -523,17 +523,17 @@
     "explanation": "STARTTLS upgrades an SMTP connection to TLS; transport policy and certificate validation determine assurance. S/MIME protects message content separately."
   },
   {
-    "question": "An attacker sends fraudulent emails to a company’s employees, pretending to be the CEO, to request wire transfers. What type of attack is this?",
+    "question": "An attacker impersonates a company's CEO in emails to finance staff requesting urgent wire transfers. Which classification best describes the fraud?",
     "options": [
-      "Spear phishing",
-      "Whaling",
-      "Pretexting",
-      "Impersonation"
+      "Business email compromise",
+      "Whaling because the recipients are senior executives",
+      "Password spraying against finance accounts",
+      "DNS poisoning of the company's mail server"
     ],
-    "answer": "Whaling",
+    "answer": "Business email compromise",
     "difficulty": "Hard",
     "category": "SecurityPlus",
-    "explanation": "CEO impersonation requesting urgent payment is consistent with business email compromise. Whaling describes targeting senior executives, not simply impersonating one."
+    "explanation": "Business email compromise uses deceptive or compromised business communications to induce fraud. Whaling describes targeting high-profile individuals, not merely impersonating a CEO."
   },
   {
     "question": "True or False: A risk register is primarily used to document and track identified vulnerabilities.",

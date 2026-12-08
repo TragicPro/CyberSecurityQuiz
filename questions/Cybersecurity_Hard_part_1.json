@@ -496,12 +496,12 @@
   {
     "question": "A SIEM flags a large transfer to a sanctioned backup provider. Which evidence is required before classifying it as exfiltration?",
     "options": [
-      "Job schedule, data scope and destination authorization",
-      "Transfer size alone",
-      "Time of day alone",
-      "The analyst's opinion of the provider"
+      "Job schedule, data scope and approved destination",
+      "Transfer volume compared with yesterday alone",
+      "Destination reputation without reviewing the job",
+      "Time of transfer compared with office hours"
     ],
-    "answer": "Job schedule, data scope and destination authorization",
+    "answer": "Job schedule, data scope and approved destination",
     "difficulty": "Hard",
     "category": "Cybersecurity",
     "explanation": "High-volume transfers may be legitimate. Correlate operational context, identities, destinations and data sensitivity."
