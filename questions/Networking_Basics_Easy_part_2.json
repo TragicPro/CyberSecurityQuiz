@@ -1,336 +1,567 @@
 [
   {
     "question": "True or False: A router forwards packets based on their IP address.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "IP routers choose a next hop based on the packet's destination IP address and routing table."
   },
   {
-    "question": "Which device is used to connect multiple devices within the same local network?",
-    "options": [ "Switch", "Router", "Firewall", "Access Point" ],
-    "answer": "Switch",
+    "question": "Two office computers are connected to an Ethernet switch. Which layer does an ordinary Layer 2 switch primarily use?",
+    "options": [
+      "Data Link",
+      "Physical",
+      "Transport",
+      "Application"
+    ],
+    "answer": "Data Link",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "A Layer 2 switch forwards Ethernet frames based on MAC addresses."
   },
   {
-    "question": "True or False: DNS translates domain names to IP addresses.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A DNS server normally assigns a new IP address to a workstation.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "DHCP commonly assigns IP configuration; DNS resolves names to resource records."
   },
   {
-    "question": "What protocol is used to assign IP addresses automatically?",
-    "options": [ "DHCP", "DNS", "FTP", "HTTP" ],
-    "answer": "DHCP",
+    "question": "Which Windows command lists active TCP connections and listening ports when used with suitable options?",
+    "options": [
+      "netstat",
+      "nslookup",
+      "hostname",
+      "ipconfig"
+    ],
+    "answer": "netstat",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Netstat can display network connections and listening ports, which is useful for basic diagnostics."
   },
   {
     "question": "True or False: The IP address 127.0.0.1 is used to test the loopback interface on a device.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "127.0.0.1 is the conventional IPv4 loopback address; it tests local TCP/IP communication without using a physical network."
   },
   {
-    "question": "Which port is used by HTTPS for secure communication?",
-    "options": [ "443", "80", "22", "21" ],
-    "answer": "443",
+    "question": "Which IPv4 header field limits how many routing hops a packet can traverse?",
+    "options": [
+      "Time to live (TTL)",
+      "Source port",
+      "Frame check sequence",
+      "DNS record type"
+    ],
+    "answer": "Time to live (TTL)",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Routers decrement the IPv4 TTL when forwarding packets. A packet with an exhausted TTL is discarded, preventing indefinite routing loops."
   },
   {
-    "question": "True or False: A MAC address is a unique identifier for a network device.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: Changing a device's IP address necessarily changes its MAC address.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "IP addresses operate at the network layer, while MAC addresses identify link-layer interfaces. They are configured independently."
   },
   {
     "question": "What device allows wireless devices to connect to a wired network?",
-    "options": [ "Access Point", "Switch", "Router", "Firewall" ],
+    "options": [
+      "Access Point",
+      "Switch",
+      "Router",
+      "Firewall"
+    ],
     "answer": "Access Point",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "A wireless access point connects Wi-Fi clients to a network, commonly bridging wireless and wired Ethernet segments."
   },
   {
-    "question": "True or False: The ping command is used to test network connectivity.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A failed ping proves that the destination device is powered off.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "ICMP responses may be filtered or rate-limited. Other services can remain reachable even when ping fails."
   },
   {
-    "question": "What does LAN stand for?",
-    "options": [ "Local Area Network", "Large Area Network", "Logical Access Network", "Low Access Network" ],
-    "answer": "Local Area Network",
+    "question": "A wired desktop has no link light at either end of its Ethernet connection. Which component should you check first?",
+    "options": [
+      "Ethernet cable and port connection",
+      "DNS record",
+      "Web proxy settings",
+      "Default route"
+    ],
+    "answer": "Ethernet cable and port connection",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Link lights indicate physical connectivity; check cabling and ports before investigating higher layers."
   },
   {
-    "question": "True or False: A firewall is used to protect a network by controlling incoming and outgoing traffic.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A firewall automatically assigns IP addresses to every network client.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Address assignment is commonly handled by DHCP; a firewall filters traffic. Some appliances provide both functions."
   },
   {
-    "question": "What type of cable is commonly used for Ethernet connections?",
-    "options": [ "Twisted Pair", "Coaxial", "Fiber Optic", "Serial" ],
-    "answer": "Twisted Pair",
+    "question": "Which Ethernet connector is commonly used on twisted-pair LAN cables?",
+    "options": [
+      "8P8C (commonly called RJ45)",
+      "USB-C",
+      "HDMI",
+      "LC fibre connector"
+    ],
+    "answer": "8P8C (commonly called RJ45)",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Copper Ethernet patch cables typically use an 8P8C modular connector, commonly referred to as RJ45."
   },
   {
     "question": "True or False: The OSI model has 7 layers.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "The OSI reference model has seven layers, from Physical through Application."
   },
   {
     "question": "What protocol is used to transfer files over the internet?",
-    "options": [ "FTP", "SMTP", "DNS", "SNMP" ],
+    "options": [
+      "FTP",
+      "SMTP",
+      "DNS",
+      "SNMP"
+    ],
     "answer": "FTP",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "FTP is a file transfer protocol. Traditional FTP does not encrypt credentials or data; SFTP and FTPS are different secure alternatives."
   },
   {
-    "question": "True or False: A public IP address is accessible from the internet.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A device with a public IP address must accept connections from every internet host.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "A public address can be globally routable, but firewalls, routing and service configuration determine whether a connection is accepted."
   },
   {
-    "question": "Which protocol is used for secure remote access to devices?",
-    "options": [ "SSH", "Telnet", "FTP", "HTTP" ],
-    "answer": "SSH",
+    "question": "Which protocol is used for transferring files over an SSH connection?",
+    "options": [
+      "SFTP",
+      "TFTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "answer": "SFTP",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "SFTP uses SSH to provide authenticated, encrypted file transfer."
   },
   {
-    "question": "True or False: The purpose of NAT is to translate private IP addresses to public IP addresses.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: NAT by itself encrypts network traffic.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "NAT translates addresses and sometimes ports; encryption requires separate mechanisms such as TLS or a VPN."
   },
   {
-    "question": "What is the maximum length of a CAT5 Ethernet cable?",
-    "options": [ "100 meters", "50 meters", "200 meters", "500 meters" ],
-    "answer": "100 meters",
+    "question": "What is the usual maximum channel length for 100BASE-TX Ethernet over compliant Category 5 cabling?",
+    "options": [
+      "100 metres",
+      "50 metres",
+      "200 metres",
+      "500 metres"
+    ],
+    "answer": "100 metres",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "A conventional 100BASE-TX copper Ethernet channel supports up to 100 metres under specified cabling conditions."
   },
   {
     "question": "True or False: Wi-Fi networks use radio waves for communication.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Wi-Fi uses radio waves to exchange data over the air, commonly in supported frequency bands such as 2.4, 5 and 6 GHz."
   },
   {
     "question": "What does ISP stand for?",
-    "options": [ "Internet Service Provider", "Internal System Protocol", "Integrated Service Platform", "Internet Secure Protocol" ],
+    "options": [
+      "Internet Service Provider",
+      "Internal System Protocol",
+      "Integrated Service Platform",
+      "Internet Secure Protocol"
+    ],
     "answer": "Internet Service Provider",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "An internet service provider supplies internet connectivity to customers."
   },
   {
-    "question": "True or False: A VPN is used to create a secure connection over a public network.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: A connected VPN always sends every application through its tunnel.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Split-tunnel policies may direct only specified traffic through the VPN."
   },
   {
-    "question": "What is the role of a DNS server?",
-    "options": [ "Translate domain names to IP addresses", "Assign IP addresses dynamically", "Monitor network traffic", "Encrypt data packets" ],
-    "answer": "Translate domain names to IP addresses",
+    "question": "What does an A record in DNS contain?",
+    "options": [
+      "An IPv4 address",
+      "An IPv6 address",
+      "A mail exchanger name",
+      "A text string"
+    ],
+    "answer": "An IPv4 address",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "An A record maps a domain name to an IPv4 address. AAAA records contain IPv6 addresses."
   },
   {
     "question": "True or False: The default port for FTP is 21.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "TCP port 21 is the traditional FTP control port. FTP data connections may use different ports depending on the transfer mode."
   },
   {
     "question": "Which protocol is used to send emails?",
-    "options": [ "SMTP", "FTP", "SNMP", "DNS" ],
+    "options": [
+      "SMTP",
+      "FTP",
+      "SNMP",
+      "DNS"
+    ],
     "answer": "SMTP",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "SMTP is used to submit and relay email. IMAP or POP are generally used to retrieve messages."
   },
   {
-    "question": "True or False: Private IP addresses can be used on public networks.",
-    "options": [ "True", "False" ],
+    "question": "True or False: RFC 1918 private IPv4 addresses are normally routed across the public internet.",
+    "options": [
+      "False",
+      "True"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "RFC 1918 addresses are intended for private networks and are not globally routable; internet access may use NAT or another gateway."
   },
   {
-    "question": "What is the purpose of a default gateway in a network?",
-    "options": [ "Forward packets to other networks", "Assign IP addresses", "Block unauthorized access", "Encrypt traffic" ],
-    "answer": "Forward packets to other networks",
+    "question": "A workstation can reach local devices but not a known remote IP address. Its IP address and subnet mask are correct, but the gateway field is empty. What should be checked?",
+    "options": [
+      "Default gateway configuration",
+      "Browser history",
+      "MAC randomisation",
+      "Monitor settings"
+    ],
+    "answer": "Default gateway configuration",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "When a workstation has no route to remote networks, it cannot normally reach them. A default gateway provides a route for destinations without a more specific match."
   },
   {
     "question": "True or False: Ethernet is a standard communication protocol for wired networks.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "Ethernet defines wired networking technologies, including frame formats and physical-layer specifications."
   },
   {
-    "question": "What does WAN stand for?",
-    "options": [ "Wide Area Network", "Wireless Access Network", "Wide Access Network", "Wired Area Network" ],
-    "answer": "Wide Area Network",
+    "question": "Which technology logically divides a switched LAN into separate broadcast domains?",
+    "options": [
+      "VLAN",
+      "VPN",
+      "DNS",
+      "NTP"
+    ],
+    "answer": "VLAN",
     "difficulty": "Easy",
-    "category": "Networking Basics"
+    "category": "Networking Basics",
+    "explanation": "A virtual LAN separates Layer 2 broadcast domains, even where devices share physical switches."
   },
-  
-    {
-      "question": "Your friend cannot connect to the internet and asks for your help. You see the Wi-Fi is connected, but websites won't load. What should you check first?",
-      "options": [ "DNS settings", "Router's firmware", "Firewall rules", "Cable connections" ],
-      "answer": "DNS settings",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: When you visit a website, your browser uses DNS to find the website's IP address.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "At a coffee shop, you see an open Wi-Fi network labeled 'Free_WiFi'. What security measure should you take before connecting?",
-      "options": [ "Use a VPN", "Disable antivirus", "Turn off DHCP", "Enable port forwarding" ],
-      "answer": "Use a VPN",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: A home router typically has both a public and a private IP address.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "You plug your computer into an Ethernet port, but it doesn't connect to the internet. What command can you use to verify the computer's IP address?",
-      "options": [ "ipconfig", "ping", "nslookup", "traceroute" ],
-      "answer": "ipconfig",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: The 192.168.x.x range is used for private networks.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "Your office's printer has stopped working, and it's shared over the network. What is the most likely cause?",
-      "options": [ "IP address conflict", "Broken cable", "Firewall blocking HTTP", "Outdated monitor drivers" ],
-      "answer": "IP address conflict",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: A firewall can block traffic based on IP addresses and port numbers.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "Your gaming console says 'NAT type: Strict.' What could you configure on your router to fix this?",
-      "options": [ "Enable port forwarding", "Update firmware", "Change DNS settings", "Disable VPN" ],
-      "answer": "Enable port forwarding",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: A switch connects devices within a LAN and forwards data based on MAC addresses.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "You’re setting up a smart home device, but it won’t connect to the network. What is the first thing you should verify?",
-      "options": [ "The Wi-Fi frequency (2.4 GHz or 5 GHz)", "The MAC address of your router", "The Ethernet port speed", "The router's firewall settings" ],
-      "answer": "The Wi-Fi frequency (2.4 GHz or 5 GHz)",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: HTTP is secure and encrypts all transmitted data by default.",
-      "options": [ "True", "False" ],
-      "answer": "False",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "At home, you set up a new router, but devices keep disconnecting. Which router feature could solve this?",
-      "options": [ "Quality of Service (QoS)", "MAC filtering", "DHCP lease time", "Port mirroring" ],
-      "answer": "Quality of Service (QoS)",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: Subnet masks are used to determine the network portion of an IP address.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "A website isn't loading, but other sites work fine. Which command can help you identify if it's a DNS issue?",
-      "options": [ "nslookup", "ping", "ipconfig", "arp -a" ],
-      "answer": "nslookup",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: Devices connected to the same switch can communicate directly without a router.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "You want to prevent neighbors from using your Wi-Fi. What is the most effective way to secure it?",
-      "options": [ "Set a strong WPA3 password", "Change the SSID to 'Hidden_WiFi'", "Enable MAC address filtering", "Use a wired connection" ],
-      "answer": "Set a strong WPA3 password",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "True or False: An IP address conflict occurs when two devices are assigned the same IP address on a network.",
-      "options": [ "True", "False" ],
-      "answer": "True",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    },
-    {
-      "question": "What command can you use to check if a specific device is reachable on the network?",
-      "options": [ "ping", "ipconfig", "nslookup", "traceroute" ],
-      "answer": "ping",
-      "difficulty": "Easy",
-      "category": "Networking Basics"
-    }
-   
-  ]
-
- 
-  
+  {
+    "question": "A laptop can ping a known public IP address but cannot resolve any domain names. Which configuration is most relevant?",
+    "options": [
+      "DNS server settings",
+      "Ethernet cable category",
+      "Display resolution",
+      "Bluetooth pairing"
+    ],
+    "answer": "DNS server settings",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "IP reachability with widespread name resolution failures points toward DNS configuration or service availability."
+  },
+  {
+    "question": "True or False: A DNS cache may contain a previously resolved address until its permitted lifetime expires.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "DNS records may be cached for their time to live, which reduces repeated lookups."
+  },
+  {
+    "question": "A wireless network requires a password and advertises WPA2 or WPA3. Which setting protects the wireless link?",
+    "options": [
+      "Wireless security protocol",
+      "DHCP lease duration",
+      "DNS suffix",
+      "Ethernet duplex setting"
+    ],
+    "answer": "Wireless security protocol",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "WPA2 and WPA3 provide wireless authentication and encryption when correctly configured."
+  },
+  {
+    "question": "True or False: Every home router necessarily receives its own public IPv4 address.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Carrier-grade NAT and other ISP configurations can assign a router a non-public address."
+  },
+  {
+    "question": "On Windows, which command displays detailed network configuration, including DHCP and DNS server information?",
+    "options": [
+      "ipconfig /all",
+      "ping -t",
+      "nslookup",
+      "tracert"
+    ],
+    "answer": "ipconfig /all",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Ipconfig /all displays detailed settings for each Windows network adapter."
+  },
+  {
+    "question": "True or False: The 192.168.x.x range is used for private networks.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "192.168.0.0/16 is one of the three RFC 1918 private IPv4 ranges."
+  },
+  {
+    "question": "A network printer's address changed after reboot and its configured printer port still points to the old address. What should be corrected?",
+    "options": [
+      "The configured printer destination",
+      "The workstation's monitor driver",
+      "The printer's paper size",
+      "The workstation's keyboard layout"
+    ],
+    "answer": "The configured printer destination",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "The client must address the correct printer. A DHCP reservation or approved DNS name can prevent future address-change problems."
+  },
+  {
+    "question": "True or False: A firewall can block traffic based on IP addresses and port numbers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Firewalls commonly match source and destination IP addresses and transport ports, along with other supported criteria."
+  },
+  {
+    "question": "A home router maps multiple devices' outbound connections to one internet-facing address. What distinguishes their translated sessions?",
+    "options": [
+      "Port numbers and connection state",
+      "Device screen sizes",
+      "Wi-Fi channel names",
+      "DNS record types"
+    ],
+    "answer": "Port numbers and connection state",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Port address translation uses address and port mappings plus connection state to distinguish concurrent flows."
+  },
+  {
+    "question": "True or False: An ordinary Layer 2 Ethernet switch forwards frames using destination MAC addresses.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Layer 2 switches use their MAC address tables to forward frames, flooding unknown destinations as appropriate."
+  },
+  {
+    "question": "A smart device supports only 2.4 GHz Wi-Fi. The router advertises only a 5 GHz network. What is the likely issue?",
+    "options": [
+      "Incompatible frequency band",
+      "Expired IP address lease",
+      "Incorrect Ethernet connector",
+      "Missing public DNS record"
+    ],
+    "answer": "Incompatible frequency band",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "The device must use a supported wireless band and compatible network security settings."
+  },
+  {
+    "question": "True or False: HTTP is secure and encrypts all transmitted data by default.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "HTTP does not provide encryption by default. HTTPS protects HTTP with TLS when configured and validated correctly."
+  },
+  {
+    "question": "A wireless connection weakens when the user moves several rooms away from the access point. What should be investigated first?",
+    "options": [
+      "Signal strength and physical obstructions",
+      "DNS cache expiry",
+      "SMTP port number",
+      "DHCP reservation name"
+    ],
+    "answer": "Signal strength and physical obstructions",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Distance and physical obstacles can attenuate radio signals; assess coverage before changing unrelated settings."
+  },
+  {
+    "question": "True or False: Subnet masks are used to determine the network portion of an IP address.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "A subnet mask identifies the network and host portions of an IPv4 address."
+  },
+  {
+    "question": "A website isn't loading, but other sites work fine. Which command can help you identify if it's a DNS issue?",
+    "options": [
+      "nslookup",
+      "ping",
+      "ipconfig",
+      "arp -a"
+    ],
+    "answer": "nslookup",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Nslookup queries DNS records and can help investigate name resolution problems for a particular domain."
+  },
+  {
+    "question": "True or False: Two devices plugged into one switch can always communicate directly even if their ports are in different isolated VLANs.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Different VLANs are separate Layer 2 domains. Communication between them normally requires routing and permitted security policies."
+  },
+  {
+    "question": "Which configuration best protects a modern home Wi-Fi network from unauthorized access?",
+    "options": [
+      "WPA3-Personal with a strong unique passphrase",
+      "An open network with a hidden SSID",
+      "WEP with a short password",
+      "An unchanged default administrator password"
+    ],
+    "answer": "WPA3-Personal with a strong unique passphrase",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "WPA3-Personal provides modern wireless security; use strong credentials and appropriate device compatibility settings."
+  },
+  {
+    "question": "True or False: An IP address conflict occurs when two devices are assigned the same IP address on a network.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Duplicate IP addresses on the same relevant network can cause conflicting address resolution and interrupted connectivity."
+  },
+  {
+    "question": "Which Windows command displays the sequence of network hops toward a destination?",
+    "options": [
+      "tracert",
+      "ipconfig",
+      "nslookup",
+      "hostname"
+    ],
+    "answer": "tracert",
+    "difficulty": "Easy",
+    "category": "Networking Basics",
+    "explanation": "Tracert sends probes with increasing TTL values to identify responding hops toward a destination."
+  }
+]

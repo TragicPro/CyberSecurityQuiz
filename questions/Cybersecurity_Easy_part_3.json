@@ -9,7 +9,8 @@
     ],
     "answer": "A device or software used for authentication",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An authentication token can be hardware or software that helps establish an identity or possession of a credential."
   },
   {
     "question": "What is a botnet?",
@@ -21,67 +22,73 @@
     ],
     "answer": "A network of infected computers controlled by an attacker",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A botnet consists of compromised devices controlled together, often used for disruptive or fraudulent activity."
   },
   {
-    "question": "What is the purpose of a patch management policy?",
+    "question": "A business decides that internet-facing critical vulnerabilities must be addressed before routine cosmetic updates. Which principle is being applied?",
     "options": [
-      "To ensure software is updated regularly to fix vulnerabilities",
-      "To encrypt sensitive data stored on the system",
-      "To monitor employee activity on the network",
-      "To detect phishing emails in real-time"
+      "Risk-based patch prioritisation",
+      "First-in-first-out ticketing",
+      "Password complexity enforcement",
+      "Data classification"
     ],
-    "answer": "To ensure software is updated regularly to fix vulnerabilities",
+    "answer": "Risk-based patch prioritisation",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Risk-based patching prioritises vulnerabilities by exploitability, exposure, asset importance and potential impact."
   },
   {
-    "question": "What is social engineering?",
+    "question": "An attacker calls several employees pretending to be a delivery driver to obtain building access details. Which human weakness is being exploited?",
     "options": [
-      "Manipulating individuals into revealing confidential information",
-      "Encrypting sensitive user data",
-      "Creating secure backups for critical files",
-      "Designing firewalls to block threats"
+      "Trust in a plausible role",
+      "Weak encryption keys",
+      "Unpatched network drivers",
+      "Poor file compression"
     ],
-    "answer": "Manipulating individuals into revealing confidential information",
+    "answer": "Trust in a plausible role",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Social engineering exploits human trust and context; the invented delivery role is the pretext."
   },
   {
-    "question": "What is a CAPTCHA used for?",
+    "question": "A website faces automated account creation. Which control specifically challenges suspected bots to prove they are human?",
     "options": [
-      "To differentiate between human users and automated bots",
-      "To encrypt online transactions",
-      "To scan systems for malware",
-      "To monitor network traffic for anomalies"
+      "CAPTCHA",
+      "Disk encryption",
+      "Certificate pinning",
+      "File hashing"
     ],
-    "answer": "To differentiate between human users and automated bots",
+    "answer": "CAPTCHA",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "CAPTCHA challenges can help distinguish humans from automated activity, although they are not a complete defence."
   },
   {
-    "question": "What is a secure password policy?",
+    "question": "Which policy is most appropriate for passwords that have not been compromised?",
     "options": [
-      "A set of rules for creating strong and unique passwords",
-      "A tool for storing user credentials",
-      "A protocol for encrypting email communications",
-      "A technique to detect phishing attacks"
+      "Require long unique passwords and screen known breached ones",
+      "Require every user to change passwords weekly",
+      "Require a short password with predictable substitutions",
+      "Require one password for all company applications"
     ],
-    "answer": "A set of rules for creating strong and unique passwords",
+    "answer": "Require long unique passwords and screen known breached ones",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Long, unique credentials and screening against common or compromised passwords are more useful than arbitrary periodic rotation."
   },
   {
-    "question": "What is a vulnerability scan?",
+    "question": "A scanner identifies a potentially vulnerable software version. What does the finding establish?",
     "options": [
-      "A process for identifying weaknesses in a system or network",
-      "A tool for encrypting files before storage",
-      "A method of blocking phishing emails",
-      "A protocol for securing internet traffic"
+      "A weakness requiring verification",
+      "Proof that the host was compromised",
+      "A successful restore from backup",
+      "Proof the patch was deployed"
     ],
-    "answer": "A process for identifying weaknesses in a system or network",
+    "answer": "A weakness requiring verification",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A scan indicates potential vulnerabilities. It does not automatically prove exploitation or compromise."
   },
   {
     "question": "What is a data breach?",
@@ -93,43 +100,47 @@
     ],
     "answer": "An incident where sensitive information is accessed without authorization",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A data breach involves unauthorized access, disclosure, loss or other compromise of data, depending on the context and applicable definition."
   },
   {
-    "question": "What is the role of anti-malware software?",
+    "question": "Which action does a quarantine feature in endpoint security perform?",
     "options": [
-      "To detect, prevent, and remove malicious software",
-      "To encrypt data for secure storage",
-      "To optimize system performance",
-      "To monitor network traffic in real-time"
+      "Isolates a suspicious file from normal use",
+      "Deletes the entire operating system",
+      "Shares the file across the network",
+      "Grants the file administrator access"
     ],
-    "answer": "To detect, prevent, and remove malicious software",
+    "answer": "Isolates a suspicious file from normal use",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Quarantine isolates suspected malicious content so it cannot be used normally while it is investigated or removed."
   },
   {
-    "question": "Why is HTTPS important for websites?",
+    "question": "When browsing a properly authenticated HTTPS site, which threat is directly reduced?",
     "options": [
-      "It encrypts communication between the user and the website",
-      "It monitors traffic for potential threats",
-      "It increases the speed of website loading",
-      "It blocks malicious scripts from executing"
+      "Passive reading of traffic in transit",
+      "Malicious software already on the computer",
+      "A dishonest website operator",
+      "Theft of an unlocked device"
     ],
-    "answer": "It encrypts communication between the user and the website",
+    "answer": "Passive reading of traffic in transit",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "TLS protects traffic in transit against passive interception and tampering; endpoint and website risks remain."
   },
   {
-    "question": "What is the principle of least privilege (PoLP)?",
+    "question": "A support technician needs administrator privileges for a single approved task. Which approach best limits exposure?",
     "options": [
-      "A security practice of granting users only the access they need to perform their tasks",
-      "A method of encrypting sensitive files before transmission",
-      "A tool for monitoring network traffic in real-time",
-      "A protocol for authenticating user credentials"
+      "Grant time-limited elevation",
+      "Assign permanent domain administrator rights",
+      "Share an administrator password",
+      "Give the entire team elevated access"
     ],
-    "answer": "A security practice of granting users only the access they need to perform their tasks",
+    "answer": "Grant time-limited elevation",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Time-limited elevation follows least privilege by restricting elevated access to the required task and duration."
   },
   {
     "question": "What is a whitelist in cybersecurity?",
@@ -141,7 +152,8 @@
     ],
     "answer": "A list of trusted entities allowed to access a system or network",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An allowlist specifies explicitly permitted entities; other entities may be denied according to the policy."
   },
   {
     "question": "What is a security sandbox?",
@@ -153,7 +165,8 @@
     ],
     "answer": "An isolated environment for running untrusted programs safely",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A sandbox isolates untrusted code from other resources. Its strength depends on the isolation boundary and configuration."
   },
   {
     "question": "What is the purpose of a disaster recovery plan?",
@@ -165,7 +178,8 @@
     ],
     "answer": "To restore critical systems and data after a cyberattack or failure",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Disaster recovery planning defines how systems and data will be restored after a disruption, including recovery objectives and testing."
   },
   {
     "question": "What is a cybersecurity incident response team (CIRT)?",
@@ -177,122 +191,138 @@
     ],
     "answer": "A group dedicated to managing and mitigating security incidents",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A CIRT coordinates security incident triage, containment, investigation, recovery and lessons learned according to its remit."
   },
   {
-    "question": "What is the function of encryption in data security?",
+    "question": "Which storage mechanism helps protect a secret encryption key from ordinary application access?",
     "options": [
-      "To convert information into an unreadable format to protect it from unauthorized access",
-      "To create secure backups for critical files",
-      "To monitor user behavior on a network",
-      "To identify phishing emails in real-time"
+      "A hardware security module",
+      "A public DNS server",
+      "A web proxy cache",
+      "A packet sniffer"
     ],
-    "answer": "To convert information into an unreadable format to protect it from unauthorized access",
+    "answer": "A hardware security module",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An HSM provides protected cryptographic key storage and operations, limiting access to sensitive key material."
   },
   {
-    "question": "What is the role of a Virtual Private Network (VPN)?",
+    "question": "A VPN is connected, but traffic to a public website bypasses the tunnel under approved policy. What is this called?",
     "options": [
-      "To provide secure and private access to the internet by encrypting traffic",
-      "To scan for malware and viruses on devices",
-      "To monitor network traffic for suspicious activity",
-      "To enhance the speed of internet connections"
+      "Split tunnelling",
+      "Port mirroring",
+      "Packet fragmentation",
+      "Full disk encryption"
     ],
-    "answer": "To provide secure and private access to the internet by encrypting traffic",
+    "answer": "Split tunnelling",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Split tunnelling routes selected traffic through the VPN and other traffic through the ordinary connection."
   },
   {
-    "question": "What is phishing?",
+    "question": "An email contains a QR code that leads to a fake sign-in page. Which threat does this represent?",
     "options": [
-      "A technique to trick individuals into providing sensitive information",
-      "A method of encrypting files before storage",
-      "A process for scanning network vulnerabilities",
-      "A tool used for securing internet traffic"
+      "QR-code phishing",
+      "Disk encryption",
+      "Port scanning",
+      "File corruption"
     ],
-    "answer": "A technique to trick individuals into providing sensitive information",
+    "answer": "QR-code phishing",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "QR codes can conceal malicious destinations and are used in phishing; verify the destination independently."
   },
   {
-    "question": "What is the purpose of a firewall?",
+    "question": "A security policy allows outbound web browsing but blocks incoming unsolicited connections. Which device commonly enforces this?",
     "options": [
-      "To block unauthorized access to a network while allowing legitimate traffic",
-      "To monitor user activity on all connected devices",
-      "To increase the speed of file transfers",
-      "To store sensitive data securely"
+      "A stateful firewall",
+      "A DNS resolver",
+      "A DHCP server",
+      "A file server"
     ],
-    "answer": "To block unauthorized access to a network while allowing legitimate traffic",
+    "answer": "A stateful firewall",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A stateful firewall tracks connections and applies traffic rules, including permitting responses to allowed outbound sessions."
   },
   {
-    "question": "What is two-step verification?",
+    "question": "Which authentication approach lets a user sign in once to several approved applications?",
     "options": [
-      "An authentication method requiring two forms of identification",
-      "A tool for scanning systems for vulnerabilities",
-      "A process for encrypting data in storage",
-      "A method to monitor network activity"
+      "Single sign-on",
+      "Password spraying",
+      "Account lockout",
+      "Full disk encryption"
     ],
-    "answer": "An authentication method requiring two forms of identification",
+    "answer": "Single sign-on",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "SSO uses a trusted identity system to access multiple services without separately authenticating to each one."
   },
   {
-    "question": "What is the purpose of antivirus software?",
+    "question": "An endpoint security product detects malware using a known file fingerprint. Which detection method is this?",
     "options": [
-      "To detect and remove malicious software from devices",
-      "To encrypt sensitive data before transmission",
-      "To create secure passwords for accounts",
-      "To monitor real-time network traffic"
+      "Signature-based detection",
+      "Role-based access control",
+      "Data masking",
+      "Network segmentation"
     ],
-    "answer": "To detect and remove malicious software from devices",
+    "answer": "Signature-based detection",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Signature-based detection compares files or behaviours to known indicators. It complements other detection techniques."
   },
   {
-    "question": "What is a data backup?",
+    "question": "A backup exists but has never been restored in a test. Which action most directly verifies its usefulness?",
     "options": [
-      "A copy of important data stored separately for recovery in case of loss",
-      "A tool for scanning files for malware",
-      "A method for encrypting sensitive communications",
-      "A process for optimizing network performance"
+      "Perform an approved test restore",
+      "Rename the backup archive",
+      "Increase the backup retention period",
+      "Copy the backup index"
     ],
-    "answer": "A copy of important data stored separately for recovery in case of loss",
+    "answer": "Perform an approved test restore",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A restore test checks that data can actually be recovered and helps identify problems before a real incident."
   },
   {
-    "question": "What is a ransomware attack?",
+    "question": "Which action should an employee take after seeing a ransomware warning on a work device?",
     "options": [
-      "An attack where malware encrypts files and demands payment for decryption",
-      "A tool used to monitor network traffic",
-      "A phishing scam targeting sensitive information",
-      "A software update to fix vulnerabilities"
+      "Report promptly and follow isolation procedures",
+      "Pay the demand personally",
+      "Delete all affected files",
+      "Reconnect the device to every share"
     ],
-    "answer": "An attack where malware encrypts files and demands payment for decryption",
+    "answer": "Report promptly and follow isolation procedures",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-      {
-    "question": "Your friend receives an email claiming they’ve won a prize but need to provide their bank details to claim it. What type of cyberattack is this?",
-    "options": [
-      "Phishing",
-      "Ransomware",
-      "Keylogging",
-      "Man-in-the-middle"
-    ],
-    "answer": "Phishing",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Prompt reporting and authorized containment help limit spread while preserving evidence."
   },
   {
-    "question": "True or False: Using the same password for multiple accounts increases the risk of account compromise.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "Which term describes a phishing email sent to a large group without individual tailoring?",
+    "options": [
+      "Bulk phishing",
+      "Spear phishing",
+      "Whaling",
+      "Vishing"
+    ],
+    "answer": "Bulk phishing",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Bulk phishing targets many recipients with a broadly applicable lure; spear phishing is tailored to a specific target."
+  },
+  {
+    "question": "A leaked password is tried on a different service using the same email address. What is this called?",
+    "options": [
+      "Credential stuffing",
+      "Password spraying",
+      "Session fixation",
+      "Shoulder surfing"
+    ],
+    "answer": "Credential stuffing",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Credential stuffing reuses previously exposed username-password combinations against other services."
   },
   {
     "question": "A pop-up appears on your screen saying your computer is infected with a virus and asks you to click a link for removal. What should you do?",
@@ -304,128 +334,165 @@
     ],
     "answer": "Close the pop-up without clicking anything",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unexpected virus warnings may be deceptive. Close the window without interacting with the warning and use approved security tools or support."
   },
   {
-    "question": "True or False: A strong password includes a combination of letters, numbers, and special characters.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "Your coworker receives a message that appears to be from IT asking for their login credentials. What type of attack is this?",
+    "question": "True or False: A password must contain punctuation to be considered strong in every situation.",
     "options": [
-      "Spear Phishing",
-      "Whaling",
-      "Social Engineering",
-      "Spoofing"
+      "False",
+      "True"
     ],
-    "answer": "Spear Phishing",
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Strength depends on length, unpredictability and resistance to guessing; mandatory punctuation is not universally necessary."
+  },
+  {
+    "question": "A phishing email refers to a named employee's current project and their manager. What is this targeted technique called?",
+    "options": [
+      "Spear phishing",
+      "Bulk phishing",
+      "Vishing",
+      "Smishing"
+    ],
+    "answer": "Spear phishing",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Spear phishing is tailored to specific people or organizations, often using contextual information."
   },
   {
     "question": "True or False: Public Wi-Fi networks can be risky because attackers may intercept unencrypted data.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unencrypted traffic on a shared network may be observed by others. Properly authenticated TLS helps protect the connection."
   },
   {
-    "question": "A suspicious email asks you to download an attachment. What is the best way to handle this?",
+    "question": "Which action best preserves evidence when receiving a suspected phishing email at work?",
     "options": [
-      "Delete the email immediately",
-      "Download the attachment to check its contents",
-      "Forward it to all your contacts as a warning",
-      "Open the attachment in safe mode"
+      "Use the approved phishing-reporting process",
+      "Forward it to the entire company",
+      "Open its attachment to confirm the threat",
+      "Reply asking the sender to explain"
     ],
-    "answer": "Delete the email immediately",
+    "answer": "Use the approved phishing-reporting process",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Approved reporting tools or channels can preserve message details and help security teams investigate safely."
   },
   {
     "question": "True or False: Antivirus software can detect and remove all types of malware.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "No anti-malware product detects every threat. Layered controls and timely incident reporting remain necessary."
   },
   {
-    "question": "A website asks you to create a password. What is the most secure option?",
+    "question": "Which password is generally the strongest if randomly generated and used only for one account?",
     "options": [
-      "Password123",
-      "Qwerty",
-      "MyPetName2023",
-      "R%8z2K!q3"
+      "A 20-character random password",
+      "An 8-character random password",
+      "A 12-character dictionary phrase",
+      "A 10-character keyboard pattern"
     ],
-    "answer": "R%8z2K!q3",
+    "answer": "A 20-character random password",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Length and unpredictability contribute to resistance against guessing. Unique random credentials reduce reuse risk."
   },
   {
-    "question": "True or False: Updating your software regularly can help protect against security vulnerabilities.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is the primary purpose of a firewall?",
+    "question": "Which software should receive security updates on a supported workstation?",
     "options": [
-      "To monitor network performance",
-      "To block unauthorized access to a network",
-      "To encrypt sensitive data",
-      "To scan for viruses"
+      "Operating system and installed applications",
+      "Only the operating system",
+      "Only the browser",
+      "Only antivirus software"
     ],
-    "answer": "To block unauthorized access to a network",
+    "answer": "Operating system and installed applications",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Vulnerabilities may exist in operating systems, browsers and other applications; all supported software needs appropriate maintenance."
+  },
+  {
+    "question": "Which feature prevents a device from automatically executing unknown removable-media content?",
+    "options": [
+      "Disable automatic execution",
+      "Increase DHCP lease time",
+      "Enable DNS caching",
+      "Change the desktop background"
+    ],
+    "answer": "Disable automatic execution",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Disabling automatic execution reduces the risk that malicious removable-media content runs without explicit authorization."
   },
   {
     "question": "True or False: Phishing emails often create a sense of urgency to trick victims into responding quickly.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Urgency is a common manipulation technique in phishing; independently verify unexpected time-sensitive requests."
   },
   {
-    "question": "What should you do if your online account gets hacked?",
+    "question": "A personal account has been taken over. After regaining access, which action helps invalidate the attacker's existing access?",
     "options": [
-      "Change your password immediately",
-      "Ignore it and hope it resolves itself",
-      "Post on social media to warn others",
-      "Delete the account permanently"
+      "Revoke unknown active sessions",
+      "Change the account's theme",
+      "Delete the browser bookmarks",
+      "Make the profile public"
     ],
-    "answer": "Change your password immediately",
+    "answer": "Revoke unknown active sessions",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Revoking existing sessions and reviewing recovery settings helps remove unauthorized access that may survive a password change."
   },
   {
-    "question": "True or False: Multi-factor authentication adds an extra layer of security to your accounts.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "An email from your bank asks you to confirm your account details by clicking a link. What should you do?",
+    "question": "True or False: Two different passwords always count as two distinct authentication factors.",
     "options": [
-      "Call your bank directly to confirm",
-      "Click the link and provide the details",
-      "Ignore the email",
-      "Forward the email to your friends"
+      "False",
+      "True"
     ],
-    "answer": "Call your bank directly to confirm",
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Both passwords are knowledge factors. MFA requires distinct factor categories, not simply two secrets of the same kind."
+  },
+  {
+    "question": "An email claims a new bank account is required for your regular supplier's payments. What should be verified independently?",
+    "options": [
+      "The change of payment details",
+      "The email's visual layout",
+      "The sender's profile photograph",
+      "The attachment's file name"
+    ],
+    "answer": "The change of payment details",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Fraudulent payment instructions can impersonate suppliers. Confirm changes through established verification procedures."
   },
   {
     "question": "True or False: Backing up your data regularly can help you recover quickly after a ransomware attack.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Backups can enable recovery after ransomware if they are protected, usable and sufficiently recent. Restore testing is essential."
   },
   {
     "question": "You receive a call claiming to be from tech support asking for remote access to fix your computer. What should you do?",
@@ -437,27 +504,31 @@
     ],
     "answer": "Hang up immediately",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An unsolicited request for remote access may be a scam. End the contact and verify through the official support channel."
   },
   {
-    "question": "True or False: A VPN encrypts your internet traffic, making it harder for attackers to intercept your data.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Easy",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is a safe way to use public Wi-Fi?",
+    "question": "True or False: An encrypted VPN makes a malicious website trustworthy.",
     "options": [
-      "Avoid accessing sensitive accounts",
-      "Always connect without a password",
-      "Share files over the network",
-      "Disable antivirus software"
+      "False",
+      "True"
     ],
-    "answer": "Avoid accessing sensitive accounts",
+    "answer": "False",
     "difficulty": "Easy",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A VPN protects traffic on its tunnel. It does not establish that the destination website is trustworthy."
+  },
+  {
+    "question": "A public wireless network has several similarly named access points. Which action reduces the risk of connecting to an impersonator?",
+    "options": [
+      "Confirm the official network name with the operator",
+      "Choose the strongest signal automatically",
+      "Use the network with no password prompt",
+      "Choose the first network in the list"
+    ],
+    "answer": "Confirm the official network name with the operator",
+    "difficulty": "Easy",
+    "category": "Cybersecurity",
+    "explanation": "Confirming the official network and its expected authentication details helps avoid a lookalike hotspot; use approved secure connectivity."
   }
 ]
-
-

@@ -215,270 +215,269 @@
     "difficulty": "Medium",
     "category": "Cybersecurity"
   },
-  
-    {
-      "question": "What is privilege escalation?",
-      "options": [
-        "An attack that exploits system flaws to gain higher access levels",
-        "A method for encrypting sensitive data",
-        "A technique to create backups for critical files",
-        "A process for optimizing network bandwidth"
-      ],
-      "answer": "An attack that exploits system flaws to gain higher access levels",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the purpose of an air-gapped system?",
-      "options": [
-        "To isolate critical systems from external networks for maximum security",
-        "To encrypt communications between devices",
-        "To monitor real-time user activity",
-        "To enhance network bandwidth utilization"
-      ],
-      "answer": "To isolate critical systems from external networks for maximum security",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-
-    {
-      "question": "What is the primary function of a content filtering system?",
-      "options": [
-        "To block access to inappropriate or malicious websites",
-        "To encrypt network traffic",
-        "To monitor employee activity",
-        "To create secure backups"
-      ],
-      "answer": "To block access to inappropriate or malicious websites",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What does a penetration testing report typically include?",
-      "options": [
-        "Findings of vulnerabilities and recommendations for mitigation",
-        "Encrypted sensitive data",
-        "Employee performance metrics",
-        "Network traffic logs"
-      ],
-      "answer": "Findings of vulnerabilities and recommendations for mitigation",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the goal of data encryption?",
-      "options": [
-        "To protect data confidentiality by converting it into an unreadable format",
-        "To delete unnecessary files from a system",
-        "To monitor traffic between devices",
-        "To enhance system performance"
-      ],
-      "answer": "To protect data confidentiality by converting it into an unreadable format",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the primary purpose of multifactor authentication (MFA)?",
-      "options": [
-        "To add multiple layers of verification to secure user access",
-        "To encrypt sensitive information",
-        "To block phishing attacks",
-        "To monitor network traffic"
-      ],
-      "answer": "To add multiple layers of verification to secure user access",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is a buffer overflow attack?",
-      "options": [
-        "An attack that exploits memory handling vulnerabilities to execute malicious code",
-        "A phishing attempt targeting large organizations",
-        "A ransomware attack encrypting files on a network",
-        "A brute force attack on user passwords"
-      ],
-      "answer": "An attack that exploits memory handling vulnerabilities to execute malicious code",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the function of a security information and event management (SIEM) system?",
-      "options": [
-        "To collect and analyze security-related data from across the organization",
-        "To monitor bandwidth usage",
-        "To encrypt email communications",
-        "To optimize database performance"
-      ],
-      "answer": "To collect and analyze security-related data from across the organization",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the purpose of a security operations center (SOC)?",
-      "options": [
-        "To monitor, detect, and respond to cybersecurity threats",
-        "To encrypt sensitive data for compliance",
-        "To manage employee authentication protocols",
-        "To optimize network speed"
-      ],
-      "answer": "To monitor, detect, and respond to cybersecurity threats",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the difference between white-hat and black-hat hackers?",
-      "options": [
-        "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
-        "Black-hat hackers protect systems; white-hat hackers exploit vulnerabilities",
-        "White-hat hackers use brute force methods; black-hat hackers avoid detection",
-        "Black-hat hackers encrypt sensitive data; white-hat hackers monitor traffic"
-      ],
-      "answer": "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the primary purpose of cybersecurity awareness training?",
-      "options": [
-        "To educate employees on recognizing and mitigating cyber threats",
-        "To encrypt company data",
-        "To monitor internal network activity",
-        "To enhance software performance"
-      ],
-      "answer": "To educate employees on recognizing and mitigating cyber threats",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the role of a disaster recovery site?",
-      "options": [
-        "To provide an alternative location for operations during an outage",
-        "To encrypt all backup data",
-        "To block unauthorized access",
-        "To monitor employee activities remotely"
-      ],
-      "answer": "To provide an alternative location for operations during an outage",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the importance of maintaining software updates?",
-      "options": [
-        "To patch vulnerabilities and enhance security",
-        "To delete unnecessary files",
-        "To optimize user experience",
-        "To improve data redundancy"
-      ],
-      "answer": "To patch vulnerabilities and enhance security",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is an advanced persistent threat (APT)?",
-      "options": [
-        "A sophisticated and prolonged cyberattack targeting specific entities",
-        "A tool for encrypting user data",
-        "A firewall rule for blocking phishing emails",
-        "A malware that spreads through USB devices"
-      ],
-      "answer": "A sophisticated and prolonged cyberattack targeting specific entities",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the function of a data loss prevention (DLP) solution?",
-      "options": [
-        "To monitor and prevent unauthorized data transfers",
-        "To encrypt stored files",
-        "To optimize system resources",
-        "To monitor real-time employee activity"
-      ],
-      "answer": "To monitor and prevent unauthorized data transfers",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is an example of a man-in-the-middle (MITM) attack?",
-      "options": [
-        "Intercepting and altering communication between two parties",
-        "Sending bulk phishing emails",
-        "Executing a brute force attack on login credentials",
-        "Launching a denial-of-service (DoS) attack"
-      ],
-      "answer": "Intercepting and altering communication between two parties",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the purpose of an email gateway in cybersecurity?",
-      "options": [
-        "To filter and block malicious emails",
-        "To monitor network speed",
-        "To encrypt messages in real-time",
-        "To manage user authentication"
-      ],
-      "answer": "To filter and block malicious emails",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What does the term 'ransomware' refer to?",
-      "options": [
-        "Malware that encrypts files and demands payment for decryption",
-        "A phishing attack targeting employees",
-        "A method of brute force login attempts",
-        "A tool for secure data backups"
-      ],
-      "answer": "Malware that encrypts files and demands payment for decryption",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the purpose of security patches in software?",
-      "options": [
-        "To fix security vulnerabilities and improve system protection",
-        "To monitor real-time employee activities",
-        "To encrypt files during data transfers",
-        "To increase internet speed"
-      ],
-      "answer": "To fix security vulnerabilities and improve system protection",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is a distributed denial-of-service (DDoS) attack?",
-      "options": [
-        "An attack that overwhelms a system with traffic to disrupt its services",
-        "An attempt to steal login credentials",
-        "A malware that spreads through email attachments",
-        "A phishing email targeting a specific individual"
-      ],
-      "answer": "An attack that overwhelms a system with traffic to disrupt its services",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is a rogue access point?",
-      "options": [
-        "An unauthorized wireless access point installed to intercept data",
-        "A secure device for encrypting network communications",
-        "A firewall configuration for public networks",
-        "A method for secure file transfer"
-      ],
-      "answer": "An unauthorized wireless access point installed to intercept data",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    },
-    {
-      "question": "What is the function of a threat hunting team?",
-      "options": [
-        "To proactively search for hidden threats within a system",
-        "To monitor employee internet usage",
-        "To optimize network performance",
-        "To enforce compliance regulations"
-      ],
-      "answer": "To proactively search for hidden threats within a system",
-      "difficulty": "Medium",
-      "category": "Cybersecurity"
-    }
-  ]
+  {
+    "question": "What is privilege escalation?",
+    "options": [
+      "An attack that exploits system flaws to gain higher access levels",
+      "A method for encrypting sensitive data",
+      "A technique to create backups for critical files",
+      "A process for optimizing network bandwidth"
+    ],
+    "answer": "An attack that exploits system flaws to gain higher access levels",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the purpose of an air-gapped system?",
+    "options": [
+      "To isolate critical systems from external networks for maximum security",
+      "To encrypt communications between devices",
+      "To monitor real-time user activity",
+      "To enhance network bandwidth utilization"
+    ],
+    "answer": "To isolate critical systems from external networks for maximum security",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the primary function of a content filtering system?",
+    "options": [
+      "To block access to inappropriate or malicious websites",
+      "To encrypt network traffic",
+      "To monitor employee activity",
+      "To create secure backups"
+    ],
+    "answer": "To block access to inappropriate or malicious websites",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What does a penetration testing report typically include?",
+    "options": [
+      "Findings of vulnerabilities and recommendations for mitigation",
+      "Encrypted sensitive data",
+      "Employee performance metrics",
+      "Network traffic logs"
+    ],
+    "answer": "Findings of vulnerabilities and recommendations for mitigation",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the goal of data encryption?",
+    "options": [
+      "To protect data confidentiality by converting it into an unreadable format",
+      "To delete unnecessary files from a system",
+      "To monitor traffic between devices",
+      "To enhance system performance"
+    ],
+    "answer": "To protect data confidentiality by converting it into an unreadable format",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the primary purpose of multifactor authentication (MFA)?",
+    "options": [
+      "To add multiple layers of verification to secure user access",
+      "To encrypt sensitive information",
+      "To block phishing attacks",
+      "To monitor network traffic"
+    ],
+    "answer": "To add multiple layers of verification to secure user access",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is a buffer overflow attack?",
+    "options": [
+      "An attack that exploits memory handling vulnerabilities to execute malicious code",
+      "A phishing attempt targeting large organizations",
+      "A ransomware attack encrypting files on a network",
+      "A brute force attack on user passwords"
+    ],
+    "answer": "An attack that exploits memory handling vulnerabilities to execute malicious code",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the function of a security information and event management (SIEM) system?",
+    "options": [
+      "To collect and analyze security-related data from across the organization",
+      "To monitor bandwidth usage",
+      "To encrypt email communications",
+      "To optimize database performance"
+    ],
+    "answer": "To collect and analyze security-related data from across the organization",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the purpose of a security operations center (SOC)?",
+    "options": [
+      "To monitor, detect, and respond to cybersecurity threats",
+      "To encrypt sensitive data for compliance",
+      "To manage employee authentication protocols",
+      "To optimize network speed"
+    ],
+    "answer": "To monitor, detect, and respond to cybersecurity threats",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the difference between white-hat and black-hat hackers?",
+    "options": [
+      "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
+      "Black-hat hackers protect systems; white-hat hackers exploit vulnerabilities",
+      "White-hat hackers use brute force methods; black-hat hackers avoid detection",
+      "Black-hat hackers encrypt sensitive data; white-hat hackers monitor traffic"
+    ],
+    "answer": "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the primary purpose of cybersecurity awareness training?",
+    "options": [
+      "To educate employees on recognizing and mitigating cyber threats",
+      "To encrypt company data",
+      "To monitor internal network activity",
+      "To enhance software performance"
+    ],
+    "answer": "To educate employees on recognizing and mitigating cyber threats",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the role of a disaster recovery site?",
+    "options": [
+      "To provide an alternative location for operations during an outage",
+      "To encrypt all backup data",
+      "To block unauthorized access",
+      "To monitor employee activities remotely"
+    ],
+    "answer": "To provide an alternative location for operations during an outage",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the importance of maintaining software updates?",
+    "options": [
+      "To patch vulnerabilities and enhance security",
+      "To delete unnecessary files",
+      "To optimize user experience",
+      "To improve data redundancy"
+    ],
+    "answer": "To patch vulnerabilities and enhance security",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is an advanced persistent threat (APT)?",
+    "options": [
+      "A sophisticated and prolonged cyberattack targeting specific entities",
+      "A tool for encrypting user data",
+      "A firewall rule for blocking phishing emails",
+      "A malware that spreads through USB devices"
+    ],
+    "answer": "A sophisticated and prolonged cyberattack targeting specific entities",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the function of a data loss prevention (DLP) solution?",
+    "options": [
+      "To monitor and prevent unauthorized data transfers",
+      "To encrypt stored files",
+      "To optimize system resources",
+      "To monitor real-time employee activity"
+    ],
+    "answer": "To monitor and prevent unauthorized data transfers",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is an example of a man-in-the-middle (MITM) attack?",
+    "options": [
+      "Intercepting and altering communication between two parties",
+      "Sending bulk phishing emails",
+      "Executing a brute force attack on login credentials",
+      "Launching a denial-of-service (DoS) attack"
+    ],
+    "answer": "Intercepting and altering communication between two parties",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the purpose of an email gateway in cybersecurity?",
+    "options": [
+      "To filter and block malicious emails",
+      "To monitor network speed",
+      "To encrypt messages in real-time",
+      "To manage user authentication"
+    ],
+    "answer": "To filter and block malicious emails",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What does the term 'ransomware' refer to?",
+    "options": [
+      "Malware that encrypts files and demands payment for decryption",
+      "A phishing attack targeting employees",
+      "A method of brute force login attempts",
+      "A tool for secure data backups"
+    ],
+    "answer": "Malware that encrypts files and demands payment for decryption",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is the purpose of security patches in software?",
+    "options": [
+      "To fix security vulnerabilities and improve system protection",
+      "To monitor real-time employee activities",
+      "To encrypt files during data transfers",
+      "To increase internet speed"
+    ],
+    "answer": "To fix security vulnerabilities and improve system protection",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "What is a distributed denial-of-service (DDoS) attack?",
+    "options": [
+      "An attack that overwhelms a system with traffic to disrupt its services",
+      "An attempt to steal login credentials",
+      "A malware that spreads through email attachments",
+      "A phishing email targeting a specific individual"
+    ],
+    "answer": "An attack that overwhelms a system with traffic to disrupt its services",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  },
+  {
+    "question": "A laptop sees a wireless network with the corporate SSID but an unfamiliar authentication certificate. What should the user do?",
+    "options": [
+      "Disconnect and report the certificate mismatch",
+      "Accept the certificate for this session",
+      "Change the wireless channel",
+      "Forget the legitimate network permanently"
+    ],
+    "answer": "Disconnect and report the certificate mismatch",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "An unexpected certificate may indicate impersonation. Verify the approved network configuration before connecting."
+  },
+  {
+    "question": "What is the function of a threat hunting team?",
+    "options": [
+      "To proactively search for hidden threats within a system",
+      "To monitor employee internet usage",
+      "To optimize network performance",
+      "To enforce compliance regulations"
+    ],
+    "answer": "To proactively search for hidden threats within a system",
+    "difficulty": "Medium",
+    "category": "Cybersecurity"
+  }
+]

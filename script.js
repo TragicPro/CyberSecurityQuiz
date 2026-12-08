@@ -1,17 +1,44 @@
-// Cybersecurity Quiz v1.7.0
+// Cybersecurity Quiz v1.8.0
 function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=false) {
     const byId=id=>doc.getElementById(id);
-    const storageKey="quiz-learning-v1";
+    const storageKey="quiz-learning-v2";
+    const normalizeQuestion=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,"");
+    const canonicalCategory=c=>c==="SecurityPlus"||c==="Security+"?"Cybersecurity":c;
     function loadProgress(){
+        const blank=()=>({questions:{},sessions:[]});
         try {
-            const p=JSON.parse(store.getItem(storageKey)||"null");
-            return p&&p.questions&&Array.isArray(p.sessions)?p:{questions:{},sessions:[]};
-        } catch {return {questions:{},sessions:[]};}
+            const current=JSON.parse(store.getItem(storageKey)||"null");
+            if(current&&current.questions&&Array.isArray(current.sessions))return current;
+        } catch {}
+        try {
+            const old=JSON.parse(store.getItem("quiz-learning-v1")||"null");
+            if(!old||!old.questions||!Array.isArray(old.sessions))return blank();
+            const migrated=blank();
+            for(const [key,value] of Object.entries(old.questions)){
+                let parsed;
+                try {parsed=JSON.parse(key);} catch {continue;}
+                if(!Array.isArray(parsed)||parsed.length!==3||!value)continue;
+                const [category,difficulty,question]=parsed;
+                const cat=canonicalCategory(category);
+                const k=JSON.stringify([cat,difficulty,normalizeQuestion(question)]);
+                const previous=migrated.questions[k];
+                const item={...value,category:cat,difficulty,attempts:Number(value.attempts)||0,correct:Number(value.correct)||0};
+                if(previous){
+                    item.attempts+=previous.attempts;
+                    item.correct+=previous.correct;
+                    // Old records do not contain timestamps. Retain a missed answer when ambiguous.
+                    item.lastCorrect=previous.lastCorrect===true&&item.lastCorrect===true;
+                }
+                migrated.questions[k]=item;
+            }
+            migrated.sessions=old.sessions.map(x=>({...x,category:canonicalCategory(x.category)}));
+            return migrated;
+        } catch {return blank();}
     }
     const progress=loadProgress();
     let storageAvailable=true;
     const loadedBanks=new Map();
-    const keyFor=(category,difficulty,q)=>JSON.stringify([category,difficulty,q.question]);
+    const keyFor=(category,difficulty,q)=>JSON.stringify([canonicalCategory(category),difficulty,normalizeQuestion(q.question)]);
     const bankKey=(category,difficulty)=>JSON.stringify([category,difficulty]);
     function saveProgress(){
         try {store.setItem(storageKey,JSON.stringify(progress));}
@@ -33,7 +60,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         return [...shuffle(unseen),...shuffle(seen).sort((a,b)=>practice(a)-practice(b))].slice(0,count);
     }
     function record(category,difficulty,q,correct){
-        const k=keyFor(category,difficulty,q),p=progress.questions[k]||{category,difficulty,attempts:0,correct:0};
+        const k=keyFor(category,difficulty,q),p=progress.questions[k]||{category:canonicalCategory(category),difficulty,attempts:0,correct:0};
         p.attempts++;p.correct+=Number(correct);p.lastCorrect=correct;
         progress.questions[k]=p;saveProgress();
     }
@@ -43,6 +70,8 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         return {seen:list.length,mastered:list.filter(p=>p.lastCorrect===true).length,missed:list.filter(p=>p.lastCorrect===false).length,attempts:list.reduce((n,p)=>n+p.attempts,0),correct:list.reduce((n,p)=>n+p.correct,0)};
     }
     if(testOnly)return {selectQuestions,record,stats,shuffle,progress};
+    // Write migrated history under a new key, leaving the original history intact.
+    saveProgress();
     const startButton=byId("start-quiz"),themeButton=byId("theme-button"),changeButton=byId("view-changelog"),changelog=byId("changelog"),container=byId("quiz-container"),result=byId("result"),progressBox=byId("learning-progress");
     let active=false,run=0,mode="timed",category="",difficulty="",questions=[],index=0,selected=null,locked=false,logs=[],started=0,timer=null,remaining=30;
     const timerBox=doc.createElement("div");timerBox.id="progress-bar-container";timerBox.style.cssText="width:100%;height:20px;background:#e0e0e0;display:none";
@@ -64,22 +93,30 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         progressBox.append(el("small",storageAvailable?"Progress stays in this browser.":"Browser storage is unavailable; progress lasts only for this page."));
     }
     async function loadBank(cat,diff,token){
-        const prefix=cat.replace(/ /g,"_"),bank=[];
-        for(let part=1;part<=100;part++){
-            const response=await get(`./questions/${prefix}_${diff}_part_${part}.json?v=1.7.0`);
-            if(token!==run)return [];
-            if(response.status===404){
-                if(cat==="Incident Management"&&part<=2)throw Error("ITSM question file is missing. Refresh and try again.");
-                break;
-            }
+        const manifest={
+            "Cybersecurity":{Easy:[["Cybersecurity",3],["SecurityPlus",2]],Medium:[["Cybersecurity",3],["SecurityPlus",2]],Hard:[["Cybersecurity",2],["SecurityPlus",5]]},
+            "Networking Basics":{Easy:[["Networking_Basics",2]],Medium:[["Networking_Basics",2]],Hard:[["Networking_Basics",1]]},
+            "Incident Management":{Easy:[["Incident_Management",2]],Medium:[["Incident_Management",2]],Hard:[["Incident_Management",2]]}
+        };
+        const sources=manifest[cat]?.[diff];
+        if(!sources)throw Error("Unknown question selection.");
+        const paths=sources.flatMap(([prefix,parts])=>Array.from({length:parts},(_,i)=>`./questions/${prefix}_${diff}_part_${i+1}.json?v=1.8.0`));
+        const chunks=await Promise.all(paths.map(async path=>{
+            const response=await get(path);
             if(!response.ok)throw Error("Question download failed ("+response.status+"). Please try again.");
             const data=await response.json();
-            if(!Array.isArray(data)||data.some(q=>typeof q.question!=="string"||!Array.isArray(q.options)||!q.options.some(o=>String(o).trim()===String(q.answer).trim())))throw Error("Invalid question file.");
-            bank.push(...data);
+            if(!Array.isArray(data)||data.some(q=>!q||typeof q.question!=="string"||!Array.isArray(q.options)||!q.options.some(o=>String(o).trim()===String(q.answer).trim())))throw Error("Invalid question file.");
+            return data;
+        }));
+        if(token!==run)return [];
+        const distinct=new Map();
+        for(const q of chunks.flat()){
+            const k=normalizeQuestion(q.question),previous=distinct.get(k);
+            if(!previous||(!previous.explanation&&q.explanation))distinct.set(k,q);
         }
-        const distinct=[...new Map(bank.map(q=>[q.question.toLowerCase().replace(/[^a-z0-9]/g,""),q])).values()];
-        if(cat==="Incident Management"&&distinct.length!==100)throw Error("ITSM question bank is incomplete. Refresh and try again.");
-        return distinct;
+        const bank=[...distinct.values()];
+        if(cat==="Incident Management"&&bank.length!==100)throw Error("ITSM question bank is incomplete. Refresh and try again.");
+        return bank;
     }
     async function startQuiz(){
         if(active){finish(false,"You stopped the quiz.");return;}

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="formating.css?v=1.7.0">
+    <link rel="stylesheet" href="formating.css?v=1.8.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
@@ -26,7 +26,6 @@
             <label for="category">Select Quiz Category:</label>
             <select id="category">
                 <option value="Cybersecurity">CYBERSECURITY</option>
-                <option value="SecurityPlus">SECURITY+</option>
                 <option value="Networking Basics">NETWORKING</option>
                 <option value="Incident Management">INCIDENT MANAGEMENT &amp; ITSM</option>
             </select>
@@ -70,13 +69,16 @@
 
     <footer>
         <div id="version-info">
-            <p>Version: 1.7.0</p>
+            <p>Version: 1.8.0</p>
             <button id="view-changelog">View Changelog</button>
         </div>
 
         <div id="changelog" style="display: none;">
             <h3>Changelog</h3>
             <ul>
+                <li>
+                    <b>Version 1.8.0</b> - Initial content overhaul: combined Cybersecurity and Security+; replaced exact duplicates within each difficulty; reviewed beginner security and networking questions, added explanations and migrated previous browser progress. Further medium and hard question review is ongoing as a development priority.
+                </li>
                 <li>
                     <b>Version 1.7.0</b> - Consistent learning progress, 30-question sessions, and 52 reviewed advanced networking questions with explanations.
                 </li>
@@ -134,7 +136,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=1.7.0"></script>
+    <script src="script.js?v=1.8.0"></script>
 </body>
 
 </html>
