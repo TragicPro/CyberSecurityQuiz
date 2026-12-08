@@ -41,12 +41,12 @@
   {
     "question": "What makes an effective technical handoff?",
     "options": [
-      "Impact, symptoms, diagnostics and evidence",
-      "Ticket number only",
-      "User department only",
-      "Closure code only"
+      "Impact, diagnostics and supporting evidence",
+      "Symptoms and assignment group, without prior diagnostics",
+      "Ticket ID and priority, without restoration attempts",
+      "A proposed fix without symptoms or business impact"
     ],
-    "answer": "Impact, symptoms, diagnostics and evidence",
+    "answer": "Impact, diagnostics and supporting evidence",
     "explanation": "A complete handoff avoids repeated diagnostics.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -54,12 +54,12 @@
   {
     "question": "An analyst finds an undocumented workaround. What next?",
     "options": [
-      "Validate and submit it for knowledge approval",
-      "Publish without testing",
-      "Replace every existing article",
-      "Keep it private"
+      "Validate it and seek knowledge approval",
+      "Publish it as approved and validate it later",
+      "Apply it to every similar ticket without checking",
+      "Replace the existing article before reviewing it"
     ],
-    "answer": "Validate and submit it for knowledge approval",
+    "answer": "Validate it and seek knowledge approval",
     "explanation": "Validated reusable knowledge helps future restoration.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -67,12 +67,12 @@
   {
     "question": "A small critical department loses its service. What determines priority?",
     "options": [
-      "Business impact and time sensitivity",
-      "Number of callers alone",
-      "Laptop age",
-      "Analyst seniority"
+      "Business impact and urgency",
+      "Number of affected devices and analyst workload",
+      "Age of the equipment and repair cost",
+      "Order of reporting and assignment group"
     ],
-    "answer": "Business impact and time sensitivity",
+    "answer": "Business impact and urgency",
     "explanation": "A small user count can still represent critical business impact.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -80,12 +80,12 @@
   {
     "question": "What belongs in incident resolution notes?",
     "options": [
-      "Restoration evidence and actions taken",
-      "Assignment group only",
-      "Original symptoms only",
-      "Closure timestamp only"
+      "Actions taken and evidence of restoration",
+      "The reported symptoms and initial priority only",
+      "Assignment history and escalation times only",
+      "The workaround title without validation results"
     ],
-    "answer": "Restoration evidence and actions taken",
+    "answer": "Actions taken and evidence of restoration",
     "explanation": "Resolution notes support audit and knowledge reuse.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -93,12 +93,12 @@
   {
     "question": "An incident awaits a vendor response. What should the owner do?",
     "options": [
-      "Track the dependency and communicate progress",
-      "Assume ownership ended",
-      "Close on reassignment",
-      "Remove SLA tracking"
+      "Track the dependency and provide updates",
+      "Transfer accountability to the vendor without checking",
+      "Pause every SLA regardless of the agreed rules",
+      "Close the record when the vendor accepts it"
     ],
-    "answer": "Track the dependency and communicate progress",
+    "answer": "Track the dependency and provide updates",
     "explanation": "External dependency does not remove incident ownership.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -119,12 +119,12 @@
   {
     "question": "Two reports use different resolution dates. What should be agreed?",
     "options": [
-      "A documented reporting date definition",
-      "A chart colour",
-      "A larger staff sample",
-      "A report title"
+      "An agreed reporting-date definition",
+      "A common reporting period with different date fields",
+      "A shared chart format without standardizing date logic",
+      "A larger export covering both date fields"
     ],
-    "answer": "A documented reporting date definition",
+    "answer": "An agreed reporting-date definition",
     "explanation": "Consistent definitions enable comparison.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -197,12 +197,12 @@
   {
     "question": "What belongs in a management summary of a missed target?",
     "options": [
-      "Actual versus target, evidence, actions and owner",
-      "Raw exports only",
-      "Chart without definitions",
-      "A claim the team was busy"
+      "Target, actual, evidence and owned actions",
+      "Actual result and raw data without a target",
+      "Target and proposed actions without supporting evidence",
+      "Trend chart and narrative without action ownership"
     ],
-    "answer": "Actual versus target, evidence, actions and owner",
+    "answer": "Target, actual, evidence and owned actions",
     "explanation": "A useful summary connects results to evidence and accountability.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -210,12 +210,12 @@
   {
     "question": "Offered calls increase with unchanged staffing. Which measure helps test capacity?",
     "options": [
-      "Interval answer delays and abandonment",
-      "Ticket number sequence",
-      "Article publication dates",
-      "Change approval counts"
+      "Interval wait times and abandonment",
+      "Daily call volume and average incident priority",
+      "Monthly closure totals and average ticket age",
+      "Agent headcount and knowledge article usage"
     ],
-    "answer": "Interval answer delays and abandonment",
+    "answer": "Interval wait times and abandonment",
     "explanation": "Queue delay and abandonment reveal capacity pressure.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -236,12 +236,12 @@
   {
     "question": "How should Monday and Friday demand be compared?",
     "options": [
-      "Offered calls in matching time intervals",
-      "Annual totals only",
-      "Average priority only",
-      "Knowledge article counts"
+      "Offered calls in equivalent time intervals",
+      "Handled calls from unequal operating periods",
+      "Monthly totals grouped by different queue definitions",
+      "Average call duration without arrival volumes"
     ],
-    "answer": "Offered calls in matching time intervals",
+    "answer": "Offered calls in equivalent time intervals",
     "explanation": "Matching intervals reveal demand peaks.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -275,12 +275,12 @@
   {
     "question": "Which is a non-functional requirement?",
     "options": [
-      "Search responds within two seconds under agreed load",
-      "User can submit a request",
-      "Analyst can assign a ticket",
-      "Manager can export a report"
+      "Search responds within two seconds at agreed load",
+      "Users can submit requests with mandatory fields",
+      "Analysts can assign records to authorized groups",
+      "Managers can export selected report columns"
     ],
-    "answer": "Search responds within two seconds under agreed load",
+    "answer": "Search responds within two seconds at agreed load",
     "explanation": "Response time is a quality attribute.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -301,12 +301,12 @@
   {
     "question": "Stakeholders disagree about completed-request definitions. What next?",
     "options": [
-      "Facilitate agreement and document the definition",
-      "Pick the shorter definition",
-      "Use both interchangeably",
-      "Leave it to developers"
+      "Agree and document a shared definition",
+      "Ask each team to retain its own definition",
+      "Select one definition without stakeholder review",
+      "Average both metrics without reconciling criteria"
     ],
-    "answer": "Facilitate agreement and document the definition",
+    "answer": "Agree and document a shared definition",
     "explanation": "A shared definition supports reporting and acceptance.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -314,12 +314,12 @@
   {
     "question": "What does requirements traceability achieve?",
     "options": [
-      "Links requirements to design, tests and outcomes",
-      "Lists staff holidays",
-      "Replaces release approval",
-      "Counts unanswered calls"
+      "Connects requirements, design, tests and outcomes",
+      "Links delivery tasks to individual staff calendars",
+      "Connects incidents to their assignment groups",
+      "Links deployment dates to project budget approvals"
     ],
-    "answer": "Links requirements to design, tests and outcomes",
+    "answer": "Connects requirements, design, tests and outcomes",
     "explanation": "Traceability supports coverage and impact analysis.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -379,12 +379,12 @@
   {
     "question": "An SOP omits prerequisites. What should be added?",
     "options": [
-      "Required access, inputs and starting conditions",
-      "Author biography",
-      "Approval date only",
-      "Duplicate title"
+      "Access, inputs and starting conditions",
+      "Approval history, document version and owner",
+      "Expected outputs, evidence and closure criteria",
+      "Escalation routes, review cycle and support contacts"
     ],
-    "answer": "Required access, inputs and starting conditions",
+    "answer": "Access, inputs and starting conditions",
     "explanation": "Prerequisites support correct execution.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -392,12 +392,12 @@
   {
     "question": "An obsolete SOP is still available. What next?",
     "options": [
-      "Retire or mark obsolete copies and publish the approved version",
-      "Delete the current version",
-      "Leave both unlabelled",
-      "Rely on memory"
+      "Retire obsolete copies and publish the approved SOP",
+      "Keep both versions available without status labels",
+      "Replace the approved version with the older procedure",
+      "Allow each team to decide which version is current"
     ],
-    "answer": "Retire or mark obsolete copies and publish the approved version",
+    "answer": "Retire obsolete copies and publish the approved SOP",
     "explanation": "Controlled distribution avoids outdated instructions.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -457,12 +457,12 @@
   {
     "question": "Who should provide business acceptance?",
     "options": [
-      "An authorised business representative",
-      "Any tester",
-      "First available analyst",
-      "Vendor automatically"
+      "The authorized business representative",
+      "The test lead without delegated acceptance authority",
+      "The developer responsible for implementing the change",
+      "The supplier delivering the solution"
     ],
-    "answer": "An authorised business representative",
+    "answer": "The authorized business representative",
     "explanation": "Sign-off requires delegated authority.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -470,12 +470,12 @@
   {
     "question": "Closure notes are often incomplete. How can prevalence be measured?",
     "options": [
-      "Representative audit sample with a consistent checklist",
-      "One complaint",
-      "Average call duration",
-      "Change count"
+      "Representative sample against a standard checklist",
+      "Sample only tickets already flagged by complaints",
+      "Review only tickets from the highest-performing group",
+      "Measure average resolution time as a proxy for quality"
     ],
-    "answer": "Representative audit sample with a consistent checklist",
+    "answer": "Representative sample against a standard checklist",
     "explanation": "Consistent sampling helps quantify the issue.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -496,12 +496,12 @@
   {
     "question": "A pilot process is ready for wider adoption. What should be checked?",
     "options": [
-      "Outcomes, side effects and controls versus baseline",
-      "Participant count only",
-      "Positive comments only",
-      "Meeting count"
+      "Outcomes, risks and controls against baseline",
+      "Participant numbers and planned deployment dates",
+      "Stakeholder feedback without comparison to outcomes",
+      "Implementation costs without operational impact data"
     ],
-    "answer": "Outcomes, side effects and controls versus baseline",
+    "answer": "Outcomes, risks and controls against baseline",
     "explanation": "Pilot evaluation must cover benefits and risks.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -509,12 +509,12 @@
   {
     "question": "What belongs in a continual improvement register?",
     "options": [
-      "Opportunities, expected value, owners and status",
-      "Closed incidents only",
-      "Complaints without actions",
-      "Only unfunded ideas"
+      "Opportunities, benefits, owners and status",
+      "Closed incident records and their resolution timestamps",
+      "Approved change requests without improvement objectives",
+      "Unprioritized suggestions with no assigned ownership"
     ],
-    "answer": "Opportunities, expected value, owners and status",
+    "answer": "Opportunities, benefits, owners and status",
     "explanation": "A register makes improvement work manageable.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -522,12 +522,12 @@
   {
     "question": "A report contains unnecessary employee identifiers. What next?",
     "options": [
-      "Minimise data and use approved sharing channels",
-      "Share complete exports broadly",
-      "Publish publicly",
-      "Use personal email"
+      "Minimize identifiers and share via approved channels",
+      "Retain all identifiers and add a confidentiality label",
+      "Send the full report to a broader distribution list",
+      "Replace names with email addresses and share unchanged"
     ],
-    "answer": "Minimise data and use approved sharing channels",
+    "answer": "Minimize identifiers and share via approved channels",
     "explanation": "Only necessary data should reach authorised recipients.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -561,12 +561,12 @@
   {
     "question": "What should a manager know when interpreting MTTR?",
     "options": [
-      "Exact start and end events used by the metric",
-      "It always means repair time",
-      "It means time between failures",
-      "Only the acronym"
+      "The metric's defined start and end events",
+      "The average time between consecutive failures",
+      "The date when the report was first published",
+      "The number of incidents included without timing rules"
     ],
-    "answer": "Exact start and end events used by the metric",
+    "answer": "The metric's defined start and end events",
     "explanation": "MTTR has several meanings, so define the calculation.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -574,12 +574,12 @@
   {
     "question": "How should a team share an unresolved incident status?",
     "options": [
-      "Known impact, current actions and next update time",
-      "An invented ETA",
-      "Only the technical logs",
-      "No update until resolution"
+      "Known impact, current actions and next update",
+      "A forecast presented as a confirmed restoration time",
+      "Technical logs without an explanation of user impact",
+      "A final resolution statement before verification"
     ],
-    "answer": "Known impact, current actions and next update time",
+    "answer": "Known impact, current actions and next update",
     "explanation": "Transparent updates manage expectations.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -886,12 +886,12 @@
   {
     "question": "AHT decreases but call transfers increase. Which conclusion is justified?",
     "options": [
-      "More evidence is needed to assess overall service quality",
-      "Every analyst has become more efficient",
-      "The transfer rate must be a data error",
-      "Shorter calls prove better resolution"
+      "Assess transfers, resolution and quality together",
+      "Treat lower AHT as proof of improved efficiency",
+      "Treat higher transfers as proof of poor staffing",
+      "Attribute the difference to reporting errors alone"
     ],
-    "answer": "More evidence is needed to assess overall service quality",
+    "answer": "Assess transfers, resolution and quality together",
     "explanation": "AHT can improve at the expense of transfers or resolution; evaluate FCR, transfer and quality data together.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -951,12 +951,12 @@
   {
     "question": "A critical UAT case fails while 99 routine cases pass. What should determine release readiness?",
     "options": [
-      "Agreed acceptance criteria and the critical defect's impact",
-      "The 99% pass rate alone",
-      "The number of testers available",
-      "The test suite's alphabetical order"
+      "Acceptance criteria and critical defect impact",
+      "Overall pass percentage regardless of defect severity",
+      "The number of outstanding tests without risk assessment",
+      "The planned release date regardless of acceptance criteria"
     ],
-    "answer": "Agreed acceptance criteria and the critical defect's impact",
+    "answer": "Acceptance criteria and critical defect impact",
     "explanation": "Release decisions depend on severity, business risk and acceptance criteria, not a pass percentage alone.",
     "difficulty": "Medium",
     "category": "Incident Management"
@@ -1003,12 +1003,12 @@
   {
     "question": "An incident is transferred three times between groups before resolution. Which measure helps assess the handoff problem?",
     "options": [
-      "Assignment-group transitions per incident",
-      "Number of office locations",
-      "Average password length",
-      "Total catalogue item count"
+      "Group transitions per incident",
+      "Mean closure duration across all incident types",
+      "Total number of tickets received per month",
+      "Average call handling time for first-line support"
     ],
-    "answer": "Assignment-group transitions per incident",
+    "answer": "Group transitions per incident",
     "explanation": "Transfer counts and transition patterns can reveal unclear ownership, routing defects and handoff delays.",
     "difficulty": "Medium",
     "category": "Incident Management"

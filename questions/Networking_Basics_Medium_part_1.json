@@ -431,12 +431,12 @@
   {
     "question": "TCP receives a segment with a missing preceding byte range. Which feature supports reliable recovery?",
     "options": [
-      "Acknowledgements and retransmission",
-      "ARP broadcast flooding",
-      "DNS zone transfer",
-      "MAC address rewriting"
+      "Sequence tracking and retransmission",
+      "Flow control without loss recovery",
+      "Connection setup and session termination",
+      "Congestion signalling without retransmission"
     ],
-    "answer": "Acknowledgements and retransmission",
+    "answer": "Sequence tracking and retransmission",
     "difficulty": "Medium",
     "category": "Networking Basics",
     "explanation": "TCP uses sequence numbers, acknowledgements and retransmission to provide a reliable ordered byte stream."
@@ -509,12 +509,12 @@
   {
     "question": "A ping reply is blocked by policy, but TCP connectivity to the required application works. What can be concluded?",
     "options": [
-      "ICMP reachability and application reachability differ",
-      "The server must be powered off",
-      "The application cannot be connected",
-      "Every IP packet is being dropped"
+      "ICMP is filtered; the service is reachable",
+      "The application must use a different IP address",
+      "The server's default gateway must be incorrect",
+      "TCP connectivity proves all other ports are open"
     ],
-    "answer": "ICMP reachability and application reachability differ",
+    "answer": "ICMP is filtered; the service is reachable",
     "difficulty": "Medium",
     "category": "Networking Basics",
     "explanation": "A firewall can filter ICMP independently of TCP; test the actual required service."
@@ -548,12 +548,12 @@
   {
     "question": "Which statement best describes TLS relative to the OSI reference model?",
     "options": [
-      "It provides security services between applications and transport",
-      "It replaces Ethernet's physical signalling",
-      "It performs IP address assignment",
-      "It is a Layer 2 MAC learning protocol"
+      "It protects traffic above transport",
+      "It establishes routes at the network layer",
+      "It checks frame integrity at the data-link layer",
+      "It provides reliability at the transport layer"
     ],
-    "answer": "It provides security services between applications and transport",
+    "answer": "It protects traffic above transport",
     "difficulty": "Medium",
     "category": "Networking Basics",
     "explanation": "TLS commonly runs above a reliable transport and below application protocols; exact OSI mapping is conceptual."

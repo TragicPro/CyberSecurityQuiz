@@ -210,12 +210,12 @@
   {
     "question": "A hardware authenticator is lost. What action reduces the risk of its future use?",
     "options": [
-      "Revoke its registration and follow recovery procedures",
-      "Change the user's display name",
-      "Extend its certificate lifetime",
-      "Delete the user's local bookmarks"
+      "Revoke its registration and arrange secure recovery",
+      "Reset only the password while leaving the key registered",
+      "Keep the key registered until its scheduled expiry",
+      "Suspend the recovery method but retain the lost key"
     ],
-    "answer": "Revoke its registration and follow recovery procedures",
+    "answer": "Revoke its registration and arrange secure recovery",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Revoking the registered authenticator prevents further use for that identity, subject to the authentication system."
@@ -275,12 +275,12 @@
   {
     "question": "A penetration test identifies ten findings with different business impacts. Which report section best supports management decisions?",
     "options": [
-      "Prioritized findings with evidence and treatment options",
-      "A raw list of every command used",
-      "A list of the testers' preferred tools",
-      "A count of report pages"
+      "Ranked findings, impacts and treatments",
+      "Complete raw test output ordered by execution time",
+      "Findings ranked only by their discovery dates",
+      "An inventory of assessed systems without risk ratings"
     ],
-    "answer": "Prioritized findings with evidence and treatment options",
+    "answer": "Ranked findings, impacts and treatments",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Management needs risk context and actionable recommendations, supported by technical evidence."
@@ -405,12 +405,12 @@
   {
     "question": "An intrusion repeatedly returns after individual malware files are removed. What should responders investigate?",
     "options": [
-      "Persistence mechanisms and the initial access route",
-      "Only the latest file's name",
-      "Only the size of the user's mailbox",
-      "Whether the printer queue is empty"
+      "Persistence and initial access",
+      "Only the most recent malicious process",
+      "Only the files identified by the latest scan",
+      "Only the affected user's current permissions"
     ],
-    "answer": "Persistence mechanisms and the initial access route",
+    "answer": "Persistence and initial access",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Effective eradication requires identifying persistence and access routes, not simply removing individual symptoms."
@@ -509,12 +509,12 @@
   {
     "question": "A hunting hypothesis is that stolen service credentials are used outside normal patterns. Which evidence should be queried?",
     "options": [
-      "Service-account sign-ins and resource access logs",
-      "Only public website page views",
-      "Only the endpoint's battery level",
-      "Only the help desk's call queue"
+      "Service-account sign-in and resource logs",
+      "Endpoint patch-compliance and inventory reports",
+      "Public web server availability and uptime logs",
+      "VPN appliance configuration-change records"
     ],
-    "answer": "Service-account sign-ins and resource access logs",
+    "answer": "Service-account sign-in and resource logs",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Hypothesis-driven hunting selects telemetry capable of supporting or refuting the suspected behaviour."

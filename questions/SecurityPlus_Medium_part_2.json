@@ -67,12 +67,12 @@
   {
     "question": "A warm site lacks current application data. What must be validated to meet the RPO?",
     "options": [
-      "Availability of sufficiently recent recoverable data",
-      "The age of its office furniture",
-      "The length of its public hostname",
-      "The number of parking spaces"
+      "Sufficiently recent recoverable data",
+      "The time needed to provision replacement servers",
+      "Availability of the recovery site's support staff",
+      "The time required to start network services"
     ],
-    "answer": "Availability of sufficiently recent recoverable data",
+    "answer": "Sufficiently recent recoverable data",
     "difficulty": "Medium",
     "category": "SecurityPlus",
     "explanation": "RPO is about the acceptable data loss window; the warm site's data recovery process must meet it."
@@ -119,12 +119,12 @@
   {
     "question": "A payroll service must communicate with its database, but other application servers must not. Which control best enforces this requirement?",
     "options": [
-      "An allowlist of required service-to-database flows",
-      "A larger shared subnet",
-      "A longer DHCP lease",
-      "A common administrator account"
+      "Allowlist the required application-to-database flow",
+      "Allow all services within the same application subnet",
+      "Permit all database ports from authenticated hosts",
+      "Restrict database access by time of day only"
     ],
-    "answer": "An allowlist of required service-to-database flows",
+    "answer": "Allowlist the required application-to-database flow",
     "difficulty": "Medium",
     "category": "SecurityPlus",
     "explanation": "Least-privilege network rules permit only required source, destination and service combinations."

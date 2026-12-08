@@ -76,12 +76,12 @@
   {
     "question": "A UDP application requires retransmission of important lost messages. Where must that reliability be implemented?",
     "options": [
-      "In the application or a suitable higher-level protocol",
-      "In the Ethernet connector",
-      "In the DNS resolver",
-      "In the IP subnet mask"
+      "Application or higher-level protocol",
+      "UDP header's length and checksum fields",
+      "IP forwarding and fragmentation mechanisms",
+      "Ethernet frame checksum and MAC learning"
     ],
-    "answer": "In the application or a suitable higher-level protocol",
+    "answer": "Application or higher-level protocol",
     "difficulty": "Medium",
     "category": "Networking Basics",
     "explanation": "Basic UDP does not retransmit; applications or protocols above UDP can add reliability."
@@ -418,9 +418,9 @@
     "question": "An IPv6 host needs to discover a neighboring router and resolve local link-layer addresses. Which mechanism does it use?",
     "options": [
       "ICMPv6 Neighbor Discovery",
-      "ARP over IPv6",
-      "SMTP relay",
-      "IPv4 NAT"
+      "IPv6 stateless address autoconfiguration alone",
+      "DHCPv6 address assignment alone",
+      "IPv6 multicast listener management"
     ],
     "answer": "ICMPv6 Neighbor Discovery",
     "difficulty": "Medium",

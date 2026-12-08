@@ -457,12 +457,12 @@
   {
     "question": "A full backup is made Sunday, then daily incremental backups. What is required to restore Wednesday's state?",
     "options": [
-      "Sunday's full backup and all required increments through Wednesday",
-      "Wednesday's increment alone",
-      "Sunday's full backup alone",
-      "Only Monday's incremental backup"
+      "Sunday's full plus Monday–Wednesday increments",
+      "Sunday's full plus Wednesday's increment only",
+      "Monday–Wednesday increments without the full backup",
+      "Sunday's full plus Monday and Tuesday increments"
     ],
-    "answer": "Sunday's full backup and all required increments through Wednesday",
+    "answer": "Sunday's full plus Monday–Wednesday increments",
     "difficulty": "Medium",
     "category": "SecurityPlus",
     "explanation": "A traditional incremental chain requires the base full backup and subsequent increments needed for the requested recovery point."

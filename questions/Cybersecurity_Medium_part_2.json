@@ -145,12 +145,12 @@
   {
     "question": "An application must encrypt a large archive and let only one recipient decrypt it. Which design is most appropriate?",
     "options": [
-      "Encrypt the archive symmetrically and protect its key with the recipient's public key",
-      "Encrypt the archive using the sender's private key",
-      "Hash the archive and send only its digest",
-      "Use a shared password published with the archive"
+      "Hybrid encryption using the recipient's public key",
+      "Encrypt the archive directly with the sender's private key",
+      "Use symmetric encryption with a publicly shared key",
+      "Send the archive with a digitally signed digest"
     ],
-    "answer": "Encrypt the archive symmetrically and protect its key with the recipient's public key",
+    "answer": "Hybrid encryption using the recipient's public key",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Hybrid encryption combines efficient symmetric encryption with public-key protection of the session key."
