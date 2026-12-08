@@ -1,845 +1,912 @@
 [
   {
-    "question": "What improves login security by requiring two forms of verification?",
+    "question": "An attacker knows a user's password but cannot produce the registered security key. Which control stopped the login?",
     "options": [
-      "Encryption",
-      "Two-Factor Authentication",
-      "VPN",
-      "Biometrics"
+      "Multi-factor authentication",
+      "Password history",
+      "Account provisioning",
+      "Session timeout"
     ],
-    "answer": "Two-Factor Authentication",
+    "answer": "Multi-factor authentication",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A password and possession of a security key represent separate authentication factors."
   },
   {
-    "question": "What is the purpose of hashing in cybersecurity?",
+    "question": "A downloaded installer has a SHA-256 digest different from the vendor's trusted digest. What follows?",
     "options": [
-      "Encrypting files",
-      "Ensuring data integrity",
-      "Blocking malicious traffic",
-      "Identifying attackers"
+      "The contents differ from the expected file",
+      "The signing certificate has expired",
+      "The download used weak encryption",
+      "The source IP was unauthorized"
     ],
-    "answer": "Ensuring data integrity",
+    "answer": "The contents differ from the expected file",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A digest mismatch demonstrates different input data or an incorrect reference; it does not identify the cause."
   },
   {
-    "question": "What hacking method tries every possible password?",
+    "question": "A login service sees thousands of guesses against one account. Which control directly limits the attack rate?",
     "options": [
-      "Brute Force Attack",
-      "Phishing",
-      "DDoS Attack",
-      "Social Engineering"
+      "Per-account throttling",
+      "File integrity monitoring",
+      "Network segmentation",
+      "Certificate rotation"
     ],
-    "answer": "Brute Force Attack",
+    "answer": "Per-account throttling",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Throttling limits repeated attempts; MFA and monitoring provide additional protection."
   },
   {
-    "question": "Which cybersecurity tool is used to encrypt data for secure transmission?",
+    "question": "A backup needs fast encryption using a single shared secret. Which algorithm fits?",
     "options": [
-      "VPN",
-      "PKI",
       "AES",
-      "Firewall"
-    ],
-    "answer": "AES",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "Which type of malware encrypts files and demands payment for the decryption key?",
-    "options": [
-      "Spyware",
-      "Adware",
-      "Ransomware",
-      "Trojan Horse"
-    ],
-    "answer": "Ransomware",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is the term for a secret key used in symmetric encryption?",
-    "options": [
-      "Public Key",
-      "Private Key",
-      "Session Key",
-      "Master Key"
-    ],
-    "answer": "Session Key",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is the goal of a DDoS attack?",
-    "options": [
-      "Stealing user credentials",
-      "Disrupting services",
-      "Intercepting communications",
-      "Installing malware"
-    ],
-    "answer": "Disrupting services",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What does a digital signature provide?",
-    "options": [
-      "Data authenticity and integrity",
-      "Encryption of files",
-      "Hiding IP addresses",
-      "Preventing malware"
-    ],
-    "answer": "Data authenticity and integrity",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is the primary goal of social engineering?",
-    "options": [
-      "Tricking people into revealing sensitive information",
-      "Stealing hardware",
-      "Cracking passwords",
-      "Installing spyware"
-    ],
-    "answer": "Tricking people into revealing sensitive information",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is an example of multi-factor authentication?",
-    "options": [
-      "Password and fingerprint",
-      "Password only",
-      "Biometric scan only",
-      "Captcha verification"
-    ],
-    "answer": "Password and fingerprint",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "Which cryptographic algorithm is commonly used for secure hashing?",
-    "options": [
+      "RSA",
       "SHA-256",
-      "RSA",
-      "AES",
-      "DES"
-    ],
-    "answer": "SHA-256",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What type of attack involves flooding a network with traffic?",
-    "options": [
-      "DDoS",
-      "Phishing",
-      "Man-in-the-Middle",
-      "SQL Injection"
-    ],
-    "answer": "DDoS",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is a botnet?",
-    "options": [
-      "A network of compromised devices",
-      "A type of firewall",
-      "An encrypted database",
-      "A secure web protocol"
-    ],
-    "answer": "A network of compromised devices",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What does the principle of least privilege mean?",
-    "options": [
-      "Granting only necessary access",
-      "Revoking all access",
-      "Allowing unrestricted access",
-      "Monitoring privileged users"
-    ],
-    "answer": "Granting only necessary access",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "Which tool is commonly used for penetration testing?",
-    "options": [
-      "Metasploit",
-      "PGP",
-      "VPN",
-      "Firewall"
-    ],
-    "answer": "Metasploit",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What does the CIA triad stand for?",
-    "options": [
-      "Confidentiality, Integrity, Availability",
-      "Cybersecurity, Integrity, Access",
-      "Control, Identification, Authentication",
-      "Confidentiality, Identification, Accountability"
-    ],
-    "answer": "Confidentiality, Integrity, Availability",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "What is the primary use of a hashing algorithm?",
-    "options": [
-      "Data integrity verification",
-      "Encrypting messages",
-      "User authentication",
-      "Blocking malware"
-    ],
-    "answer": "Data integrity verification",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "Which of the following is an example of a symmetric encryption algorithm?",
-    "options": [
-      "AES",
-      "RSA",
-      "ECDSA",
-      "PGP"
+      "ECDSA"
     ],
     "answer": "AES",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "AES is symmetric encryption; RSA and ECDSA are asymmetric primitives, while SHA-256 is a hash."
   },
   {
-    "question": "What is a Trojan Horse in cybersecurity?",
+    "question": "Ransomware has encrypted a shared folder. Which recovery source is most trustworthy?",
     "options": [
-      "Malware disguised as legitimate software",
-      "A phishing email",
-      "A network protocol",
-      "A cryptographic key"
+      "A tested, isolated pre-incident backup",
+      "A snapshot writable by the compromised account",
+      "A copy created after encryption",
+      "An unverified archive sent by the attacker"
     ],
-    "answer": "Malware disguised as legitimate software",
+    "answer": "A tested, isolated pre-incident backup",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A clean, protected backup offers a recovery path without relying on the attacker."
   },
   {
-    "question": "What is penetration testing?",
+    "question": "A TLS connection ends and its temporary traffic key is discarded. What kind of key was used?",
     "options": [
-      "Testing vulnerabilities in a system",
-      "Preventing malware infections",
-      "Encrypting network traffic",
-      "Blocking phishing attempts"
+      "Session key",
+      "Root signing key",
+      "Recovery key",
+      "Long-term identity key"
     ],
-    "answer": "Testing vulnerabilities in a system",
+    "answer": "Session key",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A session key protects a particular communication session and is distinct from long-term credentials."
   },
   {
-    "question": "What does the term 'spoofing' refer to?",
+    "question": "A web service is overwhelmed by requests from thousands of unrelated devices. Which response best addresses upstream capacity?",
     "options": [
-      "Impersonating a legitimate source",
-      "Exploiting software vulnerabilities",
-      "Blocking network traffic",
-      "Scanning open ports"
+      "Arrange upstream DDoS filtering",
+      "Increase local password complexity",
+      "Rotate the web certificate",
+      "Restore the application database"
     ],
-    "answer": "Impersonating a legitimate source",
+    "answer": "Arrange upstream DDoS filtering",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Upstream filtering can absorb or discard malicious traffic before it saturates the organization's link."
   },
   {
-    "question": "What is a sandbox in cybersecurity?",
+    "question": "A signed document changes after signing. What should signature verification normally report?",
     "options": [
-      "An isolated environment for testing",
-      "A network firewall",
-      "A cryptographic tool",
-      "A malware detection protocol"
+      "The signature is invalid for the changed document",
+      "The original signature proves the new content",
+      "The document is automatically decrypted",
+      "The signer has necessarily revoked the key"
     ],
-    "answer": "An isolated environment for testing",
+    "answer": "The signature is invalid for the changed document",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A digital signature binds the signed data to a key; modification invalidates verification against that data."
   },
   {
-    "question": "Which type of attack targets a specific individual or organization?",
+    "question": "A caller knows the ticket number and pressures an analyst to bypass verification. What is the best response?",
     "options": [
-      "Spear phishing",
-      "Brute force",
-      "Man-in-the-Middle",
-      "DDoS"
+      "Apply the normal verification procedure",
+      "Treat ticket knowledge as proof of identity",
+      "Accept verbal approval from the caller",
+      "Reset the account and investigate later"
     ],
-    "answer": "Spear phishing",
+    "answer": "Apply the normal verification procedure",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Contextual knowledge is not proof of identity. Established verification reduces social engineering risk."
   },
   {
-    "question": "What does an Intrusion Prevention System (IPS) do?",
+    "question": "A system requires a PIN and a password. Why is this not necessarily MFA?",
     "options": [
-      "Blocks detected threats",
-      "Encrypts data",
-      "Logs user activity",
-      "Monitors bandwidth usage"
+      "Both are knowledge factors",
+      "Both are possession factors",
+      "Both require an internet connection",
+      "Both use asymmetric keys"
     ],
-    "answer": "Blocks detected threats",
+    "answer": "Both are knowledge factors",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "MFA combines distinct factor types; a PIN and password are both something the user knows."
   },
   {
-    "question": "What is the purpose of a Digital Certificate?",
+    "question": "A developer compares SHA-256 digests for two files. What property makes accidental matches unlikely?",
     "options": [
-      "To authenticate the identity of a website or user",
-      "To encrypt email messages",
-      "To block phishing attacks",
-      "To scan for malware"
+      "Collision resistance",
+      "Key exchange",
+      "Forward secrecy",
+      "Access revocation"
     ],
-    "answer": "To authenticate the identity of a website or user",
+    "answer": "Collision resistance",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A collision-resistant hash makes finding distinct inputs with the same digest computationally difficult."
   },
   {
-    "question": "What is a denial-of-service (DoS) attack?",
+    "question": "During a traffic flood, local firewall logs show few requests but the internet link is saturated. What explains this?",
     "options": [
-      "An attempt to make a system unavailable",
-      "Intercepting network traffic",
-      "Stealing user credentials",
-      "Encrypting a server's data"
+      "Traffic congests the link before reaching the firewall",
+      "The firewall decrypts every incoming packet",
+      "DNS caching prevents local logging",
+      "The server is accepting only authenticated users"
     ],
-    "answer": "An attempt to make a system unavailable",
+    "answer": "Traffic congests the link before reaching the firewall",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A volumetric attack can exhaust upstream capacity even if local controls discard most traffic."
   },
   {
-    "question": "What is the purpose of endpoint security software?",
+    "question": "Security monitoring finds many compromised cameras contacting the same control infrastructure. What does this suggest?",
     "options": [
-      "To secure individual devices in a network",
-      "To scan web traffic for malware",
-      "To encrypt email communications",
-      "To monitor network bandwidth usage"
+      "A botnet",
+      "A certificate chain",
+      "A backup cluster",
+      "A redundant gateway"
     ],
-    "answer": "To secure individual devices in a network",
+    "answer": "A botnet",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Botnets coordinate compromised devices using common control infrastructure or distributed coordination."
   },
   {
-    "question": "Which type of malware monitors user activity and collects sensitive data?",
+    "question": "A temporary administrator task takes 20 minutes. Which permission design reduces continuing exposure?",
     "options": [
-      "Spyware",
-      "Ransomware",
-      "Adware",
-      "Trojan Horse"
+      "Time-limited privileged access",
+      "Permanent administrator membership",
+      "A shared privileged account",
+      "A new unrestricted service account"
     ],
-    "answer": "Spyware",
+    "answer": "Time-limited privileged access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Just-in-time elevation limits both the privilege and its duration."
   },
   {
-    "question": "What does multi-tenancy mean in cloud security?",
+    "question": "A penetration tester discovers a vulnerable test server outside the agreed scope. What should they do?",
     "options": [
-      "Multiple users sharing the same resources securely",
-      "Users having separate encryption keys",
-      "Each user having a private server",
-      "Encrypting data in transit"
+      "Obtain explicit scope approval before testing",
+      "Test it because the owner is the same company",
+      "Run a full exploit and document it afterward",
+      "Ignore the scope if the server is internet-facing"
     ],
-    "answer": "Multiple users sharing the same resources securely",
+    "answer": "Obtain explicit scope approval before testing",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Authorization and scope define where testing is permitted; report the observation without unauthorized testing."
   },
   {
-    "question": "What does the principle of defense in depth refer to?",
+    "question": "A payroll record is changed by an unauthorized account but remains available. Which objective failed?",
     "options": [
-      "Using multiple layers of security",
-      "Encrypting all network traffic",
-      "Isolating internal servers",
-      "Blocking all incoming connections"
+      "Integrity",
+      "Availability",
+      "Confidentiality",
+      "Resilience"
     ],
-    "answer": "Using multiple layers of security",
+    "answer": "Integrity",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-
-  {
-    "question": "What is the main function of a Content Delivery Network (CDN)?",
-    "options": [
-      "To deliver content quickly and securely",
-      "To block phishing attacks",
-      "To encrypt server communications",
-      "To monitor bandwidth usage"
-    ],
-    "answer": "To deliver content quickly and securely",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Integrity protects information from unauthorized modification or destruction."
   },
   {
-    "question": "What is whitelisting in cybersecurity?",
+    "question": "A public hash is posted alongside a download on a compromised website. Why is that insufficient evidence of integrity?",
     "options": [
-      "Allowing only approved applications or traffic",
-      "Blocking all incoming connections",
-      "Encrypting all user communications",
-      "Monitoring outgoing connections"
+      "The attacker could replace both values",
+      "Hashes always require a private key",
+      "Hashes cannot cover binary data",
+      "The reference must contain the full file"
     ],
-    "answer": "Allowing only approved applications or traffic",
+    "answer": "The attacker could replace both values",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Integrity verification depends on a trustworthy reference; an attacker controlling both file and digest can replace both."
   },
   {
-    "question": "What is the purpose of patch management?",
+    "question": "Two services use the same AES key for unrelated data. Which improvement limits the impact of one key compromise?",
     "options": [
-      "To update and fix security vulnerabilities",
-      "To encrypt sensitive files",
-      "To block phishing emails",
-      "To monitor network traffic"
+      "Separate keys for separate purposes",
+      "Use one key with a longer filename",
+      "Store the key beside each ciphertext",
+      "Replace the keys with public hashes"
     ],
-    "answer": "To update and fix security vulnerabilities",
+    "answer": "Separate keys for separate purposes",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Key separation limits exposure when a particular cryptographic key is compromised."
   },
   {
-    "question": "What is the function of a hardware security module (HSM)?",
+    "question": "An employee installs a seemingly legitimate utility that secretly creates remote access. Which classification best fits its disguise?",
     "options": [
-      "To securely store cryptographic keys",
-      "To block malware",
-      "To monitor network traffic",
-      "To encrypt web communications"
+      "Trojan",
+      "Worm",
+      "Root certificate",
+      "File integrity monitor"
     ],
-    "answer": "To securely store cryptographic keys",
+    "answer": "Trojan",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A Trojan masquerades as legitimate software; its payload may perform many malicious actions."
   },
   {
-    "question": "What is the purpose of role-based access control (RBAC)?",
+    "question": "An approved penetration test confirms a weakness can be exploited. What should the report include?",
     "options": [
-      "To grant permissions based on roles",
-      "To encrypt sensitive data",
-      "To detect malware on endpoints",
-      "To block network intrusions"
+      "Evidence, impact and remediation guidance",
+      "Only the name of the testing tool",
+      "Unverified claims of every possible impact",
+      "Only the number of scanned ports"
     ],
-    "answer": "To grant permissions based on roles",
+    "answer": "Evidence, impact and remediation guidance",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Useful reports connect verified findings to business risk and practical remediation."
   },
   {
-    "question": "What is encryption in transit?",
+    "question": "An email display name matches a manager but its actual address differs. Which technique explains the false identity?",
     "options": [
-      "Encrypting data while it is being transmitted over a network",
-      "Encrypting data stored on a hard drive",
-      "Encrypting data backed up to the cloud",
-      "Encrypting data stored in a database"
+      "Spoofing",
+      "Hashing",
+      "Tokenization",
+      "Load balancing"
     ],
-    "answer": "Encrypting data while it is being transmitted over a network",
+    "answer": "Spoofing",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Spoofing presents a false identity or source. Display names alone are not trustworthy."
   },
   {
-    "question": "What is the primary function of an incident response plan?",
+    "question": "A suspicious file must be examined without exposing a production workstation. Which environment is suitable?",
     "options": [
-      "To define procedures for handling security incidents",
-      "To block malicious traffic",
-      "To encrypt sensitive data",
-      "To scan for vulnerabilities"
+      "An approved isolated analysis sandbox",
+      "A shared production file server",
+      "An unrestricted administrator desktop",
+      "A normal employee mailbox"
     ],
-    "answer": "To define procedures for handling security incidents",
+    "answer": "An approved isolated analysis sandbox",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A sandbox limits interactions with production resources; isolation must be properly configured."
   },
   {
-    "question": "What is the purpose of an SSL/TLS handshake?",
+    "question": "An attacker tailors an email using a named employee's current project. Which detail distinguishes this from bulk phishing?",
     "options": [
-      "To establish a secure connection between a client and a server",
-      "To monitor email traffic for phishing",
-      "To encrypt stored data",
-      "To block malicious websites"
+      "Target-specific context",
+      "Use of an email attachment",
+      "Presence of a hyperlink",
+      "An urgent subject line"
     ],
-    "answer": "To establish a secure connection between a client and a server",
+    "answer": "Target-specific context",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Spear phishing is tailored to a target; links, attachments and urgency also occur in untargeted attacks."
   },
   {
-    "question": "What is the main goal of a distributed denial-of-service (DDoS) attack?",
+    "question": "A network IPS blocks a legitimate business request because it matches an attack signature. What happened?",
     "options": [
-      "To overwhelm a system to make it unavailable",
-      "To steal sensitive data",
-      "To encrypt server communications",
-      "To monitor user activity"
+      "A false positive",
+      "A false negative",
+      "A true negative",
+      "An availability baseline"
     ],
-    "answer": "To overwhelm a system to make it unavailable",
+    "answer": "A false positive",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-
-  {
-    "question": "What is an exploit kit?",
-    "options": [
-      "A tool used by attackers to deliver and execute malware",
-      "A framework for managing encryption keys",
-      "A method for backing up sensitive data",
-      "A software used to monitor employee activity"
-    ],
-    "answer": "A tool used by attackers to deliver and execute malware",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A false positive flags benign activity; an inline IPS can disrupt legitimate traffic when its rules misclassify it."
   },
   {
-    "question": "What is the purpose of a red team in cybersecurity?",
+    "question": "A TLS certificate has the correct name but is signed by an untrusted authority. What must the client validate?",
     "options": [
-      "To simulate real-world attacks and test an organization’s defenses",
-      "To create secure backups for critical data",
-      "To design encryption protocols for sensitive communications",
-      "To monitor real-time network activity"
+      "The certificate trust chain",
+      "The server's disk encryption",
+      "The user's assigned role",
+      "The application's backup schedule"
     ],
-    "answer": "To simulate real-world attacks and test an organization’s defenses",
+    "answer": "The certificate trust chain",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Identity verification requires a trusted certificate chain as well as name and validity checks."
   },
   {
-    "question": "What is the difference between stateful and stateless firewalls?",
+    "question": "A single client repeatedly submits resource-intensive requests until a service becomes unusable. Which category best describes the effect?",
     "options": [
-      "Stateful firewalls track the state of network connections; stateless firewalls filter traffic based on predefined rules",
-      "Stateless firewalls are faster than stateful firewalls",
-      "Stateful firewalls are used for encryption, while stateless firewalls are not",
-      "Stateless firewalls require more resources than stateful firewalls"
+      "Denial of service",
+      "Credential stuffing",
+      "Data exfiltration",
+      "Privilege escalation"
     ],
-    "answer": "Stateful firewalls track the state of network connections; stateless firewalls filter traffic based on predefined rules",
+    "answer": "Denial of service",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Denial of service can result from resource exhaustion without requiring distributed sources."
   },
   {
-    "question": "What is fileless malware?",
+    "question": "A suspicious process launches on an endpoint. Which evidence is most useful for investigating its origin?",
     "options": [
-      "Malware that operates without installing files on the target system",
-      "A virus designed to delete user files",
-      "A ransomware variant that encrypts files without a key",
-      "A tool for securely wiping sensitive data"
+      "Process ancestry and execution telemetry",
+      "The monitor's hardware inventory",
+      "The user's preferred browser theme",
+      "The DHCP lease duration alone"
     ],
-    "answer": "Malware that operates without installing files on the target system",
+    "answer": "Process ancestry and execution telemetry",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Process trees and execution telemetry help reconstruct how a suspicious process was started."
   },
   {
-    "question": "What is the principle of least privilege (PoLP)?",
+    "question": "A browser extension secretly records browsing and sends it elsewhere. Which risk is most directly demonstrated?",
     "options": [
-      "A security concept that restricts user access to only what is necessary",
-      "A method for encrypting sensitive files",
-      "A technique to detect phishing attacks",
-      "A protocol for securely transmitting data"
+      "Unauthorized collection of user activity",
+      "Exhaustion of server bandwidth",
+      "Loss of cryptographic key availability",
+      "Failure of routing redundancy"
     ],
-    "answer": "A security concept that restricts user access to only what is necessary",
+    "answer": "Unauthorized collection of user activity",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Spyware collects information without appropriate authorization; browser extensions can be a delivery mechanism."
   },
   {
-    "question": "What is the function of a bastion host?",
+    "question": "A SaaS provider stores different customers' records in shared infrastructure. What security property is essential?",
     "options": [
-      "A hardened server designed to withstand attacks and provide secure access to a network",
-      "A backup device for critical systems",
-      "A proxy server for encrypting communications",
-      "A firewall rule for filtering unauthorized traffic"
+      "Enforced tenant isolation",
+      "A single shared customer credential",
+      "Identical access rights for every tenant",
+      "Unrestricted cross-tenant queries"
     ],
-    "answer": "A hardened server designed to withstand attacks and provide secure access to a network",
+    "answer": "Enforced tenant isolation",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Multi-tenant systems need logical or physical separation that prevents unauthorized access between tenants."
   },
   {
-    "question": "What is the role of a threat hunting team?",
+    "question": "An attacker bypasses email filtering but a restricted endpoint prevents execution. Which security strategy is illustrated?",
     "options": [
-      "To proactively search for hidden threats within an organization’s systems",
-      "To monitor network performance and uptime",
-      "To develop secure software applications",
-      "To manage encryption keys for sensitive data"
+      "Defence in depth",
+      "Risk transfer",
+      "Implicit trust",
+      "Single sign-on"
     ],
-    "answer": "To proactively search for hidden threats within an organization’s systems",
+    "answer": "Defence in depth",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Independent safeguards reduce the effect of failure in an individual control."
   },
   {
-    "question": "What is DNS tunneling?",
+    "question": "A public web application uses a CDN. Which configuration reduces direct exposure of its origin server?",
     "options": [
-      "A method attackers use to exfiltrate data or communicate covertly over DNS protocol",
-      "A process for encrypting domain name resolutions",
-      "A tool for optimizing DNS query performance",
-      "A firewall feature for blocking DNS requests"
+      "Permit origin traffic only from approved CDN paths",
+      "Allow direct access from every internet host",
+      "Publish the origin administrator port",
+      "Disable certificate checks at the origin"
     ],
-    "answer": "A method attackers use to exfiltrate data or communicate covertly over DNS protocol",
+    "answer": "Permit origin traffic only from approved CDN paths",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Restricting origin access can prevent bypass of the CDN's edge protections; exact implementation depends on the provider."
   },
   {
-    "question": "What is the purpose of a zero trust architecture?",
+    "question": "An approved application is allowed but a renamed unauthorized executable is blocked. Which policy is stronger than filename-only approval?",
     "options": [
-      "To enforce strict identity verification for every user and device accessing resources",
-      "To eliminate the need for encryption in internal networks",
-      "To optimize the speed of file transfers across the network",
-      "To replace firewalls in network security"
+      "Publisher or signed-code allowlisting",
+      "Folder name filtering alone",
+      "File extension filtering alone",
+      "Unrestricted user installation"
     ],
-    "answer": "To enforce strict identity verification for every user and device accessing resources",
+    "answer": "Publisher or signed-code allowlisting",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Trusting approved signatures or publishers is generally more robust than relying on mutable filenames alone."
   },
   {
-    "question": "What is the purpose of a honeynet?",
+    "question": "Two vulnerabilities have equal severity scores, but one is actively exploited on an exposed server. Which should normally be prioritized?",
     "options": [
-      "A network of decoy systems designed to attract and analyze attackers",
-      "A tool for encrypting sensitive files",
-      "A protocol for monitoring email traffic",
-      "A method for optimizing database queries"
+      "The exploited, exposed vulnerability",
+      "The oldest ticket regardless of exposure",
+      "The one with the shorter patch filename",
+      "Both must wait for the same schedule"
     ],
-    "answer": "A network of decoy systems designed to attract and analyze attackers",
+    "answer": "The exploited, exposed vulnerability",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
-  },
-
-  {
-    "question": "What is the main purpose of a firewall in network security?",
-    "options": [
-      "To block unauthorized access while permitting legitimate communication",
-      "To encrypt all transmitted data",
-      "To store sensitive data securely",
-      "To enhance internet speed"
-    ],
-    "answer": "To block unauthorized access while permitting legitimate communication",
-    "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Patch prioritization considers exploit activity, exposure, impact and available mitigations, not severity alone."
   },
   {
-    "question": "What is the role of an antivirus software?",
+    "question": "An application must sign transactions without exposing its private key to application memory. Which component can help?",
     "options": [
-      "To detect and remove malicious software",
-      "To encrypt sensitive files",
-      "To monitor user activity",
-      "To optimize network bandwidth"
+      "Hardware security module",
+      "Network load balancer",
+      "DNS resolver",
+      "Packet capture appliance"
     ],
-    "answer": "To detect and remove malicious software",
+    "answer": "Hardware security module",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An HSM protects keys and performs cryptographic operations within a controlled boundary."
   },
   {
-    "question": "Which protocol secures communication over a computer network?",
+    "question": "A user transfers from finance to HR. What RBAC action avoids privilege accumulation?",
     "options": [
-      "HTTPS",
-      "FTP",
-      "HTTP",
-      "Telnet"
+      "Remove obsolete roles and assign approved new roles",
+      "Add HR roles and retain all finance roles",
+      "Copy the access of every HR employee",
+      "Create a second account with both roles"
     ],
-    "answer": "HTTPS",
+    "answer": "Remove obsolete roles and assign approved new roles",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Role changes need review and removal of access that is no longer justified."
   },
   {
-    "question": "What is the purpose of a security audit?",
+    "question": "A database connection uses TLS but its stored backup is unencrypted. Which exposure remains?",
     "options": [
-      "To evaluate the effectiveness of security measures",
-      "To scan for malware",
-      "To monitor network traffic",
-      "To encrypt user data"
+      "Offline access to stolen backup data",
+      "Passive reading of properly encrypted live traffic",
+      "Unauthorized changes to DNS responses",
+      "Loss of the remote server's IP address"
     ],
-    "answer": "To evaluate the effectiveness of security measures",
+    "answer": "Offline access to stolen backup data",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "TLS protects transport, not stored files or backups; at-rest protection is separate."
   },
   {
-    "question": "What type of malware locks users out of their systems until a ransom is paid?",
+    "question": "A security alert arrives outside normal hours. Which incident-plan detail determines who responds?",
     "options": [
-      "Ransomware",
-      "Adware",
-      "Spyware",
-      "Trojan"
+      "Escalation roles and on-call contacts",
+      "A list of office furniture",
+      "The annual software budget",
+      "A list of historical password lengths"
     ],
-    "answer": "Ransomware",
+    "answer": "Escalation roles and on-call contacts",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An incident response plan should define responsibilities, communication and escalation routes."
   },
   {
-    "question": "What is the function of a VPN?",
+    "question": "A client and server establish TLS using an authenticated key exchange. What is negotiated during the handshake?",
     "options": [
-      "To provide a secure connection to another network over the internet",
-      "To block phishing attacks",
-      "To monitor user activity",
-      "To encrypt file storage"
+      "Cryptographic parameters and shared traffic secrets",
+      "The user's file access permissions",
+      "The endpoint's backup retention schedule",
+      "The DNS zone's record lifetime"
     ],
-    "answer": "To provide a secure connection to another network over the internet",
+    "answer": "Cryptographic parameters and shared traffic secrets",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "The TLS handshake authenticates peers as configured and establishes parameters and secrets for protected traffic."
   },
   {
-    "question": "What is a phishing attack?",
+    "question": "A legitimate traffic surge and an attack both raise request volume. Which evidence best helps distinguish them?",
     "options": [
-      "An attempt to trick individuals into revealing sensitive information",
-      "A type of malware that replicates itself",
-      "An encrypted message sent to users",
-      "A firewall configuration technique"
+      "Request patterns, sources and application behaviour",
+      "The time of day alone",
+      "The size of the server's storage",
+      "The length of administrator passwords"
     ],
-    "answer": "An attempt to trick individuals into revealing sensitive information",
+    "answer": "Request patterns, sources and application behaviour",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Traffic and application evidence provide context for distinguishing demand from abusive activity."
   },
   {
-    "question": "What is a zero-day vulnerability?",
+    "question": "A web threat uses a malicious page to exploit an outdated browser and deliver malware. Which prevention addresses the browser weakness directly?",
     "options": [
-      "A software flaw that is unknown to the vendor",
-      "A type of phishing attack",
-      "A method of encrypting data",
-      "A firewall setting"
+      "Apply supported browser security patches",
+      "Change the user's email signature",
+      "Increase backup retention",
+      "Rename the browser shortcut"
     ],
-    "answer": "A software flaw that is unknown to the vendor",
+    "answer": "Apply supported browser security patches",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Browser patching removes known exploitable flaws; filtering and endpoint controls provide additional defence."
   },
   {
-    "question": "What does encryption ensure?",
+    "question": "A red team tests whether defenders can detect a simulated adversary. What distinguishes this from a basic vulnerability scan?",
     "options": [
-      "Data confidentiality",
-      "Data availability",
-      "Data redundancy",
-      "Data classification"
+      "Objective-driven adversary simulation",
+      "An inventory of software versions alone",
+      "A purely automated list of open ports",
+      "A review of password expiration dates only"
     ],
-    "answer": "Data confidentiality",
+    "answer": "Objective-driven adversary simulation",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Red teaming tests defensive capabilities against scoped simulated adversary objectives."
   },
   {
-    "question": "What is the purpose of network segmentation?",
+    "question": "A firewall permits replies to established outbound connections without a broad inbound allow rule. Which capability enables this?",
     "options": [
-      "To isolate and secure parts of a network",
-      "To encrypt network traffic",
-      "To monitor bandwidth usage",
-      "To block unauthorized users"
+      "Connection state tracking",
+      "Static DNS caching",
+      "File signature scanning",
+      "Static MAC assignment"
     ],
-    "answer": "To isolate and secure parts of a network",
+    "answer": "Connection state tracking",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A stateful firewall tracks connection context and can permit corresponding return traffic."
   },
   {
-    "question": "What is social engineering in cybersecurity?",
+    "question": "An endpoint alert shows suspicious scripts running in memory with no newly installed executable. Which technique is indicated?",
     "options": [
-      "Manipulating individuals to disclose confidential information",
-      "Encrypting data to secure communication",
-      "Monitoring user behavior to detect threats",
-      "Blocking malicious traffic"
+      "Fileless execution",
+      "Full-disk encryption",
+      "Offline backup restoration",
+      "Certificate renewal"
     ],
-    "answer": "Manipulating individuals to disclose confidential information",
+    "answer": "Fileless execution",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Fileless techniques may use memory and legitimate scripting tools; associated artefacts can still exist."
   },
   {
-    "question": "What is the purpose of data masking?",
+    "question": "A service account can read records but also has unnecessary delete permissions. What change best reduces risk?",
     "options": [
-      "To hide sensitive data by altering its original value",
-      "To encrypt data for secure transmission",
-      "To back up critical files",
-      "To create network firewalls"
+      "Remove the delete permission",
+      "Rotate the account name",
+      "Increase its session timeout",
+      "Grant it a second administrator role"
     ],
-    "answer": "To hide sensitive data by altering its original value",
+    "answer": "Remove the delete permission",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Least privilege restricts an identity to the permissions necessary for its authorized function."
   },
   {
-    "question": "Which of the following is an example of biometric authentication?",
+    "question": "Administrators reach private servers through one hardened, monitored jump system. Which architecture is this?",
     "options": [
-      "Fingerprint scan",
-      "Password entry",
-      "Security token",
-      "CAPTCHA"
+      "Bastion host access",
+      "Direct public administration",
+      "Peer-to-peer file sharing",
+      "Transparent DNS forwarding"
     ],
-    "answer": "Fingerprint scan",
+    "answer": "Bastion host access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A bastion host provides a controlled administrative entry point to otherwise restricted resources."
   },
   {
-    "question": "What is a brute force attack?",
+    "question": "No automated alert has fired, but an analyst searches telemetry for behaviour associated with a suspected compromise. What activity is this?",
     "options": [
-      "Trying all possible combinations of passwords",
-      "Injecting malicious scripts into websites",
-      "Intercepting communications between parties",
-      "Encrypting files without user consent"
+      "Threat hunting",
+      "Routine backup verification",
+      "Certificate enrollment",
+      "Availability load testing"
     ],
-    "answer": "Trying all possible combinations of passwords",
+    "answer": "Threat hunting",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Threat hunting proactively investigates hypotheses that may not have generated alerts."
   },
   {
-    "question": "What is a digital certificate used for?",
+    "question": "An analyst observes unusually frequent DNS queries with long, high-entropy labels. What should be investigated?",
     "options": [
-      "To verify the identity of an entity",
-      "To encrypt stored files",
-      "To block malware",
-      "To monitor network traffic"
+      "Possible DNS tunnelling",
+      "Normal DHCP address renewal",
+      "An expired TLS certificate alone",
+      "A failed local disk mirror"
     ],
-    "answer": "To verify the identity of an entity",
+    "answer": "Possible DNS tunnelling",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unusual DNS patterns can indicate covert communication, but require investigation and context."
   },
   {
-    "question": "What is the principle of separation of duties?",
+    "question": "A managed laptop passes identity verification but its security compliance status fails. Under zero trust, what should access policy do?",
     "options": [
-      "Distributing tasks among multiple individuals to reduce risk",
-      "Encrypting sensitive information",
-      "Limiting user access to critical systems",
-      "Monitoring network activity in real-time"
+      "Evaluate device risk and enforce access policy",
+      "Trust it because it is inside the office",
+      "Grant permanent access after the first login",
+      "Ignore device status if DNS works"
     ],
-    "answer": "Distributing tasks among multiple individuals to reduce risk",
+    "answer": "Evaluate device risk and enforce access policy",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Zero trust evaluates relevant identity, device and contextual signals rather than granting implicit location-based trust."
   },
   {
-    "question": "What does a vulnerability scanner do?",
+    "question": "A decoy network records suspicious interactions. What must be enforced to protect real systems?",
     "options": [
-      "Identifies weaknesses in a system or network",
-      "Encrypts data in real-time",
-      "Monitors user activity",
-      "Prevents phishing attacks"
+      "Isolation and restricted outbound connectivity",
+      "Shared administrator credentials with production",
+      "Full access to business databases",
+      "Unmonitored routing into production"
     ],
-    "answer": "Identifies weaknesses in a system or network",
+    "answer": "Isolation and restricted outbound connectivity",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A honeynet should be isolated, monitored and controlled so compromised decoys cannot endanger production."
   },
   {
-    "question": "What is a rootkit?",
+    "question": "A firewall rule allows any source to reach a sensitive database port. Which revision best reduces exposure?",
     "options": [
-      "Malicious software that hides its presence",
-      "A secure encryption key",
-      "An unauthorized network connection",
-      "A firewall configuration"
+      "Limit sources to authorized application systems",
+      "Allow every source but rename the rule",
+      "Permit all ports from the same sources",
+      "Disable logging for the database traffic"
     ],
-    "answer": "Malicious software that hides its presence",
+    "answer": "Limit sources to authorized application systems",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Restricting source and destination flows to approved requirements reduces unnecessary exposure."
   },
   {
-    "question": "What is the purpose of a proxy server?",
+    "question": "An antivirus product reports no malware after an employee reports suspicious execution. What is a justified conclusion?",
     "options": [
-      "To act as an intermediary between a user and the internet",
-      "To block all malicious traffic",
-      "To encrypt stored passwords",
-      "To monitor network bandwidth"
+      "Further investigation may still be required",
+      "The device is conclusively uncompromised",
+      "The employee must have fabricated the issue",
+      "All persistence mechanisms have been removed"
     ],
-    "answer": "To act as an intermediary between a user and the internet",
+    "answer": "Further investigation may still be required",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A clean scan is useful evidence but cannot exclude every compromise or attack technique."
   },
   {
-    "question": "What is the difference between authentication and authorization?",
+    "question": "A service requires secure web traffic. Which additional check is necessary beyond selecting HTTPS?",
     "options": [
-      "Authentication verifies identity; authorization grants access permissions",
-      "Authorization verifies identity; authentication grants access permissions",
-      "Authentication blocks unauthorized access; authorization encrypts data",
-      "Authorization creates firewalls; authentication monitors traffic"
+      "Validate the server certificate and hostname",
+      "Disable all local application logging",
+      "Use the same password for every service",
+      "Require a fixed client MAC address"
     ],
-    "answer": "Authentication verifies identity; authorization grants access permissions",
+    "answer": "Validate the server certificate and hostname",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "HTTPS is secure only when TLS and identity validation are configured correctly."
   },
   {
-    "question": "What is the purpose of a hash function?",
+    "question": "An audit finds that access review evidence is missing although managers claim reviews occurred. What should the auditor conclude?",
     "options": [
-      "To produce a fixed-size string from data",
-      "To encrypt sensitive files",
-      "To monitor network activity",
-      "To create user passwords"
+      "The control's operation is not adequately evidenced",
+      "The control definitely failed in every instance",
+      "The claim alone proves effectiveness",
+      "The evidence is irrelevant to the audit"
     ],
-    "answer": "To produce a fixed-size string from data",
+    "answer": "The control's operation is not adequately evidenced",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An audit evaluates documented evidence against criteria; missing evidence limits assurance."
+  },
+  {
+    "question": "A ransomware incident affects both production files and online backups. Which design reduces recurrence?",
+    "options": [
+      "Protected backups with independent credentials",
+      "More backups writable by the same account",
+      "Shorter retention for every backup",
+      "A single shared backup administrator password"
+    ],
+    "answer": "Protected backups with independent credentials",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Independent access boundaries and immutable or offline copies help protect recovery assets."
+  },
+  {
+    "question": "A VPN grants remote users access to every internal subnet. Which improvement limits lateral movement?",
+    "options": [
+      "Restrict access to required destinations",
+      "Extend the tunnel to additional networks",
+      "Disable authentication after connecting",
+      "Use one shared VPN identity"
+    ],
+    "answer": "Restrict access to required destinations",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "VPN connectivity should be constrained by authorization and network policy."
+  },
+  {
+    "question": "A suspected phishing message has been reported. Which evidence most helps determine who else received it?",
+    "options": [
+      "Mail gateway delivery logs",
+      "Endpoint display settings",
+      "Local DHCP reservations",
+      "A list of approved printer models"
+    ],
+    "answer": "Mail gateway delivery logs",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Mail flow logs can identify recipients and delivery outcomes for a suspicious message."
+  },
+  {
+    "question": "A vendor has not yet released a fix for a newly discovered flaw. Which interim action is appropriate?",
+    "options": [
+      "Reduce exposure and monitor for exploitation",
+      "Assume the vulnerability is harmless",
+      "Disable all security monitoring",
+      "Wait without evaluating business impact"
+    ],
+    "answer": "Reduce exposure and monitor for exploitation",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Compensating controls and monitoring can reduce risk while a patch is unavailable."
+  },
+  {
+    "question": "A system requires both secrecy and protection against ciphertext modification. Which mechanism provides both when correctly used?",
+    "options": [
+      "Authenticated encryption",
+      "Plain encoding",
+      "Unkeyed compression",
+      "Ordinary checksum only"
+    ],
+    "answer": "Authenticated encryption",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Authenticated encryption protects confidentiality and detects unauthorized modification when used correctly."
+  },
+  {
+    "question": "A compromised workstation attempts to contact an unrelated server segment. Which design most directly restricts this movement?",
+    "options": [
+      "Enforced inter-segment access rules",
+      "A larger flat network",
+      "A common local administrator account",
+      "A longer DNS cache duration"
+    ],
+    "answer": "Enforced inter-segment access rules",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Segmentation with enforced traffic policy reduces unauthorized east-west connectivity."
+  },
+  {
+    "question": "A caller claims an emergency requires bypassing an approval. Which manipulation technique is most evident?",
+    "options": [
+      "Urgency pressure",
+      "Cryptographic replay",
+      "Network scanning",
+      "File substitution"
+    ],
+    "answer": "Urgency pressure",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Urgency is used in social engineering to discourage deliberate verification and normal approval processes."
+  },
+  {
+    "question": "Developers need realistic test records but not actual customer identifiers. Which practice addresses this?",
+    "options": [
+      "Use appropriately masked or synthetic records",
+      "Copy all production records without restrictions",
+      "Retain identifiers and hide column labels",
+      "Use a shared password for the test database"
+    ],
+    "answer": "Use appropriately masked or synthetic records",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Masking or synthetic data can reduce exposure while retaining useful test characteristics."
+  },
+  {
+    "question": "A biometric system's false rejection rate rises. What does that mean?",
+    "options": [
+      "More legitimate users are denied",
+      "More impostors are necessarily accepted",
+      "Every enrolled template has been deleted",
+      "The system has stopped recording access"
+    ],
+    "answer": "More legitimate users are denied",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "False rejection measures legitimate attempts incorrectly rejected; false acceptance is a separate metric."
+  },
+  {
+    "question": "A password database is stolen. Which stored representation makes offline guessing more expensive?",
+    "options": [
+      "Salted adaptive password hashes",
+      "Plain SHA-256 without salts",
+      "Reversible Base64 text",
+      "An unencrypted password list"
+    ],
+    "answer": "Salted adaptive password hashes",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "A suitable password hashing function with unique salts and work factors increases the cost of offline guessing."
+  },
+  {
+    "question": "A certificate is valid for api.example.com but a client requests admin.example.com. What should occur?",
+    "options": [
+      "Hostname validation should fail",
+      "The certificate is valid for every subdomain",
+      "The client's password is automatically reset",
+      "The DNS cache must be cleared"
+    ],
+    "answer": "Hostname validation should fail",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "A certificate must cover the requested identity; a different hostname is not automatically included."
+  },
+  {
+    "question": "A developer can both create and approve their own production deployment. Which control addresses the conflict?",
+    "options": [
+      "Independent deployment approval",
+      "A shorter password expiration period",
+      "A larger deployment server",
+      "A longer audit log filename"
+    ],
+    "answer": "Independent deployment approval",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Separation of duties prevents a single person from controlling every step of a sensitive operation."
+  },
+  {
+    "question": "A scanner identifies an affected software version, but the vendor backported a security fix. What is the best next step?",
+    "options": [
+      "Verify patch status against vendor evidence",
+      "Declare an active breach immediately",
+      "Delete the scanner finding without review",
+      "Reinstall all systems with the same version"
+    ],
+    "answer": "Verify patch status against vendor evidence",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Version-based detections can be false positives when fixes are backported; validate against reliable evidence."
+  },
+  {
+    "question": "A compromised host hides processes from ordinary operating system tools. Which concern fits?",
+    "options": [
+      "A rootkit or privileged concealment",
+      "A normal DNS cache",
+      "A failed backup rotation",
+      "A harmless file extension mismatch"
+    ],
+    "answer": "A rootkit or privileged concealment",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Rootkits can conceal activity by manipulating trusted system components; specialist investigation may be required."
+  },
+  {
+    "question": "A forward proxy requires authentication and logs web requests. Which control objective does this support?",
+    "options": [
+      "Enforcing and auditing outbound web policy",
+      "Assigning new IP addresses to endpoints",
+      "Providing automatic database recovery",
+      "Replacing every endpoint security control"
+    ],
+    "answer": "Enforcing and auditing outbound web policy",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "A forward proxy mediates client requests and can enforce access policy and record relevant activity."
+  },
+  {
+    "question": "An employee successfully signs in but is denied permission to export records. Which stage denied the action?",
+    "options": [
+      "Authorization",
+      "Identification",
+      "Authentication",
+      "Key generation"
+    ],
+    "answer": "Authorization",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "Authentication establishes identity; authorization evaluates the requested action against permissions."
+  },
+  {
+    "question": "Two different files produce the same hash digest. What is this called?",
+    "options": [
+      "A hash collision",
+      "A key rotation",
+      "A replayed session",
+      "A certificate mismatch"
+    ],
+    "answer": "A hash collision",
+    "difficulty": "Medium",
+    "category": "Cybersecurity",
+    "explanation": "A collision occurs when distinct inputs map to the same digest; resistance to finding collisions matters for security."
   }
 ]

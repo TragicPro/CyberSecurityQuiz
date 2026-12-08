@@ -1,111 +1,120 @@
 [
   {
-    "question": "Which process in IAM is responsible for tracking user activity to ensure accountability?",
+    "question": "A privileged session records which administrative commands were executed. Which purpose does this support?",
     "options": [
-      "Authentication",
-      "Authorization",
-      "Accounting",
-      "Identification"
+      "Accountability",
+      "Confidentiality of every command",
+      "Automatic privilege removal",
+      "Network load balancing"
     ],
-    "answer": "Accounting",
+    "answer": "Accountability",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Activity records support attribution, oversight and auditing; they must be protected and retained appropriately."
   },
   {
-    "question": "Which type of firewall examines the state and context of network connections?",
+    "question": "A firewall receives a packet claiming to belong to an established TCP connection that it never observed. Which check can reject it?",
     "options": [
-      "Packet-filtering firewall",
-      "Stateful firewall",
-      "Proxy firewall",
-      "Application-layer firewall"
+      "Connection-state validation",
+      "DNS record expiration",
+      "Password complexity enforcement",
+      "File backup validation"
     ],
-    "answer": "Stateful firewall",
+    "answer": "Connection-state validation",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Stateful filtering can track connection state and reject traffic inconsistent with known sessions."
   },
   {
-    "question": "What is the role of a demilitarized zone (DMZ) in network security?",
+    "question": "A public web server must reach one internal database on a specific port. Which DMZ rule is most appropriate?",
     "options": [
-      "To isolate critical internal systems",
-      "To connect internal and external networks securely",
-      "To encrypt all network traffic",
-      "To host endpoint devices"
+      "Permit only the required web-to-database flow",
+      "Allow all DMZ systems unrestricted internal access",
+      "Place the database directly on the public internet",
+      "Disable internal network filtering"
     ],
-    "answer": "To connect internal and external networks securely",
+    "answer": "Permit only the required web-to-database flow",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DMZ designs isolate exposed services and permit only explicitly required internal flows."
   },
   {
-    "question": "In cloud security, who is responsible for configuring firewall rules for a virtual machine?",
+    "question": "In a typical IaaS deployment, who configures the customer's virtual machine guest firewall?",
     "options": [
-      "Cloud provider",
-      "Customer",
-      "Third-party auditor",
-      "System integrator"
+      "The customer or its designated administrator",
+      "The cloud provider in every case",
+      "The internet service provider",
+      "The hardware manufacturer"
     ],
-    "answer": "Customer",
+    "answer": "The customer or its designated administrator",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Under typical shared responsibility, the customer manages guest configuration; provider-specific responsibilities should be verified."
   },
   {
-    "question": "Which of the following is an example of a technical security control?",
+    "question": "An organization needs a technical control preventing access to unapproved destinations. Which is most directly applicable?",
     "options": [
-      "Security policy",
-      "Access control list",
-      "Employee training",
-      "Incident response plan"
+      "An enforced network access rule",
+      "A written acceptable use statement",
+      "A security training presentation",
+      "A physical visitor log"
     ],
-    "answer": "Access control list",
+    "answer": "An enforced network access rule",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Network access rules technically enforce restrictions; policies and training are administrative controls."
   },
   {
-    "question": "What does a warm site provide in terms of business continuity?",
+    "question": "A warm site lacks current application data. What must be validated to meet the RPO?",
     "options": [
-      "A fully operational backup site",
-      "A partially equipped backup site",
-      "A simple data backup solution",
-      "A cloud-based backup service"
+      "Availability of sufficiently recent recoverable data",
+      "The age of its office furniture",
+      "The length of its public hostname",
+      "The number of parking spaces"
     ],
-    "answer": "A partially equipped backup site",
+    "answer": "Availability of sufficiently recent recoverable data",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "RPO is about the acceptable data loss window; the warm site's data recovery process must meet it."
   },
   {
-    "question": "What is a common feature of Role-Based Access Control (RBAC)?",
+    "question": "A person belongs to two RBAC roles with overlapping permissions. What should an access review check?",
     "options": [
-      "Permissions are assigned to roles",
-      "Permissions are assigned to individual users",
-      "Access is granted based on location",
-      "Access is granted by seniority"
+      "The resulting effective permissions",
+      "Only the most recently assigned role name",
+      "Only the user's department label",
+      "Only the password's length"
     ],
-    "answer": "Permissions are assigned to roles",
+    "answer": "The resulting effective permissions",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Effective access can be the combination of roles; reviews should consider cumulative permissions and conflicts."
   },
   {
-    "question": "Which cryptographic concept ensures data has not been altered during transmission?",
+    "question": "An attacker modifies a message and recalculates its ordinary checksum. What would better protect against intentional tampering?",
     "options": [
-      "Confidentiality",
-      "Integrity",
-      "Availability",
-      "Non-repudiation"
+      "A keyed MAC or verified digital signature",
+      "A second ordinary checksum with no trusted reference",
+      "A longer filename for the message",
+      "A different compression algorithm"
     ],
-    "answer": "Integrity",
+    "answer": "A keyed MAC or verified digital signature",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A keyed MAC or signature provides authenticated integrity; an attacker can usually recompute unkeyed checksums."
   },
   {
-    "question": "Which type of threat actor is most likely to exploit a vulnerability for financial gain?",
+    "question": "A criminal group threatens to disclose confidential records unless paid. Which motivation is most directly evident?",
     "options": [
-      "Hacktivist",
-      "Script kiddie",
-      "Insider",
-      "Cybercriminal"
+      "Financial extortion",
+      "Routine competitive benchmarking",
+      "Accidental configuration error",
+      "Authorized security testing"
     ],
-    "answer": "Cybercriminal",
+    "answer": "Financial extortion",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An explicit payment demand indicates financial extortion, though actors can have multiple motivations."
   },
   {
     "question": "A payroll service must communicate with its database, but other application servers must not. Which control best enforces this requirement?",
@@ -121,111 +130,120 @@
     "explanation": "Least-privilege network rules permit only required source, destination and service combinations."
   },
   {
-    "question": "Which term describes a cloud computing model where services are offered over the internet without user control of the underlying infrastructure?",
+    "question": "A company uses a hosted email service managed by the provider. Which responsibility normally remains with the customer?",
     "options": [
-      "IaaS",
-      "PaaS",
-      "SaaS",
-      "NaaS"
+      "Configure user access and data handling policies",
+      "Replace the provider's physical server disks",
+      "Patch the provider's underlying hypervisor",
+      "Maintain the provider's data centre power systems"
     ],
-    "answer": "SaaS",
+    "answer": "Configure user access and data handling policies",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SaaS shifts infrastructure and application operation to the provider, but customers retain important identity and data governance responsibilities."
   },
   {
-    "question": "Which of the following controls helps mitigate the risk of unauthorized access by terminated employees?",
+    "question": "A former employee's account was disabled but an external application token still works. Which offboarding gap remains?",
     "options": [
-      "Encryption",
-      "Offboarding procedures",
-      "Firewalls",
-      "Employee training"
+      "Revocation of independent sessions and tokens",
+      "Removal of the user's desktop wallpaper",
+      "Updating the office seating plan",
+      "Renewing the company's DNS records"
     ],
-    "answer": "Offboarding procedures",
+    "answer": "Revocation of independent sessions and tokens",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Offboarding must cover credentials, active sessions, application access and tokens, not only the primary directory account."
   },
   {
-    "question": "What is the purpose of a honeynet in cybersecurity?",
+    "question": "A honeynet produces an alert from a legitimate authorized scan. What should the team do?",
     "options": [
-      "To encrypt sensitive data",
-      "To isolate critical systems",
-      "To attract and analyze attackers",
-      "To provide backup services"
+      "Validate the source before classifying the alert",
+      "Treat the scanner as a confirmed intruder",
+      "Disable all decoys permanently",
+      "Allow unrestricted access from the honeynet"
     ],
-    "answer": "To attract and analyze attackers",
+    "answer": "Validate the source before classifying the alert",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Decoy interactions are useful signals but still require context; authorized scanning can trigger alerts."
   },
   {
-    "question": "What is the key benefit of implementing least privilege principles?",
+    "question": "An application administrator has broad access to unrelated customer records. Which risk is reduced by narrowing that access?",
     "options": [
-      "Minimized risk of data breaches",
-      "Easier user management",
-      "Enhanced availability of resources",
-      "Reduced system costs"
+      "The potential blast radius of account compromise",
+      "Every possible hardware failure",
+      "All network latency variation",
+      "The possibility of certificate expiry"
     ],
-    "answer": "Minimized risk of data breaches",
+    "answer": "The potential blast radius of account compromise",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Least privilege reduces the resources and actions available through a compromised or misused identity."
   },
   {
-    "question": "Which type of encryption uses a pair of keys, one public and one private?",
+    "question": "A company distributes a public verification key while retaining the corresponding private key. Which operation can any trusted recipient perform?",
     "options": [
-      "Symmetric encryption",
-      "Asymmetric encryption",
-      "Hashing",
-      "Block cipher"
+      "Verify signatures made with the private key",
+      "Generate signatures as the private-key holder",
+      "Decrypt every message encrypted to the private key holder",
+      "Recover the private key from the public key directly"
     ],
-    "answer": "Asymmetric encryption",
+    "answer": "Verify signatures made with the private key",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Public-key signature verification uses the public key; private signing and decryption require protected private key material."
   },
   {
-    "question": "In cloud security, what is the purpose of a CASB (Cloud Access Security Broker)?",
+    "question": "A business wants visibility and policy enforcement for sanctioned and unsanctioned cloud applications. Which capability is designed for this?",
     "options": [
-      "To provide secure data storage",
-      "To enforce security policies between users and cloud service providers",
-      "To host virtual machines",
-      "To monitor network traffic"
+      "Cloud access security broker",
+      "Local DHCP relay",
+      "Physical access badge reader",
+      "Database replication service"
     ],
-    "answer": "To enforce security policies between users and cloud service providers",
+    "answer": "Cloud access security broker",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "CASBs can provide cloud application discovery, visibility and policy enforcement depending on their deployment."
   },
   {
-    "question": "Which of the following is an example of a preventive control?",
+    "question": "A control blocks a prohibited executable before it runs. How is that action classified by purpose?",
     "options": [
-      "Audit logs",
-      "Antivirus software",
-      "Incident response",
-      "Penetration testing"
+      "Preventive",
+      "Detective only",
+      "Corrective only",
+      "Recovery only"
     ],
-    "answer": "Antivirus software",
+    "answer": "Preventive",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A preventive control attempts to stop an event before it causes the targeted harm; a product may also perform other functions."
   },
   {
-    "question": "What is the role of an intrusion detection system (IDS)?",
+    "question": "An IDS misses an actual malicious connection. Which detection outcome is this?",
     "options": [
-      "To block malicious traffic",
-      "To detect and alert on malicious activity",
-      "To enforce user authentication",
-      "To ensure data integrity"
+      "False negative",
+      "False positive",
+      "True negative",
+      "True positive"
     ],
-    "answer": "To detect and alert on malicious activity",
+    "answer": "False negative",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A false negative occurs when activity that should be detected is not flagged."
   },
   {
-    "question": "Which type of site allows for full recovery of IT operations in the shortest time?",
+    "question": "A recovery facility already has running infrastructure and regularly synchronized data. Which site type is most likely to support the shortest recovery?",
     "options": [
       "Hot site",
-      "Warm site",
       "Cold site",
-      "Backup site"
+      "Unprepared workspace",
+      "Archived backup repository"
     ],
     "answer": "Hot site",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A hot site is maintained in a high state of readiness; actual RTO depends on configuration, data consistency and tested procedures."
   }
 ]
