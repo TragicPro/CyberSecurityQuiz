@@ -381,7 +381,8 @@
     "options": [
       "Confidentiality, Integrity, Availability",
       "Control, Integrity, Adaptability",
-      "Confidentiality, Identification, Accountability"
+      "Confidentiality, Identification, Accountability",
+      "Confidentiality, Inspection, Authentication"
     ],
     "answer": "Confidentiality, Integrity, Availability",
     "difficulty": "Easy",

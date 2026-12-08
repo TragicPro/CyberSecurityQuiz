@@ -1,480 +1,518 @@
 [
-    {
-        "question": "Which of the following attacks exploits the trust relationship between a client and server by intercepting and altering communication between them?",
-        "options": [
-            "Replay attack",
-            "Man-in-the-middle attack",
-            "Session hijacking",
-            "DNS poisoning"
-        ],
-        "answer": "Man-in-the-middle attack",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "What is the primary purpose of implementing perfect forward secrecy in a cryptographic protocol?",
-        "options": [
-            "To ensure symmetric keys are securely generated",
-            "To protect data even if the private key is compromised",
-            "To improve key exchange performance",
-            "To simplify key management"
-        ],
-        "answer": "To protect data even if the private key is compromised",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "Which of the following tools would be most effective for detecting unauthorized access points in a corporate network?",
-        "options": [
-            "Port scanner",
-            "Wireless site survey tool",
-            "Vulnerability scanner",
-            "Protocol analyzer"
-        ],
-        "answer": "Wireless site survey tool",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "What is the main difference between a XSS (cross-site scripting) attack and a CSRF (cross-site request forgery) attack?",
-        "options": [
-            "XSS exploits client-side scripts, while CSRF exploits authenticated sessions",
-            "CSRF targets servers, while XSS targets clients",
-            "XSS requires social engineering, while CSRF does not",
-            "CSRF injects code into a database, while XSS does not"
-        ],
-        "answer": "XSS exploits client-side scripts, while CSRF exploits authenticated sessions",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "A certificate is revoked after being issued. What mechanism ensures the client knows the certificate is no longer valid?",
-        "options": [
-            "Online Certificate Status Protocol (OCSP)",
-            "Certificate Signing Request (CSR)",
-            "Certificate Revocation List (CRL)",
-            "Public Key Infrastructure (PKI)"
-        ],
-        "answer": "Certificate Revocation List (CRL)",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "Which of the following provides the BEST defense against a brute force attack on a hashed password?",
-        "options": [
-            "Shorter passwords with high complexity",
-            "Using password salts",
-            "Implementing symmetric encryption",
-            "Reducing the hashing iterations"
-        ],
-        "answer": "Using password salts",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "What type of attack is most likely to exploit a weak key exchange mechanism in a VPN setup?",
-        "options": [
-            "Man-in-the-middle attack",
-            "Replay attack",
-            "Downgrade attack",
-            "Side-channel attack"
-        ],
-        "answer": "Downgrade attack",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "Which of the following is the MOST critical step in securing an LDAP-based directory service?",
-        "options": [
-            "Ensuring strong password policies",
-            "Using LDAPS for encryption",
-            "Implementing account lockout policies",
-            "Enabling anonymous binding"
-        ],
-        "answer": "Using LDAPS for encryption",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "True or False: A rainbow table attack can be effectively mitigated by adding a unique salt to each password before hashing.",
-        "options": [
-            "True",
-            "False"
-        ],
-        "answer": "True",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "Which of the following is an example of an advanced persistent threat (APT)?",
-        "options": [
-            "A botnet conducting DDoS attacks",
-            "A state-sponsored group infiltrating systems for long-term data theft",
-            "A ransomware group encrypting files for financial gain",
-            "An attacker exploiting zero-day vulnerabilities for a single breach"
-        ],
-        "answer": "A state-sponsored group infiltrating systems for long-term data theft",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "Which security measure ensures the integrity of logs in a Security Information and Event Management (SIEM) system?",
-        "options": [
-            "Time synchronization using NTP",
-            "Encryption of log files",
-            "Immutable log storage",
-            "Automated log archiving"
-        ],
-        "answer": "Immutable log storage",
-        "difficulty": "Hard",
-        "category": "Security Operations"
-    },
-    {
-        "question": "During a penetration test, the tester discovers a system running SMBv1. What is the primary risk associated with this?",
-        "options": [
-            "Lack of encryption for SMB data transfers",
-            "Exploitation by WannaCry ransomware",
-            "Weak password hashing algorithm",
-            "Insecure key exchange mechanism"
-        ],
-        "answer": "Exploitation by WannaCry ransomware",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "Which protocol is vulnerable to downgrade attacks when not properly configured?",
-        "options": [
-            "SSL/TLS",
-            "IPSec",
-            "SFTP",
-            "SNMP"
-        ],
-        "answer": "SSL/TLS",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "Which of the following would be the BEST mitigation for risks introduced by third-party vendors?",
-        "options": [
-            "Requiring annual security awareness training",
-            "Performing periodic security audits of the vendor",
-            "Enforcing strong password policies for vendor accounts",
-            "Implementing multi-factor authentication"
-        ],
-        "answer": "Performing periodic security audits of the vendor",
-        "difficulty": "Hard",
-        "category": "Risk Management"
-    },
-    {
-        "question": "What type of vulnerability is most likely to result from a lack of input validation?",
-        "options": [
-            "Cross-site scripting (XSS)",
-            "Privilege escalation",
-            "Man-in-the-middle attack",
-            "Denial of service"
-        ],
-        "answer": "Cross-site scripting (XSS)",
-        "difficulty": "Hard",
-        "category": "Secure Software Development"
-    },
-    {
-        "question": "Which of the following types of malware uses encryption to hide its payload from detection?",
-        "options": [
-            "Polymorphic malware",
-            "Rootkit",
-            "Spyware",
-            "Keylogger"
-        ],
-        "answer": "Polymorphic malware",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "What security principle is enforced by ensuring a service remains operational despite failures or attacks?",
-        "options": [
-            "Integrity",
-            "Availability",
-            "Confidentiality",
-            "Non-repudiation"
-        ],
-        "answer": "Availability",
-        "difficulty": "Hard",
-        "category": "Security Operations"
-    },
-    {
-        "question": "Which of the following attacks can occur when a browser interprets data input as executable code?",
-        "options": [
-            "SQL injection",
-            "Cross-site scripting",
-            "XML injection",
-            "Command injection"
-        ],
-        "answer": "Cross-site scripting",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "What is the key difference between SAML and OAuth?",
-        "options": [
-            "SAML is primarily used for authentication, while OAuth is primarily used for authorization.",
-            "OAuth is an older standard than SAML.",
-            "SAML is for encrypting data in transit, while OAuth is for hashing passwords.",
-            "OAuth replaces SAML for federated identity systems."
-        ],
-        "answer": "SAML is primarily used for authentication, while OAuth is primarily used for authorization.",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "Which of the following attack types targets the electronic signals emitted by devices to obtain sensitive data?",
-        "options": [
-            "Side-channel attack",
-            "Replay attack",
-            "Keylogger attack",
-            "Spoofing attack"
-        ],
-        "answer": "Side-channel attack",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-
-    {
-        "question": "Which type of access control policy uses a predefined set of rules that cannot be modified by the end user?",
-        "options": [
-            "Discretionary Access Control (DAC)",
-            "Mandatory Access Control (MAC)",
-            "Role-Based Access Control (RBAC)",
-            "Attribute-Based Access Control (ABAC)"
-        ],
-        "answer": "Mandatory Access Control (MAC)",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "Which encryption method does WPA3 use to provide forward secrecy for wireless networks?",
-        "options": [
-            "AES-CCMP",
-            "TKIP",
-            "Simultaneous Authentication of Equals (SAE)",
-            "Blowfish"
-        ],
-        "answer": "Simultaneous Authentication of Equals (SAE)",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "A security analyst detects traffic on port 3389 from an unknown source. Which service is most likely being targeted?",
-        "options": [
-            "Secure Shell (SSH)",
-            "Remote Desktop Protocol (RDP)",
-            "Simple Mail Transfer Protocol (SMTP)",
-            "File Transfer Protocol (FTP)"
-        ],
-        "answer": "Remote Desktop Protocol (RDP)",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "What is the primary advantage of elliptic curve cryptography (ECC) over RSA?",
-        "options": [
-            "It uses longer keys for added security.",
-            "It requires less computational power for the same security level.",
-            "It provides faster symmetric key exchange.",
-            "It does not require certificates."
-        ],
-        "answer": "It requires less computational power for the same security level.",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "Which of the following describes the process of combining two or more factors to achieve stronger authentication?",
-        "options": [
-            "Single Sign-On (SSO)",
-            "Multi-factor Authentication (MFA)",
-            "Federated Identity Management",
-            "Access Control List (ACL)"
-        ],
-        "answer": "Multi-factor Authentication (MFA)",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "Which of the following attacks uses specially crafted ICMP packets to overload a target’s resources?",
-        "options": [
-            "Ping of Death",
-            "Teardrop attack",
-            "Smurf attack",
-            "Fraggle attack"
-        ],
-        "answer": "Ping of Death",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "True or False: A HIDS (Host-based Intrusion Detection System) can detect malicious activity on an endpoint but cannot prevent it.",
-        "options": [
-            "True",
-            "False"
-        ],
-        "answer": "True",
-        "difficulty": "Hard",
-        "category": "Security Operations"
-    },
-    {
-        "question": "Which of the following controls best protects against privilege escalation attacks?",
-        "options": [
-            "Regular vulnerability scans",
-            "Role-based access control (RBAC)",
-            "Network segmentation",
-            "Security Information and Event Management (SIEM)"
-        ],
-        "answer": "Role-based access control (RBAC)",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "A zero-day exploit has been discovered for a popular server software. Which is the best immediate course of action?",
-        "options": [
-            "Apply the available patch from the vendor",
-            "Implement a virtual patch using a web application firewall (WAF)",
-            "Wait for more details before acting",
-            "Disable the affected service indefinitely"
-        ],
-        "answer": "Implement a virtual patch using a web application firewall (WAF)",
-        "difficulty": "Hard",
-        "category": "Risk Management"
-    },
-    {
-        "question": "What is the primary benefit of implementing a security baseline for systems in an organization?",
-        "options": [
-            "It ensures systems operate at maximum performance.",
-            "It provides a consistent security posture across all systems.",
-            "It helps track software licenses and compliance.",
-            "It simplifies user account management."
-        ],
-        "answer": "It provides a consistent security posture across all systems.",
-        "difficulty": "Hard",
-        "category": "Risk Management"
-    },
-    {
-        "question": "Which type of malware specifically uses fileless techniques to evade detection?",
-        "options": [
-            "Ransomware",
-            "Trojan",
-            "Fileless malware",
-            "Adware"
-        ],
-        "answer": "Fileless malware",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "Which of the following is a feature of OAuth 2.0?",
-        "options": [
-            "It supports multi-factor authentication.",
-            "It allows secure delegation of access to resources.",
-            "It encrypts all data at rest.",
-            "It implements symmetric encryption for data transmission."
-        ],
-        "answer": "It allows secure delegation of access to resources.",
-        "difficulty": "Hard",
-        "category": "Identity and Access Management"
-    },
-    {
-        "question": "Which type of penetration test provides the tester with no prior knowledge of the environment being tested?",
-        "options": [
-            "Black box testing",
-            "White box testing",
-            "Gray box testing",
-            "External testing"
-        ],
-        "answer": "Black box testing",
-        "difficulty": "Hard",
-        "category": "Risk Management"
-    },
-    {
-        "question": "What is the main goal of implementing a Security Orchestration, Automation, and Response (SOAR) solution?",
-        "options": [
-            "To replace all manual security processes",
-            "To automate incident response and integrate security tools",
-            "To manage encryption keys securely",
-            "To provide advanced user authentication methods"
-        ],
-        "answer": "To automate incident response and integrate security tools",
-        "difficulty": "Hard",
-        "category": "Security Operations"
-    },
-    {
-        "question": "Which of the following secure protocols uses UDP for data transmission?",
-        "options": [
-            "HTTPS",
-            "SFTP",
-            "DTLS",
-            "IMAP"
-        ],
-        "answer": "DTLS",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "Which type of cryptographic attack relies on exploiting patterns in encrypted data to reduce the complexity of brute force attempts?",
-        "options": [
-            "Chosen plaintext attack",
-            "Birthday attack",
-            "Known plaintext attack",
-            "Ciphertext-only attack"
-        ],
-        "answer": "Known plaintext attack",
-        "difficulty": "Hard",
-        "category": "Cryptography"
-    },
-    {
-        "question": "Which of the following mitigations is most effective against ARP spoofing?",
-        "options": [
-            "Implementing static ARP entries",
-            "Using WPA2 encryption",
-            "Applying port mirroring on switches",
-            "Disabling unused network ports"
-        ],
-        "answer": "Implementing static ARP entries",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "What is the key function of a reverse proxy server in a security architecture?",
-        "options": [
-            "To redirect traffic from internal clients to external servers",
-            "To encrypt outgoing traffic for all users",
-            "To manage traffic from external clients to internal servers",
-            "To detect and block malware at the endpoint level"
-        ],
-        "answer": "To manage traffic from external clients to internal servers",
-        "difficulty": "Hard",
-        "category": "Network Security"
-    },
-    {
-        "question": "Which of the following describes a supply chain attack?",
-        "options": [
-            "An attacker intercepts a product shipment to steal devices.",
-            "Malicious code is inserted into a software package before distribution.",
-            "A vendor's public key is compromised, allowing impersonation.",
-            "Unauthorized users gain physical access to a data center."
-        ],
-        "answer": "Malicious code is inserted into a software package before distribution.",
-        "difficulty": "Hard",
-        "category": "Threats and Vulnerabilities"
-    },
-    {
-        "question": "Which type of cloud service model places the greatest security responsibility on the customer?",
-        "options": [
-            "Infrastructure as a Service (IaaS)",
-            "Platform as a Service (PaaS)",
-            "Software as a Service (SaaS)",
-            "Disaster Recovery as a Service (DRaaS)"
-        ],
-        "answer": "Infrastructure as a Service (IaaS)",
-        "difficulty": "Hard",
-        "category": "Cloud Security"
-    }
+  {
+    "question": "An enterprise application trusts a proxy's identity header from any network source. Which architectural change reduces impersonation risk?",
+    "options": [
+      "Accept identity headers only from authenticated trusted proxies",
+      "Permit all clients to set the header themselves",
+      "Encrypt only the application's stored logs",
+      "Increase the proxy cache duration"
+    ],
+    "answer": "Accept identity headers only from authenticated trusted proxies",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Trust boundaries must prevent clients from supplying privileged identity assertions directly."
+  },
+  {
+    "question": "A TLS server's long-term signing key is stolen after sessions using ephemeral key agreement have ended. Which property can protect previously recorded sessions?",
+    "options": [
+      "Forward secrecy",
+      "Certificate pinning alone",
+      "Password hashing",
+      "Static key transport"
+    ],
+    "answer": "Forward secrecy",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "Forward secrecy protects prior session secrets from later compromise of long-term credentials, provided ephemeral secrets were not retained or compromised."
+  },
+  {
+    "question": "Which of the following tools would be most effective for detecting unauthorized access points in a corporate network?",
+    "options": [
+      "Port scanner",
+      "Wireless site survey tool",
+      "Vulnerability scanner",
+      "Protocol analyzer"
+    ],
+    "answer": "Wireless site survey tool",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "A wireless survey can discover unauthorized access points; correlate findings with authorized asset records and wired-network evidence."
+  },
+  {
+    "question": "A browser executes attacker-supplied script, while another attack submits unwanted actions using a victim's existing session. Which pairing is correct?",
+    "options": [
+      "XSS executes script; CSRF abuses ambient credentials",
+      "CSRF executes script; XSS only guesses passwords",
+      "Both are necessarily database injection",
+      "Both require compromising the server's operating system"
+    ],
+    "answer": "XSS executes script; CSRF abuses ambient credentials",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "XSS and CSRF exploit different browser trust mechanisms, though XSS can undermine CSRF defences."
+  },
+  {
+    "question": "A certificate is revoked after being issued. What mechanism ensures the client knows the certificate is no longer valid?",
+    "options": [
+      "Online Certificate Status Protocol (OCSP)",
+      "Certificate Signing Request (CSR)",
+      "Certificate Revocation List (CRL)",
+      "Public Key Infrastructure (PKI)"
+    ],
+    "answer": "Certificate Revocation List (CRL)",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "CRLs distribute revoked certificate identifiers; OCSP is another status mechanism. Availability, freshness and client enforcement matter."
+  },
+  {
+    "question": "A stolen password hash database is being guessed offline. Which combination best raises per-guess cost?",
+    "options": [
+      "Unique salts and an approved adaptive password hashing scheme",
+      "Unique salts with plaintext password storage",
+      "A fast unsalted hash and a public checksum",
+      "Only online account lockout"
+    ],
+    "answer": "Unique salts and an approved adaptive password hashing scheme",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "Salts defeat shared precomputation; adaptive hashing slows offline guessing. Online lockout does not constrain guesses against stolen hashes."
+  },
+  {
+    "question": "A VPN peer attempts to negotiate a legacy cryptographic suite despite support for stronger options. Which risk is relevant?",
+    "options": [
+      "Cryptographic downgrade",
+      "Replay of an authenticated application request",
+      "Compromise of the peer's identity credential",
+      "Denial of service through failed negotiation"
+    ],
+    "answer": "Cryptographic downgrade",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "Downgrade attacks force or induce weaker negotiated protections; enforce secure minimum versions and authenticated negotiation."
+  },
+  {
+    "question": "An LDAP client accepts an untrusted certificate while using encrypted LDAP. What weakness remains?",
+    "options": [
+      "The directory server's identity is not reliably authenticated",
+      "All LDAP queries are automatically plaintext",
+      "The directory cannot store user groups",
+      "The client cannot use any bind method"
+    ],
+    "answer": "The directory server's identity is not reliably authenticated",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "Encrypted LDAP or StartTLS requires certificate validation and secure bind configuration; encryption alone is insufficient."
+  },
+  {
+    "question": "True or False: A rainbow table attack can be effectively mitigated by adding a unique salt to each password before hashing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "Unique salts make precomputed password tables impractical to reuse across accounts; they do not eliminate ordinary offline guessing."
+  },
+  {
+    "question": "Which of the following is an example of an advanced persistent threat (APT)?",
+    "options": [
+      "A botnet conducting DDoS attacks",
+      "A state-sponsored group infiltrating systems for long-term data theft",
+      "A ransomware group encrypting files for financial gain",
+      "An attacker exploiting zero-day vulnerabilities for a single breach"
+    ],
+    "answer": "A state-sponsored group infiltrating systems for long-term data theft",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "A sustained, targeted intrusion seeking long-term access or theft is consistent with an APT; attribution requires separate evidence."
+  },
+  {
+    "question": "Which security measure ensures the integrity of logs in a Security Information and Event Management (SIEM) system?",
+    "options": [
+      "Time synchronization using NTP",
+      "Encryption of log files",
+      "Immutable log storage",
+      "Automated log archiving"
+    ],
+    "answer": "Immutable log storage",
+    "difficulty": "Hard",
+    "category": "Security Operations",
+    "explanation": "Immutable log storage helps prevent modification or deletion during retention. Protect ingestion, access and integrity verification as well."
+  },
+  {
+    "question": "During a penetration test, the tester discovers a system running SMBv1. What is the primary risk associated with this?",
+    "options": [
+      "Lack of encryption for SMB data transfers",
+      "Exploitation by WannaCry ransomware",
+      "Weak password hashing algorithm",
+      "Insecure key exchange mechanism"
+    ],
+    "answer": "Exploitation by WannaCry ransomware",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "SMBv1 is obsolete and has historically exposed systems to serious vulnerabilities including wormable exploitation. Disable it where feasible and patch or isolate affected systems."
+  },
+  {
+    "question": "A service supports modern TLS but permits negotiation of obsolete versions. Which remediation directly addresses downgrade exposure?",
+    "options": [
+      "Disable obsolete versions and weak suites",
+      "Extend the certificate lifetime",
+      "Increase HTTP cache duration",
+      "Disable application audit logging"
+    ],
+    "answer": "Disable obsolete versions and weak suites",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "Enforce secure protocol minimums and suitable cryptographic suites rather than relying solely on client preference."
+  },
+  {
+    "question": "Which of the following would be the BEST mitigation for risks introduced by third-party vendors?",
+    "options": [
+      "Requiring annual security awareness training",
+      "Performing periodic security audits of the vendor",
+      "Enforcing strong password policies for vendor accounts",
+      "Implementing multi-factor authentication"
+    ],
+    "answer": "Performing periodic security audits of the vendor",
+    "difficulty": "Hard",
+    "category": "Risk Management",
+    "explanation": "Supplier assurance should be risk-based and ongoing, including evidence, contractual controls, access restrictions and monitoring."
+  },
+  {
+    "question": "A web application accepts an untrusted URL for a server-side fetch. Which risk should be assessed?",
+    "options": [
+      "Server-side request forgery",
+      "Cross-site request forgery only",
+      "Password spraying",
+      "Physical tailgating"
+    ],
+    "answer": "Server-side request forgery",
+    "difficulty": "Hard",
+    "category": "Secure Software Development",
+    "explanation": "Unrestricted server-side requests can reach unintended destinations; validate allowed targets and enforce network controls."
+  },
+  {
+    "question": "Which of the following types of malware uses encryption to hide its payload from detection?",
+    "options": [
+      "Polymorphic malware",
+      "Rootkit",
+      "Spyware",
+      "Keylogger"
+    ],
+    "answer": "Polymorphic malware",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Polymorphic malware changes its representation to evade static detection, sometimes using encryption or varying decryptors; behavioural detection complements signatures."
+  },
+  {
+    "question": "What security principle is enforced by ensuring a service remains operational despite failures or attacks?",
+    "options": [
+      "Integrity",
+      "Availability",
+      "Confidentiality",
+      "Non-repudiation"
+    ],
+    "answer": "Availability",
+    "difficulty": "Hard",
+    "category": "Security Operations",
+    "explanation": "Availability concerns continued authorized access to services and data; resilience, recovery and redundancy support it."
+  },
+  {
+    "question": "A web page inserts untrusted text into an executable script context. Which vulnerability class is relevant?",
+    "options": [
+      "Cross-site scripting",
+      "SQL injection",
+      "DNS cache poisoning",
+      "Kerberos ticket expiry"
+    ],
+    "answer": "Cross-site scripting",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "XSS occurs when untrusted input is interpreted as executable browser code; context-specific output handling is essential."
+  },
+  {
+    "question": "What is the key difference between SAML and OAuth?",
+    "options": [
+      "SAML is primarily used for authentication, while OAuth is primarily used for authorization.",
+      "OAuth is an older standard than SAML.",
+      "SAML is for encrypting data in transit, while OAuth is for hashing passwords.",
+      "OAuth replaces SAML for federated identity systems."
+    ],
+    "answer": "SAML is primarily used for authentication, while OAuth is primarily used for authorization.",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "SAML commonly conveys identity assertions for federation; OAuth 2.0 delegates authorization. OpenID Connect adds an identity layer to OAuth 2.0."
+  },
+  {
+    "question": "Which of the following attack types targets the electronic signals emitted by devices to obtain sensitive data?",
+    "options": [
+      "Side-channel attack",
+      "Replay attack",
+      "Keylogger attack",
+      "Spoofing attack"
+    ],
+    "answer": "Side-channel attack",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Side-channel attacks infer information from indirect signals such as timing, power consumption or electromagnetic emissions rather than defeating the algorithm directly."
+  },
+  {
+    "question": "Which type of access control policy uses a predefined set of rules that cannot be modified by the end user?",
+    "options": [
+      "Discretionary Access Control (DAC)",
+      "Mandatory Access Control (MAC)",
+      "Role-Based Access Control (RBAC)",
+      "Attribute-Based Access Control (ABAC)"
+    ],
+    "answer": "Mandatory Access Control (MAC)",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "Mandatory access control enforces centrally defined policy, often using labels and clearances; ordinary users cannot freely change that policy."
+  },
+  {
+    "question": "In WPA3-Personal, which mechanism replaces the conventional WPA2-Personal PSK handshake for password-authenticated key establishment?",
+    "options": [
+      "SAE",
+      "EAP-TLS",
+      "TKIP",
+      "WEP"
+    ],
+    "answer": "SAE",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "Simultaneous Authentication of Equals is a password-authenticated key exchange used by WPA3-Personal; enterprise modes differ."
+  },
+  {
+    "question": "A security analyst detects traffic on port 3389 from an unknown source. Which service is most likely being targeted?",
+    "options": [
+      "Secure Shell (SSH)",
+      "Remote Desktop Protocol (RDP)",
+      "Simple Mail Transfer Protocol (SMTP)",
+      "File Transfer Protocol (FTP)"
+    ],
+    "answer": "Remote Desktop Protocol (RDP)",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "TCP 3389 conventionally identifies RDP, but ports alone do not prove the service or intent. Verify exposure and application identity."
+  },
+  {
+    "question": "At comparable classical security strength, which property generally distinguishes elliptic-curve cryptography from RSA?",
+    "options": [
+      "Smaller public-key sizes",
+      "Identical key sizes for every security level",
+      "No need for private-key protection",
+      "Guaranteed faster execution for every operation"
+    ],
+    "answer": "Smaller public-key sizes",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "ECC can achieve comparable classical security with smaller keys than RSA; relative performance depends on operations and implementations."
+  },
+  {
+    "question": "A service requires a password, an SMS code and a PIN. How many distinct conventional factor categories are represented?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": "Two",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "Password and PIN are knowledge factors; the SMS code normally demonstrates access to a possession factor."
+  },
+  {
+    "question": "An oversized malformed IP packet causes an old system to crash during reassembly. Which historical attack does this describe?",
+    "options": [
+      "Ping of Death",
+      "Smurf attack",
+      "SYN flood",
+      "Password spraying"
+    ],
+    "answer": "Ping of Death",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Ping of Death historically exploited malformed oversized packet reassembly, distinct from ordinary traffic flooding."
+  },
+  {
+    "question": "True or False: A HIDS (Host-based Intrusion Detection System) can detect malicious activity on an endpoint but cannot prevent it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Hard",
+    "category": "Security Operations",
+    "explanation": "A conventional HIDS detects and alerts on host activity; integrated endpoint products may also perform prevention or response."
+  },
+  {
+    "question": "An application verifies the user's role but does not check whether a requested record belongs to that user. Which control addresses horizontal privilege escalation?",
+    "options": [
+      "Resource-level authorization on every request",
+      "Role naming conventions alone",
+      "Encryption of the network connection alone",
+      "A longer session timeout"
+    ],
+    "answer": "Resource-level authorization on every request",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "Authorization must check the actual resource and action; role checks alone may not prevent cross-account access."
+  },
+  {
+    "question": "A new web application flaw is being exploited and the vendor has no patch. A WAF rule has been tested and blocks the relevant exploit path. Which temporary control is justified?",
+    "options": [
+      "Deploy the validated WAF mitigation and track remediation",
+      "Deploy an untested replacement rule and close the risk",
+      "Wait for a vendor patch with no interim controls",
+      "Disable all application monitoring while awaiting the fix"
+    ],
+    "answer": "Deploy the validated WAF mitigation and track remediation",
+    "difficulty": "Hard",
+    "category": "Risk Management",
+    "explanation": "A virtual patch may be useful if it demonstrably blocks the exploit path. Validate coverage, monitor and arrange permanent remediation."
+  },
+  {
+    "question": "What is the primary benefit of implementing a security baseline for systems in an organization?",
+    "options": [
+      "It ensures systems operate at maximum performance.",
+      "It provides a consistent security posture across all systems.",
+      "It helps track software licenses and compliance.",
+      "It simplifies user account management."
+    ],
+    "answer": "It provides a consistent security posture across all systems.",
+    "difficulty": "Hard",
+    "category": "Risk Management",
+    "explanation": "A baseline enables consistent configuration and drift detection; exceptions need documented risk acceptance and review."
+  },
+  {
+    "question": "Which type of malware specifically uses fileless techniques to evade detection?",
+    "options": [
+      "Ransomware",
+      "Trojan",
+      "Fileless malware",
+      "Adware"
+    ],
+    "answer": "Fileless malware",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Fileless techniques use memory or existing tools rather than requiring a newly installed executable; other artefacts may still exist."
+  },
+  {
+    "question": "An OAuth client requests broad scopes for a read-only integration. Which improvement limits delegated access?",
+    "options": [
+      "Request only the necessary scopes",
+      "Use the longest possible token lifetime",
+      "Share refresh tokens with other clients",
+      "Disable resource-server authorization checks"
+    ],
+    "answer": "Request only the necessary scopes",
+    "difficulty": "Hard",
+    "category": "Identity and Access Management",
+    "explanation": "OAuth scopes restrict delegated capabilities, and resource servers must enforce authorization and token validity."
+  },
+  {
+    "question": "Which type of penetration test provides the tester with no prior knowledge of the environment being tested?",
+    "options": [
+      "Black box testing",
+      "White box testing",
+      "Gray box testing",
+      "External testing"
+    ],
+    "answer": "Black box testing",
+    "difficulty": "Hard",
+    "category": "Risk Management",
+    "explanation": "Black-box testing starts with limited internal information, within explicit authorization and scope."
+  },
+  {
+    "question": "What is the main goal of implementing a Security Orchestration, Automation, and Response (SOAR) solution?",
+    "options": [
+      "To replace all manual security processes",
+      "To automate incident response and integrate security tools",
+      "To manage encryption keys securely",
+      "To provide advanced user authentication methods"
+    ],
+    "answer": "To automate incident response and integrate security tools",
+    "difficulty": "Hard",
+    "category": "Security Operations",
+    "explanation": "SOAR integrates tools and automates approved workflows; guardrails, audit and human oversight remain important."
+  },
+  {
+    "question": "Which of the following secure protocols uses UDP for data transmission?",
+    "options": [
+      "HTTPS",
+      "SFTP",
+      "DTLS",
+      "IMAP"
+    ],
+    "answer": "DTLS",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "DTLS provides TLS-like security for datagram transport, commonly UDP; it handles datagram-specific loss and ordering constraints."
+  },
+  {
+    "question": "An analyst has matching plaintext and ciphertext samples. Which cryptanalytic model describes this access?",
+    "options": [
+      "Known-plaintext attack",
+      "Ciphertext-only attack",
+      "Chosen-ciphertext attack by definition",
+      "Password spraying"
+    ],
+    "answer": "Known-plaintext attack",
+    "difficulty": "Hard",
+    "category": "Cryptography",
+    "explanation": "Known-plaintext analysis assumes access to some matching plaintext/ciphertext pairs; it does not automatically break a secure cipher."
+  },
+  {
+    "question": "A managed switch serves many DHCP clients. Which scalable control can validate ARP messages against learned bindings?",
+    "options": [
+      "Dynamic ARP inspection with trusted DHCP snooping bindings",
+      "A manually configured static ARP entry for one unrelated host",
+      "Disabling all DNS caching",
+      "Increasing the DHCP lease duration"
+    ],
+    "answer": "Dynamic ARP inspection with trusted DHCP snooping bindings",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "Dynamic ARP inspection validates ARP against trusted binding information when correctly configured; static hosts may need explicit handling."
+  },
+  {
+    "question": "What is the key function of a reverse proxy server in a security architecture?",
+    "options": [
+      "To redirect traffic from internal clients to external servers",
+      "To encrypt outgoing traffic for all users",
+      "To manage traffic from external clients to internal servers",
+      "To detect and block malware at the endpoint level"
+    ],
+    "answer": "To manage traffic from external clients to internal servers",
+    "difficulty": "Hard",
+    "category": "Network Security",
+    "explanation": "A reverse proxy mediates requests to backend services and can enforce authentication, filtering or routing; protect the backend from bypass."
+  },
+  {
+    "question": "Which of the following describes a supply chain attack?",
+    "options": [
+      "An attacker intercepts a product shipment to steal devices.",
+      "Malicious code is inserted into a software package before distribution.",
+      "A vendor's public key is compromised, allowing impersonation.",
+      "Unauthorized users gain physical access to a data center."
+    ],
+    "answer": "Malicious code is inserted into a software package before distribution.",
+    "difficulty": "Hard",
+    "category": "Threats and Vulnerabilities",
+    "explanation": "Supply-chain compromise can affect software packages, dependencies, build systems or distribution processes before customers receive them."
+  },
+  {
+    "question": "Which type of cloud service model places the greatest security responsibility on the customer?",
+    "options": [
+      "Infrastructure as a Service (IaaS)",
+      "Platform as a Service (PaaS)",
+      "Software as a Service (SaaS)",
+      "Disaster Recovery as a Service (DRaaS)"
+    ],
+    "answer": "Infrastructure as a Service (IaaS)",
+    "difficulty": "Hard",
+    "category": "Cloud Security",
+    "explanation": "IaaS usually leaves customers responsible for guest OS, applications, identity and data configuration; actual shared responsibility depends on service and contract."
+  }
 ]
-

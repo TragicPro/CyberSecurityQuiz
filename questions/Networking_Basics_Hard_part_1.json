@@ -1,81 +1,81 @@
 [
   {
-    "question": "What is the purpose of subnetting in a network?",
+    "question": "An IPv4 /24 must support four equal-sized isolated subnets, each with at least 50 conventional usable host addresses. Which prefix satisfies this?",
     "options": [
-      "Dividing a network into smaller, manageable segments",
-      "Encrypting traffic between devices",
-      "Managing IP addresses",
-      "Improving wireless connectivity"
+      "/26",
+      "/25",
+      "/27",
+      "/28"
     ],
-    "answer": "Dividing a network into smaller, manageable segments",
+    "answer": "/26",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "Subnetting divides an IP address space into smaller logical networks and supports routing and address management."
+    "explanation": "A /26 provides four subnets within a /24, each with 64 addresses and normally 62 usable host addresses."
   },
   {
-    "question": "What does MTU stand for in networking?",
+    "question": "Two paths have MTUs of 1500 and 1400 bytes. A 1450-byte IPv4 packet with DF set is sent over the smaller path. What is expected if fragmentation would be required?",
     "options": [
-      "Maximum Transmission Unit",
-      "Maximum Traffic Utility",
-      "Minimum Traffic Unit",
-      "Maximum Transfer Usage"
+      "The packet is dropped and an appropriate ICMP error may be returned",
+      "The packet is fragmented regardless of DF",
+      "The router increases the smaller link MTU",
+      "The packet is converted into an Ethernet broadcast"
     ],
-    "answer": "Maximum Transmission Unit",
+    "answer": "The packet is dropped and an appropriate ICMP error may be returned",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "MTU specifies the maximum packet size supported at a particular layer or interface."
+    "explanation": "IPv4 DF forbids fragmentation; path MTU discovery relies on appropriate ICMP feedback to adjust packet size."
   },
   {
-    "question": "What type of attack involves intercepting and altering communication between two parties?",
+    "question": "A client receives a valid certificate for the expected hostname, but its trusted CA has issued a fraudulent certificate to an intermediary. What protection is undermined?",
     "options": [
-      "Man-in-the-Middle",
-      "DDoS",
-      "Phishing",
-      "Spoofing"
+      "Server identity assurance",
+      "Packet ordering",
+      "IP address allocation",
+      "Ethernet frame integrity"
     ],
-    "answer": "Man-in-the-Middle",
+    "answer": "Server identity assurance",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "A man-in-the-middle attack intercepts communications and may modify them."
+    "explanation": "A trusted but incorrectly issued certificate can enable impersonation; certificate trust and issuance controls are critical."
   },
   {
-    "question": "What is the primary function of the ARP protocol?",
+    "question": "An IPv4 host sends a packet to a destination outside its local subnet. Which IP address does it normally resolve using ARP for that transmission?",
     "options": [
-      "To map IP addresses to MAC addresses",
-      "To route packets between networks",
-      "To encrypt transmitted data",
-      "To monitor network traffic"
+      "The selected next-hop router address",
+      "The final remote destination address",
+      "The DNS resolver's public address",
+      "The originating host's own address"
     ],
-    "answer": "To map IP addresses to MAC addresses",
+    "answer": "The selected next-hop router address",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "ARP resolves an IPv4 address to a link-layer address on the local network."
+    "explanation": "ARP resolves the local next hop to a MAC address; the remote IP destination remains in the IP packet."
   },
   {
-    "question": "Which networking topology connects all devices to a single backbone cable?",
+    "question": "A campus network has redundant links between switches. Which condition can produce repeated broadcast frames if no loop-prevention mechanism is active?",
     "options": [
-      "Bus",
-      "Star",
-      "Ring",
-      "Mesh"
+      "A Layer 2 forwarding loop",
+      "A duplicate DNS MX record",
+      "A routing prefix of /32",
+      "A DHCP lease renewal"
     ],
-    "answer": "Bus",
+    "answer": "A Layer 2 forwarding loop",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "A bus topology shares a common backbone medium."
+    "explanation": "Ethernet broadcasts do not have an IP-style TTL at Layer 2; forwarding loops can produce storms and unstable MAC tables."
   },
   {
-    "question": "What is the primary purpose of a network gateway?",
+    "question": "A workstation has a static route for 10.20.0.0/16 through gateway A and a default route through gateway B. Which gateway is selected for 10.20.30.40, assuming both routes are active?",
     "options": [
-      "To connect different networks",
-      "To filter incoming data packets",
-      "To route data within a LAN",
-      "To monitor network activity"
+      "Gateway A",
+      "Gateway B",
+      "Both gateways always",
+      "Neither gateway"
     ],
-    "answer": "To connect different networks",
+    "answer": "Gateway A",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "A gateway forwards traffic between networks and may also translate protocols."
+    "explanation": "The /16 route matches and is more specific than the default /0 route."
   },
   {
     "question": "Which OSI layer normally detects Ethernet frame corruption through the frame check sequence?",
@@ -104,119 +104,121 @@
     "explanation": "Tunnel overhead lowers the effective path MTU. Path MTU discovery and suitable interface settings can prevent oversized-packet failures."
   },
   {
-    "question": "Which type of cable is used to connect computers directly without a switch?",
+    "question": "Two modern Ethernet interfaces are connected directly with a straight-through cable and auto-MDI-X is supported. Why can the link establish successfully?",
     "options": [
-      "Crossover Cable",
-      "Straight-Through Cable",
-      "Fiber Optic Cable",
-      "Coaxial Cable"
+      "The interfaces automatically adapt transmit and receive pair assignments",
+      "A router internally converts the cable to fibre",
+      "The IP addresses determine the wiring polarity",
+      "Ethernet frames do not need transmit and receive pairs"
     ],
-    "answer": "Crossover Cable",
+    "answer": "The interfaces automatically adapt transmit and receive pair assignments",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "Traditional Ethernet crossover cables exchange transmit and receive pairs; auto-MDI-X often makes this unnecessary."
+    "explanation": "Auto-MDI-X automatically accommodates appropriate wiring arrangements; older hardware may require crossover cables."
   },
   {
-    "question": "Which network topology provides the most redundancy?",
+    "question": "Six devices require a full mesh with one undirected link between each pair. How many links are required?",
     "options": [
-      "Mesh",
-      "Star",
-      "Ring",
-      "Bus"
+      "15",
+      "6",
+      "12",
+      "30"
     ],
-    "answer": "Mesh",
+    "answer": "15",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "A full mesh offers multiple paths between devices at the cost of additional links."
+    "explanation": "A full mesh uses n(n−1)/2 links, so 6×5/2 = 15."
   },
   {
-    "question": "What is the purpose of port forwarding in a network?",
+    "question": "A public NAT address maps TCP 8443 to an internal server's TCP 443. What must be true for an external connection to succeed?",
     "options": [
-      "To allow external devices to access internal services",
-      "To monitor bandwidth usage",
-      "To assign IP addresses",
-      "To block incoming traffic"
+      "The forwarding mapping, routing and firewall policy must permit the flow",
+      "The internal server must listen on TCP 8443 exclusively",
+      "All internal hosts must use public IPv4 addresses",
+      "DNS must contain a record for every private client"
     ],
-    "answer": "To allow external devices to access internal services",
+    "answer": "The forwarding mapping, routing and firewall policy must permit the flow",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "Port forwarding maps inbound traffic on a particular address and port to an internal endpoint."
+    "explanation": "Destination NAT maps the external port to the internal service; routing, policy and service availability also matter."
   },
   {
-    "question": "Which type of wireless encryption is considered the most secure?",
+    "question": "An enterprise Wi-Fi deployment uses EAP-TLS. Which client-side check helps resist an impostor authentication server?",
     "options": [
-      "WPA3",
-      "WPA2",
-      "WEP",
-      "TKIP"
+      "Validate the expected server certificate and identity",
+      "Accept any certificate signed by any CA",
+      "Use the strongest received signal as authentication",
+      "Disable verification to speed up roaming"
     ],
-    "answer": "WPA3",
+    "answer": "Validate the expected server certificate and identity",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "WPA3 offers modern Wi-Fi security mechanisms; configuration and device support also matter."
+    "explanation": "EAP-TLS relies on correct certificate validation; trust the expected authentication server under approved policy."
   },
   {
-    "question": "What is the main role of the Session layer in the OSI model?",
+    "question": "An application reconnects after transport failure and must resume a previous transaction. Which design most directly enables recovery?",
     "options": [
-      "To manage and control dialog sessions between applications",
-      "To encrypt data packets",
-      "To monitor network traffic",
-      "To assign IP addresses"
+      "Application-level session and transaction state",
+      "Ethernet frame check sequences alone",
+      "A larger ARP cache",
+      "A new physical cable alone"
     ],
-    "answer": "To manage and control dialog sessions between applications",
+    "answer": "Application-level session and transaction state",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "The session layer is a conceptual OSI layer that manages application dialogues."
+    "explanation": "Transport reconnection does not automatically restore application state; session and transaction recovery must be designed explicitly."
   },
   {
-    "question": "Which routing protocol is used for exchanging information within an autonomous system?",
+    "question": "An OSPF domain contains two routes with equal total cost to the same destination. Which behavior may be supported when configured?",
     "options": [
-      "OSPF",
-      "BGP",
-      "RIP",
-      "EIGRP"
+      "Equal-cost multipath forwarding",
+      "Mandatory selection by oldest DNS record",
+      "Broadcasting packets to every VLAN",
+      "Always choosing the longer path"
     ],
-    "answer": "OSPF",
+    "answer": "Equal-cost multipath forwarding",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "OSPF is a link-state interior gateway protocol used within an autonomous system."
+    "explanation": "OSPF can support equal-cost multipath depending on platform and configuration."
   },
   {
-    "question": "Which protocol is used to manage and monitor network devices?",
+    "question": "A network management system needs authenticated and encrypted SNMP monitoring. Which security level in SNMPv3 provides both?",
     "options": [
-      "SNMP",
-      "SMTP",
-      "DNS",
-      "ICMP"
+      "authPriv",
+      "authNoPriv",
+      "noAuthNoPriv",
+      "SNMPv1 community strings"
     ],
-    "answer": "SNMP",
+    "answer": "authPriv",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "SNMP supports monitoring and management of network devices through managed objects."
+    "explanation": "SNMPv3 authPriv provides authentication and privacy when correctly configured."
   },
   {
-    "question": "Which protocol is used for network device configuration and automation?",
+    "question": "A configuration automation system must retrieve structured device configuration and apply changes using modeled data. Which protocol is designed for this?",
     "options": [
       "NETCONF",
-      "FTP",
-      "SMTP",
-      "DNS"
+      "TFTP",
+      "ARP",
+      "SMTP"
     ],
     "answer": "NETCONF",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "NETCONF supports structured configuration operations on network devices."
+    "explanation": "NETCONF provides structured configuration operations, often over SSH and using YANG models."
   },
   {
-    "question": "True or False: The OSPF routing protocol uses a cost metric based on the speed of the link.",
+    "question": "Two OSPF paths have equal hop counts but different accumulated interface costs. What normally determines the preferred route?",
     "options": [
-      "True",
-      "False"
+      "Lowest accumulated OSPF cost",
+      "Fewest MAC addresses learned",
+      "Highest DHCP lease duration",
+      "Lowest TCP destination port"
     ],
-    "answer": "True",
+    "answer": "Lowest accumulated OSPF cost",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "OSPF interface cost is commonly derived from bandwidth but can also be manually configured."
+    "explanation": "OSPF uses accumulated configured cost, commonly derived from interface bandwidth, rather than hop count alone."
   },
   {
     "question": "A network administrator discovers that two switches are connected via multiple links, causing a broadcast storm. Which protocol can prevent this issue?",
@@ -315,15 +317,17 @@
     "explanation": "Resolve the address conflict according to the approved address allocation process; investigate DHCP and static assignments."
   },
   {
-    "question": "True or False: VLANs allow devices on different physical networks to communicate as if they were on the same logical network.",
+    "question": "Two hosts are connected to switches in separate buildings. Their ports are in the same VLAN and the trunk carries that VLAN end to end. What can be true?",
     "options": [
-      "True",
-      "False"
+      "They share a logical Layer 2 broadcast domain",
+      "They must use different IP subnets regardless of design",
+      "They communicate only through a public VPN",
+      "Every VLAN on both switches is merged"
     ],
-    "answer": "True",
+    "answer": "They share a logical Layer 2 broadcast domain",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "VLANs create logical Layer 2 broadcast domains across switches using suitable trunk configuration."
+    "explanation": "A VLAN can span switches over appropriately configured links, creating a common logical broadcast domain."
   },
   {
     "question": "A workstation can reach its default gateway but cannot resolve internal hostnames. Which service should you investigate first?",
@@ -339,39 +343,41 @@
     "explanation": "Successful gateway access suggests basic local reachability; name resolution failures warrant checking DNS configuration and reachability."
   },
   {
-    "question": "True or False: Subnetting reduces the size of broadcast domains and improves network performance.",
+    "question": "True or False: Assigning different IPv4 subnet masks to devices on the same unsegmented Ethernet VLAN automatically creates separate Layer 2 broadcast domains.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "Smaller IP subnets usually correspond to smaller broadcast domains when paired with proper Layer 2 segmentation."
+    "explanation": "IP subnetting alone does not separate Ethernet broadcast domains; VLANs or physical separation provide Layer 2 boundaries."
   },
   {
-    "question": "A network administrator needs to block traffic from a specific IP address at the router. What type of access control mechanism should they configure?",
+    "question": "A first-match extended IPv4 ACL must deny one source host while permitting other approved hosts on its subnet. Where must the more specific deny be placed?",
     "options": [
-      "Access Control List (ACL)",
-      "Firewall Rule",
-      "DHCP Scope",
-      "Static Route"
+      "Before the broader permit that would otherwise match",
+      "After an unconditional permit-all rule",
+      "Only in a DNS zone configuration",
+      "In an unrelated VLAN name"
     ],
-    "answer": "Access Control List (ACL)",
+    "answer": "Before the broader permit that would otherwise match",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "An ACL permits or denies traffic based on rules such as source IP address."
+    "explanation": "First-match ACLs evaluate rules in order; broad earlier permits can shadow a later specific deny."
   },
   {
-    "question": "True or False: IPv6 uses a 128-bit address space, providing significantly more addresses than IPv4.",
+    "question": "Which IPv6 prefix is reserved for documentation examples rather than globally routable production use?",
     "options": [
-      "True",
-      "False"
+      "2001:db8::/32",
+      "fe80::/10",
+      "::1/128",
+      "ff00::/8"
     ],
-    "answer": "True",
+    "answer": "2001:db8::/32",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "IPv6 addresses are 128 bits long, compared with 32 bits for IPv4."
+    "explanation": "2001:db8::/32 is reserved for documentation; the other choices are link-local, loopback and multicast ranges."
   },
   {
     "question": "A network technician observes excessive collisions on an Ethernet segment. What is the most likely cause?",
@@ -493,12 +499,12 @@
   {
     "question": "A client reaches an internal server by address but a TLS connection reports a hostname mismatch. What should be checked?",
     "options": [
-      "The certificate subject alternative names and requested hostname",
-      "The client's screen resolution",
-      "The switch's duplex setting",
-      "The DHCP pool size"
+      "Requested hostname and certificate SANs",
+      "Certificate expiry and trust chain only",
+      "TCP window size and negotiated MSS",
+      "DNS resolver cache TTL and zone serial"
     ],
-    "answer": "The certificate subject alternative names and requested hostname",
+    "answer": "Requested hostname and certificate SANs",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "TLS identity validation compares the requested hostname with the certificate's permitted names."
@@ -507,9 +513,9 @@
     "question": "Which IPv6 protocol performs neighbor discovery instead of ARP?",
     "options": [
       "ICMPv6 Neighbor Discovery",
-      "DHCPv4",
-      "OSPFv2",
-      "SMTP"
+      "DHCPv6 address assignment",
+      "IPv6 multicast listener management",
+      "OSPFv3 neighbor adjacency"
     ],
     "answer": "ICMPv6 Neighbor Discovery",
     "difficulty": "Hard",
@@ -519,12 +525,12 @@
   {
     "question": "A switch interface has rising CRC errors. Which physical issue should be investigated?",
     "options": [
-      "Damaged cabling or an impaired physical link",
-      "An expired DNS cache entry",
-      "A full DHCP pool",
-      "A wrong browser bookmark"
+      "Cable, connector or physical-link impairment",
+      "Incorrect IP routing and default gateway",
+      "Expired address lease and DHCP reservation",
+      "Incorrect DNS forwarding and suffix search"
     ],
-    "answer": "Damaged cabling or an impaired physical link",
+    "answer": "Cable, connector or physical-link impairment",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "CRC errors indicate corrupted received frames, often associated with physical-layer problems."
@@ -545,28 +551,28 @@
   {
     "question": "Why might a traceroute show an intermediate hop as unresponsive while the destination still responds?",
     "options": [
-      "That router may filter or rate-limit diagnostic replies",
-      "The destination must be offline",
-      "DNS must be corrupted",
-      "All traffic stops at the silent hop"
+      "The hop may rate-limit diagnostic replies",
+      "The hop has no working forwarding path at all",
+      "The destination requires a different subnet mask",
+      "The packet's transport port has been translated"
     ],
-    "answer": "That router may filter or rate-limit diagnostic replies",
+    "answer": "The hop may rate-limit diagnostic replies",
     "difficulty": "Hard",
     "category": "Networking Basics",
     "explanation": "Routers can forward ordinary traffic while limiting ICMP or other diagnostic responses."
   },
   {
-    "question": "Which transport protocol establishes a connection and retransmits lost data?",
+    "question": "A TCP connection's receive window is advertised as zero. What does this indicate?",
     "options": [
-      "TCP",
-      "UDP",
-      "ARP",
-      "IP"
+      "No receive buffer space is currently advertised",
+      "The sender's congestion window is always zero",
+      "The connection's negotiated MSS has expired",
+      "The receiver has rejected the destination IP"
     ],
-    "answer": "TCP",
+    "answer": "No receive buffer space is currently advertised",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "TCP provides a reliable ordered byte stream with connection state and retransmission."
+    "explanation": "TCP flow control lets receivers advertise available capacity. A zero window pauses ordinary data transmission until space is advertised."
   },
   {
     "question": "A VoIP call suffers irregular audio gaps despite sufficient average bandwidth. Which metric measures variation in packet arrival delay?",
@@ -582,15 +588,15 @@
     "explanation": "Jitter is variation in packet delay; voice applications are sensitive to it."
   },
   {
-    "question": "True or False: A network's MTU (Maximum Transmission Unit) determines the largest packet size that can be transmitted without fragmentation.",
+    "question": "True or False: Increasing an endpoint's interface MTU guarantees that every link along a routed path can carry equally large IP packets without fragmentation.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "MTU limits packet size on a link; path MTU is limited by the smallest MTU along the path."
+    "explanation": "Path MTU is constrained by the smallest relevant link or tunnel limit; endpoint configuration alone cannot raise the whole path capacity."
   },
   {
     "question": "A network administrator needs to prioritize VoIP traffic over other data on the network. What feature should be configured?",
@@ -606,15 +612,17 @@
     "explanation": "QoS classifies and prioritizes traffic to improve performance for delay-sensitive applications."
   },
   {
-    "question": "True or False: A VPN concentrator is used to terminate VPN connections and manage encryption for remote users.",
+    "question": "A remote-access VPN concentrator reaches its capacity limit during peak demand. What evidence best distinguishes tunnel capacity from a separate WAN bottleneck?",
     "options": [
-      "True",
-      "False"
+      "Concurrent tunnels, concentrator utilization and WAN link utilization",
+      "Only the number of user accounts in the directory",
+      "Only the VPN client's installed version",
+      "Only the certificate expiration date"
     ],
-    "answer": "True",
+    "answer": "Concurrent tunnels, concentrator utilization and WAN link utilization",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "A VPN concentrator terminates and manages multiple VPN tunnels."
+    "explanation": "Compare tunnel count, appliance resource limits and network capacity to locate the actual constraint."
   },
   {
     "question": "An attacker exploits a weakness in a routing protocol to send malicious route updates. What type of attack is this?",
@@ -630,15 +638,15 @@
     "explanation": "Route poisoning injects false routing information, potentially redirecting or disrupting traffic."
   },
   {
-    "question": "True or False: Port security on a switch can restrict access based on MAC address to prevent unauthorized devices from connecting.",
+    "question": "True or False: A switch port configured to allow a single known MAC address provides cryptographic proof of the connected device's identity.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
     "category": "Networking Basics",
-    "explanation": "Port security can restrict learned or configured MAC addresses, but MAC addresses can be spoofed."
+    "explanation": "MAC addresses can be impersonated. Port security restricts observed addresses but does not cryptographically authenticate identity."
   },
   {
     "question": "A network engineer needs to aggregate multiple physical links into a single logical link for redundancy and increased bandwidth. What feature should be used?",

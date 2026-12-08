@@ -7,7 +7,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Dynamic ARP inspection can validate ARP messages against trusted bindings; static entries can protect selected mappings. Correct configuration matters."
   },
   {
     "question": "True or False: Role-Based Access Control (RBAC) assigns permissions based on user attributes like location or department.",
@@ -17,7 +18,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "RBAC derives permissions from roles. ABAC evaluates attributes such as location, device posture and resource classification."
   },
   {
     "question": "True or False: DNSSEC is a protocol used to encrypt DNS queries and responses.",
@@ -27,63 +29,73 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "DNSSEC authenticates signed DNS records without encrypting queries; encrypted DNS transports serve a separate purpose."
   },
   {
-    "question": "True or False: A botnet is a network of infected devices controlled by an attacker.",
+    "question": "A compromised device uses several interchangeable command servers, and blocking one domain does not stop communication. What defensive conclusion follows?",
     "options": [
-      "True",
-      "False"
+      "Investigate alternate infrastructure and contain the device",
+      "One successful domain block establishes eradication",
+      "The device must be using a single fixed command server",
+      "The command servers must be legitimate because they change"
     ],
-    "answer": "True",
+    "answer": "Investigate alternate infrastructure and contain the device",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Botnet infrastructure may be redundant or change over time; endpoint containment and investigation are required rather than relying on a single indicator."
   },
   {
-    "question": "An attacker sends a malicious file that encrypts an organization’s data and demands payment for decryption keys. What type of attack is this?",
+    "question": "A recovery exercise reveals that ransomware can access the backup administrator account. Which change most directly protects the backups?",
     "options": [
-      "Ransomware",
-      "Trojan",
-      "Worm",
-      "Spyware"
+      "Separate backup credentials and enforce protected retention",
+      "Increase production administrator privileges",
+      "Use the same credentials on more backup servers",
+      "Reduce backup logging to improve performance"
     ],
-    "answer": "Ransomware",
+    "answer": "Separate backup credentials and enforce protected retention",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Separate credentials, immutable or offline copies and tested recovery help protect backups from a shared compromise."
   },
   {
-    "question": "Your company needs to secure its email system. The security team decides to use digital signatures for emails. Which cryptographic method should be used to generate the signatures?",
+    "question": "An email sender wants recipients to verify a digital signature. Which key generates the signature in ordinary public-key signing?",
     "options": [
-      "Symmetric Encryption",
-      "Asymmetric Encryption",
-      "Hashing",
-      "Steganography"
+      "Sender's private signing key",
+      "Sender's public verification key",
+      "Recipient's private decryption key",
+      "Recipient's public encryption key"
     ],
-    "answer": "Asymmetric Encryption",
+    "answer": "Sender's private signing key",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Public-key signatures use the sender's private signing key; recipients verify with the corresponding public key. Signing is not simply asymmetric encryption."
   },
   {
-    "question": "An attacker uses stolen credentials to gain access to a privileged account. What type of attack is this?",
+    "question": "A breached account was accessed with a valid stolen password but no evidence of mass credential reuse exists. What classification is justified?",
     "options": [
-      "Privilege Escalation",
-      "Credential Stuffing",
-      "Insider Threat",
-      "Phishing"
+      "Credential compromise",
+      "Confirmed credential stuffing",
+      "Confirmed password spraying",
+      "Confirmed brute-force guessing"
     ],
-    "answer": "Credential Stuffing",
+    "answer": "Credential compromise",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Stolen credential use establishes credential compromise, not the precise acquisition or guessing method."
   },
   {
-    "question": "True or False: Multi-factor authentication (MFA) combines at least two different factors for authentication, such as something you know and something you have.",
+    "question": "A contractor uses a password and a software authenticator on a compromised phone. Which assumption should the access team avoid?",
     "options": [
-      "True",
-      "False"
+      "MFA alone proves the phone and session are trustworthy",
+      "Independent factors improve resistance to password-only attacks",
+      "A compromised authenticator may need revocation",
+      "Device and session risk can affect the access decision"
     ],
-    "answer": "True",
+    "answer": "MFA alone proves the phone and session are trustworthy",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "MFA improves authentication assurance but cannot establish the integrity of an already compromised device or session."
   },
   {
     "question": "True or False: An Advanced Persistent Threat (APT) is a short-term, opportunistic attack targeting random vulnerabilities.",
@@ -93,39 +105,45 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "APTs involve sustained, targeted adversary activity rather than necessarily random short-term attacks."
   },
   {
-    "question": "Your organization’s web server is receiving a high volume of traffic from multiple sources, causing it to crash. What type of attack is likely happening?",
+    "question": "A public web service sees distributed traffic but there is no corroborating evidence of malicious intent. What should the analyst establish?",
     "options": [
-      "DDoS",
-      "Phishing",
-      "Man-in-the-middle",
-      "SQL Injection"
+      "Whether traffic and application evidence indicate abusive demand",
+      "Whether the source count alone proves an attack",
+      "Whether every client uses a public IP address",
+      "Whether the server uses a valid TLS certificate"
     ],
-    "answer": "DDoS",
+    "answer": "Whether traffic and application evidence indicate abusive demand",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A traffic spike may be legitimate or malicious; investigate traffic patterns, service impact and context before classification."
   },
   {
-    "question": "True or False: Encrypting sensitive data in transit protects against eavesdropping attacks.",
+    "question": "A service uses TLS to a proxy, then sends a customer's records through a plaintext message queue. Which assessment is correct?",
     "options": [
-      "True",
-      "False"
+      "Review protection separately on the queue path",
+      "The first TLS connection protects every subsequent copy",
+      "The queue is encrypted because the client used HTTPS",
+      "The service certificate protects all stored messages"
     ],
-    "answer": "True",
+    "answer": "Review protection separately on the queue path",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Transport encryption protects a specific connection; downstream hops and message storage require appropriate controls."
   },
   {
-    "question": "True or False: Zero-day vulnerabilities are flaws in software that are known to the vendor but have not yet been patched.",
+    "question": "True or False: A vulnerability known to the vendor for years automatically becomes a zero-day each time a customer fails to install its patch.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Failure to install a known patch does not create a zero-day. Assess known exploitation and exposure."
   },
   {
     "question": "An attacker intercepts communication between two parties to steal sensitive data. What type of attack is this?",
@@ -137,7 +155,8 @@
     ],
     "answer": "Man-in-the-middle",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "An intermediary can read or alter communications if suitable end-to-end authentication and encryption are absent or defeated."
   },
   {
     "question": "True or False: A firewall configured with a deny-all rule allows traffic unless explicitly blocked.",
@@ -147,7 +166,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A deny-all default rejects traffic unless a separate explicit allow rule applies."
   },
   {
     "question": "A help desk technician receives a call from someone claiming to be a manager who forgot their password. The caller requests immediate access to the system. What type of social engineering attack is this?",
@@ -159,7 +179,8 @@
     ],
     "answer": "Impersonation",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Impersonation uses a false identity or claimed role to manipulate someone. Established verification procedures reduce the risk."
   },
   {
     "question": "True or False: Hashing ensures data confidentiality by encrypting it with a reversible algorithm.",
@@ -169,19 +190,21 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A cryptographic hash maps data to a digest without a decryption operation; it is not confidentiality encryption."
   },
   {
-    "question": "Your security team detects unusual login attempts from multiple locations in a short period. What type of attack might this indicate?",
+    "question": "An identity system flags geographically distant logins minutes apart. What should the analyst do before assigning an attack technique?",
     "options": [
-      "Brute Force",
-      "Credential Stuffing",
-      "Phishing",
-      "Man-in-the-middle"
+      "Check sessions, VPN exits, device context and user activity",
+      "Assume every flagged login is credential stuffing",
+      "Ignore all alerts involving mobile devices",
+      "Reset all company passwords without investigation"
     ],
-    "answer": "Credential Stuffing",
+    "answer": "Check sessions, VPN exits, device context and user activity",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Location anomalies are indicators, not proof of a specific technique. VPNs, travel and inaccurate IP geolocation can affect interpretation."
   },
   {
     "question": "True or False: Transport Layer Security (TLS) provides encryption, integrity, and authentication for secure communications.",
@@ -191,7 +214,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Modern authenticated TLS can protect confidentiality, integrity and peer identity between its endpoints; authentication mode and validation matter."
   },
   {
     "question": "An attacker modifies the MAC address of their device to impersonate another device on the network. What is this technique called?",
@@ -203,7 +227,8 @@
     ],
     "answer": "MAC Spoofing",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "MAC spoofing changes the presented link-layer address; MAC addresses alone are not strong identity credentials."
   },
   {
     "question": "True or False: Social engineering attacks rely on exploiting technical vulnerabilities in systems.",
@@ -213,7 +238,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Social engineering relies on manipulation of people; technical payloads can accompany it."
   },
   {
     "question": "True or False: Network segmentation helps contain the spread of malware within an organization.",
@@ -223,7 +249,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Enforced network segmentation can restrict lateral movement and malware propagation; it does not guarantee containment."
   },
   {
     "question": "True or False: A zero-trust model assumes all devices inside and outside the network are trusted.",
@@ -233,17 +260,19 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Zero trust rejects implicit trust based on location and requires appropriate authentication and authorization."
   },
   {
-    "question": "True or False: Data Loss Prevention (DLP) solutions prevent sensitive data from being shared outside an organization.",
+    "question": "True or False: A DLP deployment guarantees that every unauthorized disclosure is prevented, including channels it cannot inspect.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "DLP coverage and effectiveness depend on configured channels, content visibility and enforcement. Other controls remain necessary."
   },
   {
     "question": "An attacker sends a fraudulent email that appears to come from a trusted source, tricking a user into providing sensitive information. What type of attack is this?",
@@ -255,7 +284,8 @@
     ],
     "answer": "Phishing",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Phishing uses deceptive messages or destinations to induce disclosure or unsafe actions; apparent trusted origin is not proof of legitimacy."
   },
   {
     "question": "True or False: Security Information and Event Management (SIEM) systems automate vulnerability remediation.",
@@ -265,7 +295,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "SIEM primarily collects and correlates security events; remediation may require people or integrated automation."
   },
   {
     "question": "True or False: An insider threat only refers to malicious employees intentionally harming an organization.",
@@ -275,29 +306,34 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Insider threats can involve intentional or accidental harmful activity by people with authorized or formerly authorized access."
   },
   {
-    "question": "Your organization discovers an outdated SSL certificate on its web server, exposing customer data. What is the best immediate action to take?",
+    "question": "An expired TLS certificate triggers a browser warning. Which statement is justified?",
     "options": [
-      "Renew the SSL certificate",
-      "Inform affected customers",
-      "Switch to a new domain",
-      "Shut down the web server"
+      "Its time validity check failed; investigate and replace it appropriately",
+      "The warning alone proves that customer data was stolen",
+      "The underlying cipher has necessarily been broken",
+      "The server no longer encrypts any connection"
     ],
-    "answer": "Renew the SSL certificate",
+    "answer": "Its time validity check failed; investigate and replace it appropriately",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Expiry can undermine normal certificate validation; it does not itself prove a confidentiality breach."
   },
   {
-    "question": "True or False: A DMZ is designed to isolate public-facing services from the internal network.",
+    "question": "A DMZ server can resolve internal DNS names but must not contact most internal systems. Which control should be reviewed?",
     "options": [
-      "True",
-      "False"
+      "Explicit permitted flows at the DMZ boundary",
+      "The server's public DNS record TTL alone",
+      "Only the external website's certificate expiration",
+      "The DHCP lease duration on the public subnet"
     ],
-    "answer": "True",
+    "answer": "Explicit permitted flows at the DMZ boundary",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Restrict routed access from exposed services to approved internal dependencies. Name resolution alone neither grants nor denies access to internal systems."
   },
   {
     "question": "An attacker compromises a domain name server, redirecting users to a malicious website. What type of attack is this?",
@@ -309,7 +345,8 @@
     ],
     "answer": "DNS Spoofing",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "DNS manipulation can redirect users to an unintended destination; validate resolver responses and infrastructure against trusted records."
   },
   {
     "question": "True or False: The principle of least privilege reduces the attack surface by granting users only the access necessary to perform their job.",
@@ -319,7 +356,8 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Least privilege reduces available actions and resources, limiting potential misuse and compromise impact."
   },
   {
     "question": "True or False: Packet filtering firewalls can inspect the contents of encrypted packets.",
@@ -329,7 +367,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A basic packet-filtering firewall evaluates visible headers and cannot generally inspect encrypted application payloads without appropriate decryption."
   },
   {
     "question": "True or False: Kerberos uses symmetric encryption to secure authentication messages between the client and server.",
@@ -339,19 +378,21 @@
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Kerberos commonly relies on symmetric cryptography and tickets issued by a trusted key distribution centre; some extensions use public-key mechanisms."
   },
   {
-    "question": "An attacker floods a target system with ICMP echo requests, overwhelming it. What type of attack is this?",
+    "question": "An attacker sends spoofed-source ICMP requests to a broadcast network so replies overwhelm the victim. Which historical attack is described?",
     "options": [
+      "Smurf attack",
+      "Ordinary direct ICMP flood",
       "Ping of Death",
-      "SYN Flood",
-      "Smurf Attack",
-      "DNS Amplification"
+      "TCP SYN flood"
     ],
-    "answer": "Smurf Attack",
+    "answer": "Smurf attack",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A Smurf attack uses spoofed-source ICMP requests and broadcast amplification, unlike a direct echo-request flood."
   },
   {
     "question": "True or False: RADIUS encrypts the entire authentication process, including the user password.",
@@ -361,7 +402,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Traditional RADIUS does not encrypt the entire packet; password handling depends on method. Secure transport and deployment choices are important."
   },
   {
     "question": "Your team discovers that a remote code execution vulnerability exists in the software running on a critical server. What is the best mitigation strategy?",
@@ -373,7 +415,8 @@
     ],
     "answer": "Apply the vendor's patch",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Apply a verified vendor fix through an appropriate change process; restrict exposure and monitor while remediation is pending."
   },
   {
     "question": "A security team needs to prove that an audit log has not been altered since collection. Which mechanism offers verifiable integrity against an attacker who can rewrite the storage?",
@@ -396,7 +439,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "IPsec protects IP traffic at the network layer; it supports transport and tunnel modes, which are not OSI transport-layer placement."
   },
   {
     "question": "An attacker uses a fake Wi-Fi hotspot to capture sensitive data from connected devices. What is this attack called?",
@@ -408,7 +452,8 @@
     ],
     "answer": "Evil Twin",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "An evil twin imitates a legitimate wireless access point; validate network identity and authentication certificates."
   },
   {
     "question": "True or False: WEP is considered secure because it uses a static encryption key.",
@@ -418,7 +463,8 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "WEP is obsolete and insecure because of fundamental design weaknesses; use a modern supported wireless security configuration."
   },
   {
     "question": "Your organization implements an intrusion detection system (IDS). During testing, it flags legitimate traffic as malicious. What is this an example of?",
@@ -430,37 +476,43 @@
     ],
     "answer": "False Positive",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A false positive occurs when benign activity is incorrectly classified as malicious."
   },
   {
-    "question": "True or False: A VPN creates a secure connection over a public network by encrypting all transmitted data.",
+    "question": "True or False: A split-tunnel VPN necessarily encrypts traffic that is intentionally routed outside its tunnel.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
+    "difficulty": "Hard",
+    "category": "Security+",
+    "explanation": "Only traffic routed through the protected tunnel receives its VPN protection."
+  },
+  {
+    "question": "Two password hashing systems both use random salts. One uses an inexpensive fast hash and the other an appropriately configured adaptive password hash. Which is more resistant to offline guessing, assuming equal passwords?",
+    "options": [
+      "The adaptive password hash",
+      "The fast hash because its computation finishes sooner",
+      "Both are equally resistant because both use salts",
+      "Neither can be compared without knowing the DNS configuration"
+    ],
+    "answer": "The adaptive password hash",
+    "difficulty": "Hard",
+    "category": "Security+",
+    "explanation": "Salts prevent reusable precomputation, whereas an appropriate work factor increases the cost of each individual password guess."
+  },
+  {
+    "question": "True or False: Stored XSS can originate from unsafe server-side rendering of attacker-controlled data.",
     "options": [
       "True",
       "False"
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Security+"
-  },
-  {
-    "question": "True or False: The use of salt in password hashing protects against rainbow table attacks.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Security+"
-  },
-  {
-    "question": "True or False: Cross-site scripting (XSS) attacks exploit vulnerabilities in client-side code to inject malicious scripts.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "XSS occurs when untrusted data executes in a browser. Vulnerable output can be produced by server-side or client-side code."
   },
   {
     "question": "An attacker uses a compromised IoT device to gain unauthorized access to the rest of the network. What is this an example of?",
@@ -472,17 +524,21 @@
     ],
     "answer": "Lateral Movement",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Lateral movement expands access from an existing compromised identity or system to additional resources."
   },
   {
-    "question": "True or False: Digital certificates provide a mechanism for authenticating the identity of entities over a network.",
+    "question": "An internal service certificate has a trusted issuer and valid dates but lacks the hostname requested by the client. Which decision is correct?",
     "options": [
-      "True",
-      "False"
+      "Reject the identity mismatch",
+      "Accept it because its issuer is trusted",
+      "Accept it because the certificate has not expired",
+      "Use the certificate's serial number as the hostname"
     ],
-    "answer": "True",
+    "answer": "Reject the identity mismatch",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "A valid trust chain and time period do not replace identity verification. The requested identity must match a permitted certificate name."
   },
   {
     "question": "An attacker exploits a vulnerability in the software supply chain to inject malicious code. What is this type of attack called?",
@@ -494,27 +550,32 @@
     ],
     "answer": "Supply Chain Attack",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Supply-chain attacks compromise a trusted supplier, dependency, build or distribution process to reach downstream targets."
   },
   {
-    "question": "True or False: A honeypot is used to actively engage with attackers to gather intelligence.",
+    "question": "A decoy identity is accessible to legitimate security scanners but otherwise never used. How should its alert policy be designed?",
     "options": [
-      "True",
-      "False"
+      "Correlate activity against approved scanners and investigate unexpected use",
+      "Treat every scanner event as a confirmed account compromise",
+      "Disable alerting for every internal source",
+      "Allow the decoy identity to access production data"
     ],
-    "answer": "True",
+    "answer": "Correlate activity against approved scanners and investigate unexpected use",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Decoy alerts are strongest when expected interactions are explicitly accounted for and the decoy cannot expose production assets."
   },
   {
-    "question": "True or False: The use of a VPN prevents all forms of eavesdropping, including on unencrypted protocols.",
+    "question": "True or False: A VPN prevents eavesdropping on unencrypted traffic after it leaves the VPN tunnel endpoint.",
     "options": [
-      "True",
-      "False"
+      "False",
+      "True"
     ],
-    "answer": "True",
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "VPN protection ends at its tunnel endpoint. End-to-end application encryption may still be needed."
   },
   {
     "question": "An attacker intercepts an ongoing session and takes over the connection without the user's knowledge. What is this attack called?",
@@ -526,7 +587,8 @@
     ],
     "answer": "Session Hijacking",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Session hijacking involves unauthorized takeover or reuse of an authenticated session; invalidate affected sessions and investigate."
   },
   {
     "question": "True or False: A vulnerability assessment provides a comprehensive analysis of security gaps, including active exploitation of vulnerabilities.",
@@ -536,16 +598,20 @@
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "Vulnerability assessments identify and evaluate weaknesses; active exploitation is characteristic of some authorized penetration testing, not a required assessment component."
   },
   {
-    "question": "True or False: TLS ensures secure communications by encrypting data between client and server.",
+    "question": "A TLS-terminating load balancer forwards plaintext traffic to a backend over a shared network. Which conclusion is correct?",
     "options": [
-      "True",
-      "False"
+      "The backend leg needs its own protection if confidentiality is required",
+      "Client-side TLS automatically encrypts the backend leg",
+      "The backend inherits the client's session keys automatically",
+      "A valid frontend certificate eliminates all internal interception risk"
     ],
-    "answer": "True",
+    "answer": "The backend leg needs its own protection if confidentiality is required",
     "difficulty": "Hard",
-    "category": "Security+"
+    "category": "Security+",
+    "explanation": "TLS termination ends one protected connection; a separate authenticated TLS connection can protect the backend leg."
   }
 ]

@@ -1,39 +1,42 @@
 [
   {
-    "question": "What attack intercepts communication between two parties?",
+    "question": "A client trusts a compromised certificate authority. Which TLS security property is most directly undermined even if strong encryption is negotiated?",
     "options": [
-      "Man-in-the-Middle Attack",
-      "DDoS Attack",
-      "SQL Injection",
-      "Zero-Day Attack"
+      "Server identity authentication",
+      "Symmetric key length",
+      "TCP retransmission",
+      "Availability of DNS"
     ],
-    "answer": "Man-in-the-Middle Attack",
+    "answer": "Server identity authentication",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Encryption cannot prevent impersonation when a client trusts a fraudulent certificate for the requested identity."
   },
   {
-    "question": "What does the acronym IDS stand for?",
+    "question": "An IDS detects 72 of 90 confirmed attacks and alerts on 18 benign events. What is its recall for attacks?",
     "options": [
-      "Intrusion Detection System",
-      "Internet Data Security",
-      "Information Data Source",
-      "Intrusion Defense Security"
+      "80%",
+      "90%",
+      "72%",
+      "83.3%"
     ],
-    "answer": "Intrusion Detection System",
+    "answer": "80%",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Recall = true positives / (true positives + false negatives) = 72/90 = 80%. False positives affect precision."
   },
   {
-    "question": "What is the primary function of a Public Key Infrastructure (PKI)?",
+    "question": "A root CA is kept offline and intermediate CAs issue service certificates. What is the main security benefit?",
     "options": [
-      "Issuing digital certificates",
-      "Encrypting network traffic",
-      "Detecting intrusions",
-      "Preventing DDoS attacks"
+      "Reduced exposure of the root signing key",
+      "Elimination of certificate expiry",
+      "Automatic trust in every intermediate",
+      "No need for certificate revocation"
     ],
-    "answer": "Issuing digital certificates",
+    "answer": "Reduced exposure of the root signing key",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An offline root limits exposure of the highest trust anchor while intermediates perform routine issuance."
   },
   {
     "question": "What is a zero-day vulnerability?",
@@ -49,16 +52,17 @@
     "explanation": "A zero-day vulnerability is a flaw not yet known to those responsible for fixing it; exploitation is not required for the flaw to exist."
   },
   {
-    "question": "What is SQL Injection?",
+    "question": "A database query incorporates untrusted form input. Which change is strongest against SQL injection?",
     "options": [
-      "Injecting malicious SQL commands",
-      "Hacking encrypted databases",
-      "Deploying a database virus",
-      "Injecting malware into applications"
+      "Bind values using parameterized queries",
+      "Escape HTML before storing input",
+      "Filter only known SQL keywords",
+      "Encrypt the database connection"
     ],
-    "answer": "Injecting malicious SQL commands",
+    "answer": "Bind values using parameterized queries",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Parameterized queries separate query syntax from untrusted values; TLS and output encoding address other risks."
   },
   {
     "question": "What is a buffer overflow attack?",
@@ -74,483 +78,523 @@
     "explanation": "A buffer overflow occurs when data exceeds a buffer's bounds and can corrupt adjacent memory."
   },
   {
-    "question": "Which tool monitors network traffic for suspicious activity?",
+    "question": "A detector has 40 true-positive and 60 false-positive alerts. What is its precision?",
     "options": [
-      "IDS",
-      "VPN",
-      "Firewall",
-      "AES"
+      "40%",
+      "60%",
+      "66.7%",
+      "100%"
     ],
-    "answer": "IDS",
+    "answer": "40%",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Precision is true positives divided by all positive detections: 40/(40+60)."
   },
   {
-    "question": "What does a vulnerability scanner do?",
+    "question": "A scanner rates a vulnerable package as critical, but the application cannot reach the vulnerable feature. How should risk be evaluated?",
     "options": [
-      "Identifies security weaknesses",
-      "Encrypts sensitive files",
-      "Prevents DDoS attacks",
-      "Authenticates users"
+      "Verify reachability, exploit conditions and impact",
+      "Ignore the finding because no incident occurred",
+      "Apply the score unchanged without checking context",
+      "Declare the entire system noncompliant automatically"
     ],
-    "answer": "Identifies security weaknesses",
+    "answer": "Verify reachability, exploit conditions and impact",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Risk depends on technical severity, actual exposure and impact. Validate compensating controls and document treatment."
   },
   {
-    "question": "What is spear phishing?",
+    "question": "A phishing-resistant login is deployed, but an attacker convinces a user to authorize a malicious app. Which remaining risk needs controls?",
     "options": [
-      "A targeted phishing attack",
-      "Malware spread through email",
-      "A brute force attack on credentials",
-      "A social engineering tactic"
+      "Unauthorized delegated application consent",
+      "Offline password cracking only",
+      "Untrusted TLS certificates only",
+      "Physical access to the server"
     ],
-    "answer": "A targeted phishing attack",
+    "answer": "Unauthorized delegated application consent",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Phishing-resistant authentication does not prevent every consent or authorization abuse; restrict and review app permissions."
   },
   {
-    "question": "Which protocol is used to encrypt emails?",
+    "question": "A company requires email confidentiality for recipients and proof of the sender. Which OpenPGP operations are appropriate?",
     "options": [
-      "PGP",
-      "SMTP",
-      "FTP",
-      "HTTP"
+      "Encrypt to recipients and sign with the sender's private key",
+      "Sign with recipient keys and encrypt with a public checksum",
+      "Encrypt with the sender's public key and omit signing",
+      "Hash the message and publish the original plaintext"
     ],
-    "answer": "PGP",
+    "answer": "Encrypt to recipients and sign with the sender's private key",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Encryption and signatures serve different purposes; use recipient encryption keys and a sender-controlled signing key."
   },
   {
-    "question": "What does a honeypot do in cybersecurity?",
+    "question": "A decoy service is accessible from the internet. What is the most important constraint on its design?",
     "options": [
-      "Attracts attackers to detect malicious activities",
-      "Encrypts sensitive data",
-      "Prevents phishing attacks",
-      "Monitors network traffic"
+      "Restrict decoy access to production resources",
+      "Let it share production service credentials",
+      "Allow unrestricted outbound connections",
+      "Disable telemetry to reduce overhead"
     ],
-    "answer": "Attracts attackers to detect malicious activities",
+    "answer": "Restrict decoy access to production resources",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Decoys may be compromised. Isolation, monitored interactions and outbound restrictions protect actual systems."
   },
   {
-    "question": "Which type of attack exploits a software vulnerability before it's patched?",
+    "question": "A vulnerability is publicly known and a fix has been available for months. What is the key risk management issue?",
     "options": [
-      "Zero-Day Attack",
-      "Brute Force Attack",
-      "Phishing",
-      "Spyware"
+      "Exposure to an existing known exploit",
+      "Whether the flaw qualifies as a new zero-day",
+      "Whether the patch changes DNS records",
+      "Whether all historic incidents must be reopened"
     ],
-    "answer": "Zero-Day Attack",
+    "answer": "Exposure to an existing known exploit",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An unpatched known flaw is not automatically a zero-day; assess exploitation, exposure and urgency."
   },
   {
-    "question": "What is the primary purpose of a DMZ in network security?",
+    "question": "A reverse proxy in a DMZ forwards requests to an internal API. Which design limits the impact of proxy compromise?",
     "options": [
-      "Isolating public-facing servers",
-      "Encrypting internal traffic",
-      "Detecting intrusions",
-      "Managing firewalls"
+      "Permit only required backend flows and identities",
+      "Allow unrestricted internal network access",
+      "Trust all requests from the DMZ subnet",
+      "Share backend administrator credentials"
     ],
-    "answer": "Isolating public-facing servers",
+    "answer": "Permit only required backend flows and identities",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A DMZ is a boundary, not a trusted identity. Limit approved flows and require appropriate authentication."
   },
   {
-    "question": "What is the difference between symmetric and asymmetric encryption?",
+    "question": "A cryptographic application uses symmetric encryption and asymmetric key agreement. Why combine them?",
     "options": [
-      "Symmetric uses one key; asymmetric uses two",
-      "Symmetric uses public keys only",
-      "Asymmetric is faster than symmetric",
-      "Symmetric provides higher security"
+      "Efficient bulk encryption with secure key establishment",
+      "Avoid protecting private keys entirely",
+      "Guarantee confidentiality after endpoint compromise",
+      "Replace identity verification with encryption"
     ],
-    "answer": "Symmetric uses one key; asymmetric uses two",
+    "answer": "Efficient bulk encryption with secure key establishment",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Hybrid protocols use symmetric encryption for bulk data and public-key mechanisms for authenticated key establishment where applicable."
   },
   {
-    "question": "What is the purpose of network segmentation?",
+    "question": "A segmented network has separate VLANs but permits unrestricted inter-VLAN routing. What weakness remains?",
     "options": [
-      "Restricting access to critical systems",
-      "Encrypting traffic",
-      "Preventing malware infections",
-      "Detecting phishing emails"
+      "Segmentation lacks enforced access boundaries",
+      "Every VLAN must use the same broadcast domain",
+      "The switches cannot learn MAC addresses",
+      "The network cannot support encrypted traffic"
     ],
-    "answer": "Restricting access to critical systems",
+    "answer": "Segmentation lacks enforced access boundaries",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "VLANs alone do not prevent routed lateral movement; enforce traffic policy at the relevant boundaries."
   },
   {
-    "question": "What is the primary purpose of a security audit?",
+    "question": "An audit samples twenty access reviews; five lack approval evidence. Which conclusion is justified?",
     "options": [
-      "Evaluating system vulnerabilities",
-      "Encrypting sensitive data",
-      "Preventing DDoS attacks",
-      "Blocking phishing emails"
+      "25% of the sampled reviews lack evidence",
+      "25% of all company accesses are unauthorized",
+      "Every access review control is ineffective",
+      "The missing approvals prove credential theft"
     ],
-    "answer": "Evaluating system vulnerabilities",
+    "answer": "25% of the sampled reviews lack evidence",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Sample findings are evidence about the sample; generalization requires an appropriate sampling method."
   },
   {
-    "question": "What is a polymorphic virus?",
+    "question": "A malware family changes its appearance but preserves the same behaviour. Which detection strategy complements static signatures?",
     "options": [
-      "A virus that changes its code to avoid detection",
-      "A virus that targets multiple systems simultaneously",
-      "A virus that encrypts its payload",
-      "A virus that spreads through email"
+      "Behavioural and execution telemetry",
+      "Exact filename matching alone",
+      "A fixed file-size allowlist",
+      "Disabling process monitoring"
     ],
-    "answer": "A virus that changes its code to avoid detection",
+    "answer": "Behavioural and execution telemetry",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Polymorphic malware can change its representation. Behavioural telemetry can reveal consistent execution patterns."
   },
   {
-    "question": "What is the main goal of an Advanced Persistent Threat (APT)?",
+    "question": "An adversary repeatedly regains access after compromised passwords are reset. What should the incident team investigate?",
     "options": [
-      "Stealing sensitive information over time",
-      "Disrupting services",
-      "Encrypting user data for ransom",
-      "Intercepting network traffic"
+      "Persistence and other compromised identities",
+      "Only the most recent password length",
+      "Only the first endpoint's antivirus status",
+      "The number of reported phishing messages alone"
     ],
-    "answer": "Stealing sensitive information over time",
+    "answer": "Persistence and other compromised identities",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Persistent adversaries may retain alternate credentials, tokens or access paths. Scope and eradicate the underlying footholds."
   },
   {
-    "question": "What is a zero-trust security model?",
+    "question": "An access policy trusts all devices on a corporate subnet. Which change aligns best with zero trust?",
     "options": [
-      "A model that assumes no user or device is inherently trusted",
-      "A model that blocks all access by default",
-      "A model focused on endpoint protection",
-      "A model that requires encrypted data transfer"
+      "Verify identity, device and resource-specific permissions",
+      "Move every resource onto that subnet",
+      "Replace all user identities with shared accounts",
+      "Allow unrestricted traffic from managed IP ranges"
     ],
-    "answer": "A model that assumes no user or device is inherently trusted",
+    "answer": "Verify identity, device and resource-specific permissions",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Zero trust does not confer implicit trust based on network location; use explicit authorization and context."
   },
   {
-    "question": "Which cybersecurity tool provides a visual representation of network activity?",
+    "question": "A SIEM dashboard reports fewer events after a collector outage. What should the analyst establish before claiming reduced threats?",
     "options": [
-      "SIEM",
-      "Firewall",
-      "VPN",
-      "DMZ"
+      "Whether telemetry coverage remained comparable",
+      "Whether the dashboard uses the same colour",
+      "Whether analysts closed the same number of tickets",
+      "Whether log archives were compressed"
     ],
-    "answer": "SIEM",
+    "answer": "Whether telemetry coverage remained comparable",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Missing collection creates blind spots and can reduce apparent event volume independently of threat activity."
   },
   {
-    "question": "What is the role of a Security Information and Event Management (SIEM) system?",
+    "question": "Two SIEM alerts appear related but their source clocks differ by eight minutes. What should happen before reconstructing the timeline?",
     "options": [
-      "To aggregate and analyze security data",
-      "To block malware in real-time",
-      "To encrypt network traffic",
-      "To scan devices for vulnerabilities"
+      "Establish clock offsets and normalize timestamps",
+      "Order events by ingestion time alone",
+      "Treat the latest received event as the first action",
+      "Discard both sources because timestamps differ"
     ],
-    "answer": "To aggregate and analyze security data",
+    "answer": "Establish clock offsets and normalize timestamps",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Source time, ingestion time and known clock offsets must be distinguished to reconstruct events accurately."
   },
   {
-    "question": "What is a rootkit?",
+    "question": "A suspected rootkit may compromise the tools used to inspect the host. Which evidence source improves confidence?",
     "options": [
-      "A type of malware that hides its presence",
-      "A system recovery tool",
-      "A type of encryption software",
-      "A firewall component"
+      "Trusted external acquisition and independent telemetry",
+      "Only the host's ordinary process list",
+      "A new antivirus report from the same compromised OS",
+      "The user's account of recent software updates alone"
     ],
-    "answer": "A type of malware that hides its presence",
+    "answer": "Trusted external acquisition and independent telemetry",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A privileged compromise can undermine local evidence; independent telemetry and trusted forensic methods improve assurance."
   },
   {
-    "question": "What is a mantrap in physical security?",
+    "question": "A secure facility uses two interlocked doors and individual identity verification. Which residual risk must still be considered?",
     "options": [
-      "A physical security mechanism for controlled access",
-      "A type of intrusion detection system",
-      "A malware removal tool",
-      "A firewall rule for network segmentation"
+      "Tailgating or misuse of authorized access",
+      "Automatic disclosure of encrypted network packets",
+      "Inability to log physical entry events",
+      "Elimination of all insider threats"
     ],
-    "answer": "A physical security mechanism for controlled access",
+    "answer": "Tailgating or misuse of authorized access",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A controlled entrance reduces unauthorized entry but requires operational safeguards, monitoring and individual access checks."
   },
   {
-    "question": "What does endpoint detection and response (EDR) focus on?",
+    "question": "EDR shows suspicious execution but the affected server is business-critical. Which containment approach is best?",
     "options": [
-      "Detecting and responding to threats on devices",
-      "Encrypting all communications",
-      "Blocking phishing emails",
-      "Monitoring server performance"
+      "Coordinate proportionate isolation with incident owners",
+      "Reboot immediately without preserving evidence",
+      "Disable monitoring to avoid service disruption",
+      "Wait until scheduled maintenance regardless of risk"
     ],
-    "answer": "Detecting and responding to threats on devices",
+    "answer": "Coordinate proportionate isolation with incident owners",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Containment should balance risk, evidence preservation, dependencies and business impact through authorized incident procedures."
   },
   {
-    "question": "What is a phishing kit?",
+    "question": "A phishing site uses the organization's branding and a lookalike domain. Which control most directly reduces successful credential relay?",
     "options": [
-      "A set of tools used by attackers to automate phishing campaigns",
-      "A recovery tool for email accounts",
-      "A cryptographic algorithm",
-      "A type of intrusion detection system"
+      "Origin-bound phishing-resistant authentication",
+      "More frequent password rotation alone",
+      "A longer email retention period",
+      "An ordinary IP address allowlist for mail"
     ],
-    "answer": "A set of tools used by attackers to automate phishing campaigns",
+    "answer": "Origin-bound phishing-resistant authentication",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Origin-bound authenticators resist use at an impostor origin. Mail and domain controls provide complementary protection."
   },
   {
-    "question": "What is the purpose of a honeynet?",
+    "question": "A honeynet records outbound connections to a legitimate cloud service. What is the justified first conclusion?",
     "options": [
-      "To lure attackers into a controlled environment",
-      "To encrypt all network traffic",
-      "To scan for vulnerabilities",
-      "To block unauthorized users"
+      "Investigate the activity and restrict unauthorized egress",
+      "All cloud service customers are compromised",
+      "Every connection is definitely attacker-controlled",
+      "The decoy has no need for containment"
     ],
-    "answer": "To lure attackers into a controlled environment",
+    "answer": "Investigate the activity and restrict unauthorized egress",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Decoy telemetry is evidence, not definitive attribution. Validate context and contain risky outbound activity."
   },
   {
-    "question": "What is the purpose of an air-gapped system?",
+    "question": "An isolated system accepts maintenance updates from external contractors. Which risk remains even without internet connectivity?",
     "options": [
-      "To isolate a device from external networks for security",
-      "To monitor physical access",
-      "To encrypt email communications",
-      "To block unauthorized logins"
+      "Supply-chain and media-based compromise",
+      "Direct internet access from all public hosts",
+      "Automatic DNS cache poisoning from remote resolvers",
+      "Guaranteed prevention of unauthorized changes"
     ],
-    "answer": "To isolate a device from external networks for security",
+    "answer": "Supply-chain and media-based compromise",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Physical isolation reduces network exposure but transfer media, suppliers and insiders remain potential threats."
   },
   {
-    "question": "What is a rainbow table attack?",
+    "question": "A leaked password database contains unique salts and adaptive hashes. Why are precomputed tables less useful?",
     "options": [
-      "An attack using precomputed hashes to crack passwords",
-      "A phishing attack on cloud systems",
-      "An exploit targeting outdated SSL certificates",
-      "A brute force attack on encrypted data"
+      "Each salt requires different precomputation",
+      "Salting encrypts the entire database",
+      "The hash output becomes a private key",
+      "Salts prevent all offline password guesses"
     ],
-    "answer": "An attack using precomputed hashes to crack passwords",
+    "answer": "Each salt requires different precomputation",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Unique salts prevent reuse of precomputed hashes across accounts. A costly password hash also slows guessing."
   },
   {
-    "question": "What does the term 'zero-day exploit' mean?",
+    "question": "A vendor patch is unavailable but a validated mitigation blocks the exploitable feature. What is the next risk decision?",
     "options": [
-      "An exploit for a vulnerability not yet patched",
-      "An exploit used after a patch is released",
-      "An exploit targeting outdated software",
-      "An exploit that spreads via email"
+      "Track residual risk and the permanent fix",
+      "Treat mitigation as proof of eradication",
+      "Close all monitoring alerts permanently",
+      "Remove every affected asset from inventory"
     ],
-    "answer": "An exploit for a vulnerability not yet patched",
+    "answer": "Track residual risk and the permanent fix",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A compensating control can reduce risk without removing the flaw. Monitor effectiveness and coordinate a permanent fix."
   },
   {
-    "question": "What is the purpose of a Bastion host?",
+    "question": "A jump host is the only route to critical infrastructure. Which additional safeguard reduces abuse by compromised administrators?",
     "options": [
-      "To act as a secure entry point to a network",
-      "To encrypt network traffic",
-      "To block phishing attempts",
-      "To manage patch deployments"
+      "Individual privileged sessions and audited authorization",
+      "A shared administrator account for convenience",
+      "Direct unrestricted access to every target",
+      "Unrecorded sessions with long-lived credentials"
     ],
-    "answer": "To act as a secure entry point to a network",
+    "answer": "Individual privileged sessions and audited authorization",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Individual identities, least privilege and protected session records limit abuse and support accountability."
   },
   {
-    "question": "What does a forensic investigation in cybersecurity involve?",
+    "question": "An investigator obtains volatile memory and a disk image. Which record supports defensible evidence handling?",
     "options": [
-      "Analyzing systems to determine the cause of a breach",
-      "Blocking malicious traffic",
-      "Encrypting sensitive data",
-      "Monitoring endpoint activity"
+      "Acquisition method, timestamps, hashes and custody",
+      "Only the affected device's serial number",
+      "Only the final incident summary",
+      "A copy of the user's password"
     ],
-    "answer": "Analyzing systems to determine the cause of a breach",
+    "answer": "Acquisition method, timestamps, hashes and custody",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Forensic records document provenance, integrity, transfers and access; volatile evidence may change during acquisition."
   },
   {
-    "question": "Your organization’s database logs show repeated failed login attempts from a single IP address outside business hours. What should the immediate action be?",
+    "question": "Database logs show failed administrator logins from a shared corporate NAT address. Why might an immediate broad IP block be inappropriate?",
     "options": [
-      "Blacklist the IP address at the firewall",
-      "Increase monitoring on the database server",
-      "Alert all database users to change their passwords",
-      "Run a vulnerability scan on the server"
+      "It could disrupt legitimate users behind the same address",
+      "Failed logins prove the database is encrypted",
+      "Blocking an IP always revokes stolen sessions",
+      "NAT prevents any useful investigation"
     ],
-    "answer": "Blacklist the IP address at the firewall",
+    "answer": "It could disrupt legitimate users behind the same address",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Validate the activity and use proportionate controls; shared IP addresses do not uniquely identify a user."
   },
   {
-    "question": "An attacker compromises a third-party vendor with access to your internal systems. What is the best mitigation strategy to limit future risks?",
+    "question": "A supplier needs support access to one service. Which approach limits exposure if the supplier is compromised?",
     "options": [
-      "Implement zero-trust policies",
-      "Revoke all vendor access immediately",
-      "Rotate all user passwords",
-      "Add more antivirus solutions"
+      "Time-bounded access to that service with individual identities",
+      "Permanent network access with one shared account",
+      "Trust every system from the supplier's address range",
+      "Allow direct database administration for all contractors"
     ],
-    "answer": "Implement zero-trust policies",
+    "answer": "Time-bounded access to that service with individual identities",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Scope and duration limits plus individual authentication reduce the blast radius of supplier compromise."
   },
   {
-    "question": "During an incident response, malware is found communicating with an external IP. What should your team prioritize?",
+    "question": "A confirmed infected endpoint contacts a known malicious destination. Which response preserves business and forensic context?",
     "options": [
-      "Block the external IP address",
-      "Perform memory analysis on affected systems",
-      "Quarantine the infected systems",
-      "Identify similar traffic in network logs"
+      "Isolate it through the approved incident procedure",
+      "Delete every local file before recording evidence",
+      "Allow the connection to continue indefinitely",
+      "Disable detection on unrelated endpoints"
     ],
-    "answer": "Quarantine the infected systems",
+    "answer": "Isolate it through the approved incident procedure",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Approved isolation limits spread or further communication while enabling investigation and evidence preservation."
   },
   {
-    "question": "Your organization suspects an insider threat. Logs reveal unusual data downloads at night. What security measure can reduce this risk in the future?",
+    "question": "Unusual downloads by an authorized user could reflect a new business task. Which evidence helps distinguish misuse?",
     "options": [
-      "Implement least privilege access",
-      "Increase physical security controls",
-      "Use honeypots to detect malicious activity",
-      "Monitor all employees’ social media accounts"
+      "Compare access scope, data volume and approved business need",
+      "Treat all activity outside office hours as malicious",
+      "Assume managers are exempt from review",
+      "Immediately publish the user's identity"
     ],
-    "answer": "Implement least privilege access",
+    "answer": "Compare access scope, data volume and approved business need",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Context matters in insider-risk investigations; use authorized evidence and respect privacy."
   },
   {
-    "question": "An external penetration tester reports a critical unpatched vulnerability in your web application. What should be your first step?",
+    "question": "A critical web finding has no available patch. Which condition makes a WAF rule a suitable interim control?",
     "options": [
-      "Deploy a virtual patch at the firewall",
-      "Disable the application temporarily",
-      "Test the patch in a staging environment",
-      "Notify all affected customers"
+      "It demonstrably blocks the relevant exploit path",
+      "Every WAF guarantees protection against every flaw",
+      "It replaces the need for application remediation",
+      "It works even when traffic bypasses the WAF"
     ],
-    "answer": "Deploy a virtual patch at the firewall",
+    "answer": "It demonstrably blocks the relevant exploit path",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Virtual patching is appropriate only when coverage and effectiveness are validated, with a permanent remediation plan."
   },
   {
-    "question": "A team member receives an email requesting urgent wire transfer approval. What is the most likely attack being attempted?",
+    "question": "An invoice request is sent from a compromised legitimate supplier mailbox. Why might domain authentication pass?",
     "options": [
-      "Business Email Compromise (BEC)",
-      "Man-in-the-middle",
-      "DNS Spoofing",
-      "Privilege Escalation"
+      "The message can originate from an authorized sending system",
+      "DMARC validates the requested bank account",
+      "SPF proves the human sender's intent",
+      "DKIM checks business authorization"
     ],
-    "answer": "Business Email Compromise (BEC)",
+    "answer": "The message can originate from an authorized sending system",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Email domain authentication does not guarantee message intent or account integrity. Independently verify payment changes."
   },
   {
-    "question": "Your organization identifies shadow IT services being used by employees. What is the best approach to reduce this risk?",
+    "question": "Unapproved SaaS adoption is driven by lack of a suitable internal tool. Which response balances risk and business needs?",
     "options": [
-      "Deploy a CASB (Cloud Access Security Broker)",
-      "Block all unauthorized cloud traffic",
-      "Increase awareness training",
-      "Disable employee administrative privileges"
+      "Assess requirements and offer a controlled alternative",
+      "Block all internet access without consultation",
+      "Ignore unsanctioned services if they are popular",
+      "Share a single account across every service"
     ],
-    "answer": "Deploy a CASB (Cloud Access Security Broker)",
+    "answer": "Assess requirements and offer a controlled alternative",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Discovery and policy enforcement help, but sustainable shadow IT management also addresses legitimate needs."
   },
   {
-    "question": "Your SIEM alerts you to unusual file transfers to an external server. What is the best immediate action?",
+    "question": "A SIEM flags a large transfer to a sanctioned backup provider. Which evidence is required before classifying it as exfiltration?",
     "options": [
-      "Block the external server",
-      "Quarantine the affected endpoints",
-      "Alert the end users involved",
-      "Perform a full network scan"
+      "Job schedule, data scope and approved destination",
+      "Transfer volume compared with yesterday alone",
+      "Destination reputation without reviewing the job",
+      "Time of transfer compared with office hours"
     ],
-    "answer": "Quarantine the affected endpoints",
+    "answer": "Job schedule, data scope and approved destination",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "High-volume transfers may be legitimate. Correlate operational context, identities, destinations and data sensitivity."
   },
   {
-    "question": "A phishing campaign successfully installs ransomware on an employee’s device. What should be your first response?",
+    "question": "A ransomware endpoint has access to a writable backup share. What additional containment action reduces risk to recovery data?",
     "options": [
-      "Disconnect the infected device from the network",
-      "Pay the ransom immediately",
-      "Update all endpoint antivirus systems",
-      "Block all email communication temporarily"
+      "Restrict affected credentials and protect backup access",
+      "Mount every backup on the infected device",
+      "Delete backup logs to free capacity",
+      "Suspend every backup retention policy"
     ],
-    "answer": "Disconnect the infected device from the network",
+    "answer": "Restrict affected credentials and protect backup access",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Protect backup credentials and recovery infrastructure during containment to preserve clean recovery options."
   },
   {
-    "question": "An attacker uses a compromised smart thermostat as an entry point to your network. What is the best way to reduce this risk?",
+    "question": "An IoT segment needs outbound access only to a management service. Which policy limits its use as a pivot?",
     "options": [
-      "Isolate IoT devices on a separate network",
-      "Disable remote access to the thermostat",
-      "Encrypt all internal network traffic",
-      "Rotate passwords for all IoT devices regularly"
+      "Deny other inter-segment flows by default",
+      "Permit all internal traffic but restrict DNS",
+      "Share the corporate administrator account",
+      "Use an identical subnet for IoT and servers"
     ],
-    "answer": "Isolate IoT devices on a separate network",
+    "answer": "Deny other inter-segment flows by default",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Explicitly permitted management flows restrict unnecessary east-west access and reduce pivot opportunities."
   },
   {
-    "question": "Your team identifies unusual outbound traffic from a database server. What is the first step to investigate the issue?",
+    "question": "An unusual database transfer occurs using a valid service identity. Which evidence helps identify its origin?",
     "options": [
-      "Check server logs for unauthorized access",
-      "Restart the server to clear connections",
-      "Notify all database users",
-      "Run a full antivirus scan on the server"
+      "Query audit records and service-account activity",
+      "Only the database server's public DNS entry",
+      "Only its patch installation date",
+      "The number of user interface errors"
     ],
-    "answer": "Check server logs for unauthorized access",
+    "answer": "Query audit records and service-account activity",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Database and identity audit records can establish what was accessed, by whom and from where, subject to logging coverage."
   },
   {
-    "question": "A user accidentally sends sensitive files to the wrong email address. What is the most effective way to prevent this in the future?",
+    "question": "A DLP rule blocks customer data sent externally but permits approved encrypted transfers. What should be measured?",
     "options": [
-      "Implement Data Loss Prevention (DLP) policies",
-      "Disable all file attachments in email",
-      "Use end-to-end email encryption",
-      "Limit email use during work hours"
+      "Policy coverage, false positives and justified exceptions",
+      "Only the number of blocked messages",
+      "Whether every external email is prevented",
+      "Whether all internal messages are archived"
     ],
-    "answer": "Implement Data Loss Prevention (DLP) policies",
+    "answer": "Policy coverage, false positives and justified exceptions",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Effective DLP must balance protection with authorized workflows and assess actual detection coverage."
   },
   {
-    "question": "An attacker compromises your organization’s private key. What should you prioritize immediately?",
+    "question": "A service's TLS private key is stolen. What response addresses future trust and exposure?",
     "options": [
-      "Revoke the compromised certificate",
-      "Update all cryptographic libraries",
-      "Generate a new root key",
-      "Notify affected customers"
+      "Revoke and replace affected key material; assess exposure",
+      "Renew the certificate using the same stolen key",
+      "Disable all certificate validation temporarily",
+      "Keep the key until its scheduled expiration"
     ],
-    "answer": "Revoke the compromised certificate",
+    "answer": "Revoke and replace affected key material; assess exposure",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Compromised credentials require replacement and revocation as applicable; impact depends on protocol and key use."
   },
   {
-    "question": "Your company needs to identify and mitigate risks from third-party software vendors. What is the best approach?",
+    "question": "A supplier's security questionnaire is satisfactory but a critical dependency is unmonitored. What additional assurance is useful?",
     "options": [
-      "Conduct regular vendor security assessments",
-      "Block third-party access by default",
-      "Limit vendor privileges to low-level systems",
-      "Require vendors to use company hardware"
+      "Evidence-based review and ongoing dependency monitoring",
+      "Assume the questionnaire eliminates supply-chain risk",
+      "Replace every vendor with the cheapest provider",
+      "Trust only the supplier's marketing statements"
     ],
-    "answer": "Conduct regular vendor security assessments",
+    "answer": "Evidence-based review and ongoing dependency monitoring",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Supplier assurance requires risk-based evidence, contractual requirements and ongoing monitoring where appropriate."
   },
   {
-    "question": "Your organization identifies unauthorized API access attempts. What is the best strategy to secure APIs?",
+    "question": "An API authenticates users but permits access to objects belonging to other accounts. Which control is missing?",
     "options": [
-      "Enforce strong authentication for API access",
-      "Disable APIs until the issue is resolved",
-      "Rotate API keys weekly",
-      "Increase the server's timeout settings"
+      "Object-level authorization",
+      "Transport encryption only",
+      "Password complexity only",
+      "DNS response validation"
     ],
-    "answer": "Enforce strong authentication for API access",
+    "answer": "Object-level authorization",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Authentication proves identity; each requested resource needs authorization to prevent cross-account access."
   }
 ]

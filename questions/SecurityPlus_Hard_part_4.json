@@ -1,203 +1,354 @@
 [
-
   {
-    "question": "What is a key component of a zero-trust architecture?",
-    "options": [ "Open access policies", "Implicit trust for internal users", "Continuous authentication and authorization", "Trust based on location" ],
-    "answer": "Continuous authentication and authorization",
+    "question": "A zero-trust policy must react to changed device compliance during a session. Which capability supports that requirement?",
+    "options": [
+      "Context-aware reassessment of access",
+      "Permanent access after initial sign-in",
+      "Implicit trust in internal IP ranges",
+      "Unrestricted access for enrolled devices"
+    ],
+    "answer": "Context-aware reassessment of access",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Zero trust supports ongoing assessment based on relevant identity, resource and device signals; implementation depends on policy and platform."
   },
   {
     "question": "Which of these is NOT part of the shared responsibility model in cloud security?",
-    "options": [ "Data classification by the customer", "Physical hardware security by the cloud provider", "User account management by the customer", "Network cabling maintenance by the customer" ],
+    "options": [
+      "Data classification by the customer",
+      "Physical hardware security by the cloud provider",
+      "User account management by the customer",
+      "Network cabling maintenance by the customer"
+    ],
     "answer": "Network cabling maintenance by the customer",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "In a managed IaaS service, providers typically manage physical facilities and underlying hardware. Customers manage guest configuration and data under their service agreement."
   },
   {
-    "question": "What is a benefit of using containerization in cloud environments?",
-    "options": [ "No need for patching software", "Increased isolation between applications", "Complete removal of insider threats", "Replacement of physical hardware" ],
-    "answer": "Increased isolation between applications",
+    "question": "Containers share a host kernel in typical deployments. Which configuration most directly reduces container escape impact?",
+    "options": [
+      "Restrict privileges and sensitive host mounts",
+      "Run every container as privileged root",
+      "Share the host's management socket with all containers",
+      "Disable isolation between workloads"
+    ],
+    "answer": "Restrict privileges and sensitive host mounts",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Container isolation depends on namespaces, permissions, kernel security and runtime configuration; privileged containers weaken boundaries."
   },
   {
     "question": "Which of the following is a redundancy strategy where data is continuously replicated to another location?",
-    "options": [ "Warm site", "Hot site", "Real-time mirroring", "Cold site" ],
+    "options": [
+      "Warm site",
+      "Hot site",
+      "Real-time mirroring",
+      "Cold site"
+    ],
     "answer": "Real-time mirroring",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Real-time mirroring replicates changes to another location. It can also replicate corruption, so independent recoverable backups remain necessary."
   },
   {
     "question": "A security guard notices an intruder on the premises and alerts the control room. What type of security control is this?",
-    "options": [ "Detective", "Preventive", "Corrective", "Compensating" ],
+    "options": [
+      "Detective",
+      "Preventive",
+      "Corrective",
+      "Compensating"
+    ],
     "answer": "Detective",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A guard noticing and reporting unauthorized entry performs a detective function. The same guard may also serve preventive or deterrent roles."
   },
   {
     "question": "Which authentication method combines multiple factors such as passwords and biometrics?",
-    "options": [ "Single Sign-On", "Two-Factor Authentication", "Biometric Login", "Password Management" ],
+    "options": [
+      "Single Sign-On",
+      "Two-Factor Authentication",
+      "Biometric Login",
+      "Password Management"
+    ],
     "answer": "Two-Factor Authentication",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Two-factor authentication combines two distinct factor types, not simply two credentials of the same kind."
   },
   {
     "question": "Which role is typically responsible for ensuring effective use of new and emerging IT products and solutions to achieve business goals?",
-    "options": [ "Chief Security Officer (CSO)", "Chief Technology Officer (CTO)", "Chief Information Officer (CIO)", "Information Systems Security Officer (ISSO)" ],
+    "options": [
+      "Chief Security Officer (CSO)",
+      "Chief Technology Officer (CTO)",
+      "Chief Information Officer (CIO)",
+      "Information Systems Security Officer (ISSO)"
+    ],
     "answer": "Chief Technology Officer (CTO)",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Technology leadership responsibilities vary by organization; a CTO typically guides technology strategy and its alignment with business objectives."
   },
-
   {
-    "question": "Which of the following scenarios describes a compensating security control?",
-    "options": [ "Using a backup generator during a power outage", "Installing antivirus software", "Conducting regular security awareness training", "Using an encrypted USB drive to store sensitive data instead of upgrading the secure network" ],
-    "answer": "Using an encrypted USB drive to store sensitive data instead of upgrading the secure network",
+    "question": "A legacy application cannot support the mandated MFA control. Which is the strongest compensating-control proposal?",
+    "options": [
+      "Restrict access through an approved MFA-protected gateway and assess residual risk",
+      "Use an unrelated encryption control without measuring the original risk",
+      "Grant all users permanent access until the application is replaced",
+      "Document an exception without any mitigating safeguard"
+    ],
+    "answer": "Restrict access through an approved MFA-protected gateway and assess residual risk",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A compensating control addresses the original control objective with an alternative that is risk assessed and validated."
   },
-
   {
-    "question": "A network administrator configures a firewall to block all traffic except for ports 80 and 443. What type of security principle does this represent?",
-    "options": [ "Least Privilege", "Implicit Deny", "Defense in Depth", "Zero Trust" ],
-    "answer": "Implicit Deny",
+    "question": "An ACL allows only explicitly approved web traffic and denies unmatched requests. Which policy is applied?",
+    "options": [
+      "Default deny",
+      "Default permit",
+      "Implicit trust",
+      "Risk acceptance"
+    ],
+    "answer": "Default deny",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Default deny rejects unmatched requests; explicit exceptions allow only intended flows."
   },
   {
     "question": "Which of the following threat actors is most likely to have significant resources and funding?",
-    "options": [ "Hacktivists", "Insider Threats", "Nation-States", "Script Kiddies" ],
+    "options": [
+      "Hacktivists",
+      "Insider Threats",
+      "Nation-States",
+      "Script Kiddies"
+    ],
     "answer": "Nation-States",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Nation-state actors may have substantial resources, but attribution cannot be made from resources alone; criminal groups can also be well resourced."
   },
   {
-    "question": "An attacker gains access to a system by exploiting a vulnerability in unpatched software. Which attack type best describes this scenario?",
-    "options": [ "Phishing", "Man-in-the-Middle", "Zero-Day Exploit", "Brute Force" ],
-    "answer": "Zero-Day Exploit",
+    "question": "An exploit targets software for which a vendor patch was published last year. Which classification is supported?",
+    "options": [
+      "Exploitation of a known vulnerability",
+      "A zero-day exploit by definition",
+      "A false-positive detection by definition",
+      "An insider attack by definition"
+    ],
+    "answer": "Exploitation of a known vulnerability",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Exploitation of unpatched software does not establish a zero-day; determine the disclosure and patch timeline."
   },
   {
     "question": "Which of the following is an example of physical security control?",
-    "options": [ "Firewall", "Biometric scanner", "Antivirus software", "Encryption" ],
+    "options": [
+      "Firewall",
+      "Biometric scanner",
+      "Antivirus software",
+      "Encryption"
+    ],
     "answer": "Biometric scanner",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A biometric reader controlling access to a restricted room is a physical access control implemented using technology; classification may depend on the framework."
   },
-
   {
-    "question": "A user unknowingly downloads malicious software from an email attachment. What is the primary attack vector in this scenario?",
-    "options": [ "Phishing", "Social Engineering", "Drive-By Download", "Insider Threat" ],
-    "answer": "Phishing",
+    "question": "A malicious attachment arrives via email. Which delivery vector is established by that evidence?",
+    "options": [
+      "Email attachment",
+      "Physical access to the server",
+      "An exposed remote desktop service",
+      "A compromised software update channel"
+    ],
+    "answer": "Email attachment",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "The delivery vector is the email attachment. Phishing may be involved, but deception requires additional evidence."
   },
   {
     "question": "Which of the following technologies is used to securely segregate virtual machines on the same host?",
-    "options": [ "VPN", "Hypervisor", "Firewall", "Sandbox" ],
+    "options": [
+      "VPN",
+      "Hypervisor",
+      "Firewall",
+      "Sandbox"
+    ],
     "answer": "Hypervisor",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A hypervisor manages and isolates virtual machines on shared physical hardware. Patching and secure management are important to that boundary."
   },
   {
     "question": "A company performs regular security audits to identify vulnerabilities and improve defenses. Which type of security control does this represent?",
-    "options": [ "Detective", "Preventive", "Corrective", "Deterrent" ],
+    "options": [
+      "Detective",
+      "Preventive",
+      "Corrective",
+      "Deterrent"
+    ],
     "answer": "Detective",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Security audits detect control gaps by evaluating evidence against criteria. Corrective actions follow findings."
   },
   {
     "question": "What is the main purpose of implementing a jump box in a network?",
-    "options": [ "To isolate and secure access to critical systems", "To serve as a firewall for remote connections", "To monitor network traffic", "To act as a backup server" ],
+    "options": [
+      "To isolate and secure access to critical systems",
+      "To serve as a firewall for remote connections",
+      "To monitor network traffic",
+      "To act as a backup server"
+    ],
     "answer": "To isolate and secure access to critical systems",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A jump host provides a controlled management path to otherwise restricted resources; individual identities and auditing strengthen it."
   },
-
   {
     "question": "Which security control is primarily designed to limit the scope of lateral movement within a compromised network?",
-    "options": [ "Network segmentation", "Firewall rules", "Access control lists (ACLs)", "SIEM solutions" ],
+    "options": [
+      "Network segmentation",
+      "Firewall rules",
+      "Access control lists (ACLs)",
+      "SIEM solutions"
+    ],
     "answer": "Network segmentation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Enforced segmentation limits unauthorized movement between zones; combine it with appropriate host and identity controls."
   },
   {
-    "question": "What is the primary weakness of certificate revocation lists (CRLs) compared to OCSP?",
-    "options": [ "CRLs are not cryptographically secure", "CRLs require periodic downloads", "CRLs only work with self-signed certificates", "CRLs cannot handle wildcard certificates" ],
-    "answer": "CRLs require periodic downloads",
+    "question": "A client uses a certificate revocation list fetched yesterday. Which limitation matters if a certificate was revoked today?",
+    "options": [
+      "The cached list may not contain the new revocation",
+      "The CRL necessarily discloses private signing keys",
+      "Revocation lists cannot be signed",
+      "The certificate becomes permanently trusted"
+    ],
+    "answer": "The cached list may not contain the new revocation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "CRL freshness depends on update and retrieval schedules; OCSP can provide status queries but also has availability and caching considerations."
   },
   {
     "question": "Which attack method manipulates the ARP cache of a target to intercept or modify network traffic?",
-    "options": [ "Man-in-the-Middle (MitM)", "DNS spoofing", "ARP poisoning", "MAC flooding" ],
+    "options": [
+      "Man-in-the-Middle (MitM)",
+      "DNS spoofing",
+      "ARP poisoning",
+      "MAC flooding"
+    ],
     "answer": "ARP poisoning",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "ARP poisoning introduces misleading IPv4-to-MAC mappings on a local network. Trusted binding inspection and authenticated higher-layer protocols can reduce risk."
   },
   {
-    "question": "Which secure protocol is recommended for synchronizing time across secure environments?",
-    "options": [ "SNMPv3", "NTPv4 with authentication", "HTTPS", "IPSec" ],
-    "answer": "NTPv4 with authentication",
+    "question": "A security-sensitive environment needs authenticated time synchronization. Which modern mechanism can authenticate NTP exchanges using TLS-established keys?",
+    "options": [
+      "Network Time Security (NTS)",
+      "Unauthenticated broadcast NTP",
+      "DNSSEC alone",
+      "Plain HTTP Date headers"
+    ],
+    "answer": "Network Time Security (NTS)",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "NTS establishes keys using TLS and authenticates NTP exchanges; legacy authenticated NTP also exists."
   },
   {
     "question": "What is the primary risk of shadow IT within an organization?",
-    "options": [ "Increased cost of operations", "Introduction of unapproved software and devices", "Lack of backup for authorized systems", "Difficulty in scaling infrastructure" ],
+    "options": [
+      "Increased cost of operations",
+      "Introduction of unapproved software and devices",
+      "Lack of backup for authorized systems",
+      "Difficulty in scaling infrastructure"
+    ],
     "answer": "Introduction of unapproved software and devices",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Shadow IT can bypass inventory, data governance, security assessment and access management. Identify business needs and bring services under appropriate oversight."
   },
   {
     "question": "Which technique is used to exfiltrate data by embedding it in innocuous traffic such as DNS queries?",
-    "options": [ "Covert channel", "Data masking", "DNS tunneling", "Steganography" ],
+    "options": [
+      "Covert channel",
+      "Data masking",
+      "DNS tunneling",
+      "Steganography"
+    ],
     "answer": "DNS tunneling",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "DNS tunnelling uses DNS traffic as a covert communication channel. Detection should consider query patterns and legitimate DNS behaviour."
   },
   {
     "question": "Which security principle is violated when an administrator uses shared credentials for multiple accounts?",
-    "options": [ "Separation of duties", "Principle of least privilege", "Non-repudiation", "Confidentiality" ],
+    "options": [
+      "Separation of duties",
+      "Principle of least privilege",
+      "Non-repudiation",
+      "Confidentiality"
+    ],
     "answer": "Non-repudiation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Shared credentials weaken individual accountability and non-repudiation because actions cannot reliably be attributed to a specific person."
   },
   {
     "question": "What is the most significant limitation of biometric authentication methods?",
-    "options": [ "False positives and negatives", "Incompatibility with cloud environments", "High implementation cost", "Difficulty in storing credentials" ],
+    "options": [
+      "False positives and negatives",
+      "Incompatibility with cloud environments",
+      "High implementation cost",
+      "Difficulty in storing credentials"
+    ],
     "answer": "False positives and negatives",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Biometric systems have false acceptance and rejection rates, and compromised biometric characteristics cannot easily be replaced. Assess both accuracy and privacy."
   },
   {
     "question": "Which backup strategy involves backing up only the files that have changed since the last backup?",
-    "options": [ "Full backup", "Incremental backup", "Differential backup", "Snapshot backup" ],
+    "options": [
+      "Full backup",
+      "Incremental backup",
+      "Differential backup",
+      "Snapshot backup"
+    ],
     "answer": "Incremental backup",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Incremental backups typically capture changes since the most recent backup, requiring the appropriate base and incremental chain for recovery."
   },
   {
     "question": "Which security risk is introduced by not enforcing account lockout policies?",
-    "options": [ "Social engineering attacks", "Password brute force attacks", "SQL injection vulnerabilities", "Privilege escalation" ],
+    "options": [
+      "Social engineering attacks",
+      "Password brute force attacks",
+      "SQL injection vulnerabilities",
+      "Privilege escalation"
+    ],
     "answer": "Password brute force attacks",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Without effective rate limiting, repeated online guesses may be easier. Account lockout alone can also create denial-of-service risks."
   },
-
   {
-    "question": "An organization notices an unusual spike in outbound traffic late at night from a single workstation. What is the FIRST step the administrator should take?",
+    "question": "An outbound traffic spike follows an approved maintenance window. There is no confirmed compromise. What is the most appropriate initial triage?",
     "options": [
-      "Isolate the workstation from the network",
-      "Perform a malware scan on the workstation",
-      "Review the organization's SIEM logs",
-      "Contact the legal department to report an incident"
+      "Correlate traffic with approved changes, identities and destination evidence",
+      "Isolate every related server regardless of impact",
+      "Declare confirmed exfiltration based on traffic volume",
+      "Ignore the spike because a change was approved"
     ],
-    "answer": "Isolate the workstation from the network",
+    "answer": "Correlate traffic with approved changes, identities and destination evidence",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Validate unusual activity against expected operations and risk; escalate or contain promptly if evidence warrants it."
   },
   {
     "question": "Which of the following is the BEST method to ensure sensitive data remains encrypted even if stolen?",
@@ -209,57 +360,69 @@
     ],
     "answer": "Implement full disk encryption",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Full-disk encryption protects data at rest when the decryption keys are protected, especially for powered-off devices. It does not protect an unlocked session."
   },
   {
-    "question": "A cybersecurity analyst uses a vulnerability scanner and discovers that several servers are missing critical patches. Which type of attack is MOST likely to exploit this situation?",
+    "question": "A scanner identifies missing patches on several servers. What must be established before naming a likely attack technique?",
     "options": [
-      "Zero-day attack",
-      "Ransomware attack",
-      "Privilege escalation",
-      "Man-in-the-Middle attack"
+      "Specific flaws, exploit conditions and exposure",
+      "Server counts and average patch installation age",
+      "Asset-owner names and total maintenance expenditure",
+      "Scanner severity labels without validation"
     ],
-    "answer": "Privilege escalation",
+    "answer": "Specific flaws, exploit conditions and exposure",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Missing patches alone do not identify a specific exploitation technique. Validate findings and assess reachability."
   },
   {
     "question": "True or False: Disabling unused ports on a switch is an example of a preventive control.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Disabling unused switch ports can prevent unauthorized connection through those ports; it complements other network admission controls."
   },
   {
-    "question": "An attacker attempts to execute commands on a web application by entering unexpected input into form fields. Which security control would BEST mitigate this attack?",
+    "question": "A web application passes user-controlled values to an operating-system shell. Which design most directly addresses command injection?",
     "options": [
-      "Enable input validation",
-      "Use TLS encryption for data transmission",
-      "Implement DLP solutions",
-      "Configure anti-virus software"
+      "Avoid shell interpretation and use safe structured APIs",
+      "Apply only HTML encoding to the returned page",
+      "Encrypt the application's database connection",
+      "Increase the user's password length"
     ],
-    "answer": "Enable input validation",
+    "answer": "Avoid shell interpretation and use safe structured APIs",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Avoiding shell interpretation and using structured interfaces reduces command injection; validate input against allowed values as needed."
   },
   {
-    "question": "Which of the following steps should be taken FIRST when responding to a security incident?",
+    "question": "A security alert indicates possible compromise but its credibility is unknown. What should incident handlers establish before selecting containment?",
     "options": [
-      "Notify law enforcement",
-      "Contain the affected systems",
-      "Perform forensic analysis",
-      "Restore from backups"
+      "Validate the alert, scope and impact while following escalation rules",
+      "Always disconnect every affected service immediately",
+      "Wait for root-cause certainty before taking any action",
+      "Close the alert if no user reported disruption"
     ],
-    "answer": "Contain the affected systems",
+    "answer": "Validate the alert, scope and impact while following escalation rules",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Triage establishes credibility and impact; urgent containment may occur in parallel when warranted."
   },
   {
-    "question": "True or False: A rainbow table attack requires access to the target's password hash database.",
-    "options": [ "True", "False" ],
-    "answer": "True",
+    "question": "True or False: Precomputed password-hash tables are useful only when the attacker has a complete database, never when a single target hash is available.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A precomputed table can be compared with an individual compatible target hash; access to the entire database is unnecessary."
   },
   {
     "question": "During a penetration test, an ethical hacker uses open-source intelligence to map an organization's external IP range. Which phase of the penetration testing lifecycle does this represent?",
@@ -271,7 +434,8 @@
     ],
     "answer": "Reconnaissance",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Authorized reconnaissance gathers information about the assessed environment to understand exposure. Its scope and methods require authorization."
   },
   {
     "question": "A security engineer installs a web application firewall (WAF) in front of a public-facing web server. What is the PRIMARY purpose of the WAF?",
@@ -283,7 +447,8 @@
     ],
     "answer": "Block malicious web traffic",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A WAF filters HTTP application traffic using configured rules; it complements secure application design rather than replacing it."
   },
   {
     "question": "A company implements mandatory vacation policies for all employees in sensitive roles. What is the PRIMARY security benefit of this policy?",
@@ -295,9 +460,9 @@
     ],
     "answer": "Detects malicious activity through role rotation",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Mandatory leave and role rotation may expose irregularities that would remain hidden when one person continuously controls a process."
   },
-
   {
     "question": "An organization is concerned about employees accessing sensitive data from their personal devices. Which solution BEST mitigates this risk?",
     "options": [
@@ -308,7 +473,8 @@
     ],
     "answer": "Implement a Mobile Device Management (MDM) solution",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "MDM or mobile application management can enforce device or application policies; choose a suitable model for personal devices and privacy requirements."
   },
   {
     "question": "During a forensic investigation, a security analyst needs to ensure that digital evidence remains unchanged. What is the BEST method to achieve this?",
@@ -320,29 +486,35 @@
     ],
     "answer": "Use hashing to verify the integrity of the evidence",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Hashes help verify evidence integrity when compared against trusted acquisition records; preserve chain of custody and originals too."
   },
   {
-    "question": "Which of the following attacks manipulates a web server to execute unauthorized commands via input fields?",
+    "question": "A web server runs unexpected operating-system commands derived from input. Which vulnerability class is directly described?",
     "options": [
-      "SQL Injection",
-      "Cross-Site Request Forgery (CSRF)",
-      "Privilege Escalation",
-      "Session Hijacking"
+      "OS command injection",
+      "SQL injection by definition",
+      "Cross-site request forgery",
+      "DNS cache poisoning"
     ],
-    "answer": "SQL Injection",
+    "answer": "OS command injection",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "OS command injection targets shell or command execution, whereas SQL injection targets database query interpretation."
   },
   {
     "question": "True or False: A company that utilizes 'air-gapped' systems for sensitive data ensures complete protection against malware.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Air-gapped systems still face risks from removable media, maintenance, insiders and supply chains."
   },
   {
-    "question": "An attacker compromises an organization\u2019s DNS server and redirects traffic to a malicious site. Which BEST describes this type of attack?",
+    "question": "An attacker compromises an organization’s DNS server and redirects traffic to a malicious site. Which BEST describes this type of attack?",
     "options": [
       "Man-in-the-Middle (MitM)",
       "DNS Poisoning",
@@ -351,19 +523,21 @@
     ],
     "answer": "DNS Poisoning",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A compromised resolver supplies fraudulent cached mappings. This is consistent with DNS cache poisoning; distinguish it from authoritative DNS compromise using evidence."
   },
   {
-    "question": "Which of the following provides the BEST defense against brute force attacks on user accounts?",
+    "question": "A service experiences repeated online password guesses and deliberate lockouts of legitimate users. Which combination best balances security and availability?",
     "options": [
-      "Account lockout policies",
-      "Strong password requirements",
-      "Two-factor authentication",
-      "Continuous monitoring"
+      "Rate limiting, risk-based controls and phishing-resistant MFA",
+      "Permanent lockouts after one failed attempt",
+      "Unlimited attempts for every public client",
+      "Frequent forced password resets without throttling"
     ],
-    "answer": "Account lockout policies",
+    "answer": "Rate limiting, risk-based controls and phishing-resistant MFA",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Throttling and robust authentication reduce guessing while limiting lockout-based denial of service."
   },
   {
     "question": "A penetration tester gains access to a restricted system and installs a backdoor to maintain access. What phase of the cyberattack lifecycle does this action represent?",
@@ -375,14 +549,19 @@
     ],
     "answer": "Persistence",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Maintaining unauthorized access over time is persistence; in authorized testing, persistence techniques must be explicitly scoped and safely removed."
   },
   {
     "question": "True or False: Disabling unnecessary services on a server is an example of hardening the system.",
-    "options": [ "True", "False" ],
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Removing unnecessary services reduces the attack surface and is a common system-hardening measure."
   },
   {
     "question": "An organization deploys a proxy server to filter outgoing web traffic. Which security benefit does this primarily provide?",
@@ -394,7 +573,8 @@
     ],
     "answer": "Reduces the risk of data exfiltration",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A forward proxy can restrict and audit outbound web traffic; preventing exfiltration depends on coverage, inspection and complementary data controls."
   },
   {
     "question": "Which of the following would MOST effectively reduce the risk of phishing attacks across an organization?",
@@ -406,6 +586,7 @@
     ],
     "answer": "Conducting regular employee training",
     "difficulty": "Hard",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Training helps staff recognize phishing, but phishing-resistant authentication and technical mail controls add important protection. No single control prevents every campaign."
   }
 ]

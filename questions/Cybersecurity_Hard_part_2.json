@@ -1,436 +1,622 @@
 [
   {
-    "question": "True or False: A buffer overflow attack occurs when a program writes more data to a buffer than it can hold, potentially overwriting adjacent memory.",
+    "question": "True or False: Bounds checking can prevent a buffer overflow even when the input contains unexpected binary data.",
     "options": [
       "True",
       "False"
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Enforcing destination capacity and safe memory operations prevents out-of-bounds writes; filtering specific characters alone is insufficient."
   },
   {
-    "question": "True or False: The principle of least privilege states that users should have only the minimum access rights required to perform their job functions.",
+    "question": "A privileged role grants read and write access, but a workflow only reads. Which design removes the excess without blocking the workflow?",
+    "options": [
+      "A distinct read-only entitlement",
+      "A shorter password expiry interval",
+      "A broader network allowlist",
+      "A shared administrator credential"
+    ],
+    "answer": "A distinct read-only entitlement",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Least privilege should be implemented at the resource and operation level, not merely by network location."
+  },
+  {
+    "question": "True or False: DNSSEC validation can detect tampering with signed DNS records but does not encrypt their contents.",
     "options": [
       "True",
       "False"
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "DNSSEC provides origin authentication and integrity for signed DNS data; encrypted DNS transport is separate."
   },
   {
-    "question": "True or False: DNS cache poisoning allows an attacker to redirect traffic from a legitimate website to a malicious one by tampering with the DNS resolver cache.",
+    "question": "A vulnerability is unknown to the vendor and no fix is available. An exploit is confirmed in the wild. What distinguishes the situation?",
+    "options": [
+      "Active exploitation of a zero-day flaw",
+      "A routine scan of a patched service",
+      "A false-positive vulnerability report",
+      "A planned configuration change"
+    ],
+    "answer": "Active exploitation of a zero-day flaw",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "A zero-day exploit takes advantage of a previously unknown vulnerability or one without an available fix at discovery."
+  },
+  {
+    "question": "A web page accepts user comments and later displays them as HTML. Which control best reduces stored XSS?",
+    "options": [
+      "Context-aware encoding or sanitization",
+      "Parameterized database queries alone",
+      "Session cookie expiration policies",
+      "Transport-layer certificate validation"
+    ],
+    "answer": "Context-aware encoding or sanitization",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Stored XSS arises when untrusted content is rendered as executable code; apply context-appropriate output handling."
+  },
+  {
+    "question": "True or False: Encryption at rest protects records even when an authorized application is compromised and can decrypt them normally.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answer": "False",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Encryption does not stop misuse through an authorized decryption path; access control, isolation and monitoring remain necessary."
+  },
+  {
+    "question": "True or False: Parameterized SQL queries can prevent input values from being interpreted as query syntax.",
     "options": [
       "True",
       "False"
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Binding values separately from query structure prevents many SQL injection vulnerabilities; dynamic identifiers require additional safe handling."
   },
   {
-    "question": "True or False: A zero-day vulnerability is a security flaw that has been exploited but for which a patch exists.",
+    "question": "An outage affects an encrypted database with intact records. Which security objective is directly impaired?",
     "options": [
-      "True",
-      "False"
+      "Availability",
+      "Confidentiality",
+      "Integrity",
+      "Non-repudiation"
+    ],
+    "answer": "Availability",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Availability concerns authorized access when needed, regardless of whether confidentiality and integrity remain intact."
+  },
+  {
+    "question": "True or False: Restoring encrypted files alone resolves every impact of ransomware involving confirmed data theft.",
+    "options": [
+      "False",
+      "True"
     ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Recovery restores availability; confirmed theft still requires investigation, impact assessment and appropriate notification."
   },
   {
-    "question": "True or False: Cross-site scripting (XSS) attacks rely on injecting malicious code into a trusted website to execute on a victim's browser.",
+    "question": "A stolen session token remains valid after a user changes their password. Which control is needed?",
     "options": [
-      "True",
-      "False"
+      "Session revocation or effective token invalidation",
+      "Another password change alone",
+      "A different password complexity policy",
+      "A longer browser cache lifetime"
     ],
-    "answer": "True",
+    "answer": "Session revocation or effective token invalidation",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Password changes may not revoke existing sessions; revoke affected tokens and investigate access."
   },
   {
-    "question": "True or False: Encrypting sensitive data at rest and in transit eliminates all risks of data breaches.",
+    "question": "A service sees one account receiving many rapid login guesses. Which combination most directly mitigates online guessing?",
     "options": [
-      "True",
-      "False"
+      "Rate limiting, breached-password checks and MFA",
+      "TLS certificate renewal and log compression",
+      "A larger user directory and longer session timeout",
+      "DNSSEC and a higher network MTU"
     ],
-    "answer": "False",
+    "answer": "Rate limiting, breached-password checks and MFA",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Rate limits reduce guessing frequency; password blocklists and MFA reduce account compromise risk."
   },
   {
-    "question": "True or False: SQL injection attacks exploit vulnerabilities in improperly sanitized user inputs to manipulate database queries.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: The CIA triad in cybersecurity stands for Confidentiality, Integrity, and Accountability.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Ransomware attacks typically rely on exploiting vulnerabilities in web browsers.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Multi-factor authentication (MFA) significantly reduces the risk of unauthorized access even if a password is compromised.",
+    "question": "True or False: A convincing QR-code login lure can be phishing without an email being involved.",
     "options": [
       "True",
       "False"
     ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Phishing can use text messages, QR codes, websites or other communication channels."
   },
-
   {
-    "question": "True or False: A brute-force attack involves systematically guessing passwords until the correct one is found.",
-    "options": [ "True", "False" ],
+    "question": "True or False: An intermediary can intercept a session when endpoint authentication is improperly validated, without compromising both endpoints.",
+    "options": [
+      "True",
+      "False"
+    ],
     "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An adversary controlling a communication path may impersonate endpoints when identity validation fails."
   },
   {
-    "question": "True or False: Phishing attacks always involve email communication.",
-    "options": [ "True", "False" ],
+    "question": "An EDR product sees an in-memory process chain but no suspicious executable on disk. Why is telemetry still valuable?",
+    "options": [
+      "It can detect behaviour without a new file signature",
+      "It proves the device has no malware",
+      "It replaces every network control",
+      "It guarantees the attacker's identity"
+    ],
+    "answer": "It can detect behaviour without a new file signature",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Execution telemetry can identify suspicious memory and scripting activity; absence of a new file is not conclusive."
+  },
+  {
+    "question": "True or False: An asymmetric encryption recipient must disclose their private key to everyone who wishes to send encrypted messages.",
+    "options": [
+      "False",
+      "True"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Senders use the recipient's public key; the private key stays protected."
   },
   {
-    "question": "True or False: A man-in-the-middle attack requires compromising both the client and server systems.",
-    "options": [ "True", "False" ],
+    "question": "A legacy SMB service is exposed across many unpatched systems. Which lesson from wormable ransomware applies?",
+    "options": [
+      "Restrict unnecessary SMB exposure and patch affected systems",
+      "Rely on file extensions as the only defence",
+      "Make all shares writable for restoration",
+      "Disable monitoring to increase throughput"
+    ],
+    "answer": "Restrict unnecessary SMB exposure and patch affected systems",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Wormable attacks exploit reachable services; patching, segmentation and restricted access reduce propagation."
+  },
+  {
+    "question": "A browser first visits a site before learning its HSTS policy. What extra mechanism can mitigate this initial HTTP exposure for supported domains?",
+    "options": [
+      "HSTS preloading",
+      "Increasing HTTP cache time",
+      "Disabling certificate validation",
+      "Using a shorter session cookie name"
+    ],
+    "answer": "HSTS preloading",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "HSTS normally applies after a valid policy is learned; browser preload lists can address first-visit downgrade exposure."
+  },
+  {
+    "question": "A cloud workload mines cryptocurrency without authorization. Which operational impact should be included in triage?",
+    "options": [
+      "Compute consumption, cost and service degradation",
+      "Only password length and certificate expiry",
+      "Only the number of user accounts",
+      "Only the age of database records"
+    ],
+    "answer": "Compute consumption, cost and service degradation",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Cryptojacking consumes resources and may cause financial and operational impact; investigate the compromise."
+  },
+  {
+    "question": "A vulnerability reads memory beyond the intended response boundary. What is the primary exposure?",
+    "options": [
+      "Potential disclosure of process memory contents",
+      "Automatic deletion of every database record",
+      "Loss of physical access controls",
+      "A guaranteed break of the underlying cipher"
+    ],
+    "answer": "Potential disclosure of process memory contents",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Out-of-bounds reads can expose secrets from process memory without breaking the cryptographic algorithm itself."
+  },
+  {
+    "question": "A threat actor retains access over months despite control changes. Which metric best helps evaluate the investigation's scope?",
+    "options": [
+      "Timeline of observed access and persistence evidence",
+      "The number of malware family names alone",
+      "The total number of help-desk staff",
+      "Only the date of the latest patch"
+    ],
+    "answer": "Timeline of observed access and persistence evidence",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Evidence across time helps identify persistence and scope; detection dates need not equal initial compromise dates."
+  },
+  {
+    "question": "True or False: A rootkit can undermine the reliability of evidence collected through compromised local system tools.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Privileged concealment can manipulate local views; independent evidence improves assurance."
+  },
+  {
+    "question": "True or False: Legacy SSL should be preferred to modern TLS because it supports older clients.",
+    "options": [
+      "False",
+      "True"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Legacy SSL is obsolete and insecure. Use currently supported secure TLS versions and manage compatibility risk."
   },
   {
-    "question": "True or False: Endpoint Detection and Response (EDR) solutions are only effective against file-based malware.",
-    "options": [ "True", "False" ],
+    "question": "A stateful firewall fails over to a peer without synchronized connection state. What may occur?",
+    "options": [
+      "Established connections may be interrupted",
+      "Every packet becomes cryptographically signed",
+      "All client addresses change automatically",
+      "The firewall becomes a DNS resolver"
+    ],
+    "answer": "Established connections may be interrupted",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Stateful forwarding depends on connection state; failover may disrupt existing flows if state is not retained."
+  },
+  {
+    "question": "A password hash database is breached. Which combination increases the cost of guessing each password offline?",
+    "options": [
+      "Unique salts and a costly password hashing scheme",
+      "An ordinary fast unsalted digest",
+      "Reversible encryption with the key in the same table",
+      "Base64 encoding of the passwords"
+    ],
+    "answer": "Unique salts and a costly password hashing scheme",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Salts prevent shared precomputation; password hashing cost slows each guess. Choose a suitable approved scheme."
+  },
+  {
+    "question": "True or False: Hybrid ransomware encryption may protect per-file symmetric keys using an attacker's public key.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Some ransomware combines fast symmetric encryption with public-key protection of encryption keys; implementations vary."
+  },
+  {
+    "question": "A browser automatically includes a valid session cookie on a cross-site state-changing request. Which defence targets CSRF?",
+    "options": [
+      "Request-bound CSRF token validation",
+      "Parameterized database query execution",
+      "Context-aware HTML output encoding alone",
+      "Encryption of session records at rest"
+    ],
+    "answer": "Request-bound CSRF token validation",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "CSRF abuses ambient browser credentials. Request-bound tokens, appropriate SameSite settings and origin checks can mitigate it."
+  },
+  {
+    "question": "A SIEM alert triggers a SOAR workflow that disables an account. Why require guardrails?",
+    "options": [
+      "Automated containment can disrupt legitimate access",
+      "SIEM always proves every alert is malicious",
+      "Automation removes the need for incident ownership",
+      "Disabled accounts cannot be restored"
+    ],
+    "answer": "Automated containment can disrupt legitimate access",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Automated response needs validated conditions, approval where appropriate, auditability and recovery procedures."
+  },
+  {
+    "question": "True or False: A validating DNS resolver can reject invalid signatures rather than accept altered signed records.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "DNSSEC validation checks the chain of trust and signatures; invalid signed data is normally rejected by a validating resolver."
+  },
+  {
+    "question": "An authorized vulnerability assessment identifies open ports. What additional evidence establishes whether a service is vulnerable?",
+    "options": [
+      "Service version, configuration and verified findings",
+      "Open-port counts and historical network inventory",
+      "Operating-system age without configuration evidence",
+      "Service names inferred solely from port numbers"
+    ],
+    "answer": "Service version, configuration and verified findings",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Port discovery identifies exposure, not a verified vulnerability; validate service and configuration findings."
+  },
+  {
+    "question": "True or False: A defensive honeypot is intended to retaliate against external attackers.",
+    "options": [
+      "False",
+      "True"
+    ],
     "answer": "False",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Honeypots are monitored decoys for detection and research, not a licence to attack other systems."
   },
   {
-    "question": "True or False: Public key cryptography uses the same key for encryption and decryption.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: The WannaCry ransomware exploited a vulnerability in the SMB protocol.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: HTTP Strict Transport Security (HSTS) forces browsers to use HTTPS for all communications with a server.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Cryptojacking involves compromising systems to mine cryptocurrency.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: The Heartbleed vulnerability affected the RSA encryption algorithm.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: An Advanced Persistent Threat (APT) refers to an attack that prioritizes stealth and prolonged access to a target system.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: A rootkit is designed to gain privileged access while remaining undetected.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Secure Sockets Layer (SSL) is the most up-to-date protocol for securing web traffic.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Stateful firewalls can inspect and track the state of active connections.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Hashing is a reversible cryptographic operation used to protect passwords.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Ransomware primarily uses symmetric encryption for encrypting victim files.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Cross-Site Request Forgery (CSRF) attacks require user authentication to exploit.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Security Information and Event Management (SIEM) systems automate the remediation of vulnerabilities.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: DNSSEC ensures the authenticity and integrity of DNS responses.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Port scanning is a method attackers use to identify open ports and services on a target system.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: A honeypot is a security mechanism designed to attack malicious actors.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: A backdoor is a legitimate software feature that attackers often exploit.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Social engineering attacks rely on psychological manipulation rather than technical vulnerabilities.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: The OWASP Top 10 highlights the ten most critical web application security risks.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Wireless networks using WPA2 encryption are immune to eavesdropping.",
-    "options": [ "True", "False" ],
-    "answer": "False",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: TLS 1.3 removes support for RSA key exchanges for improved security.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Spear phishing targets specific individuals, often based on prior research.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: A Trojan horse is malware disguised as legitimate software.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Encrypting files with AES ensures they cannot be decrypted without the correct key.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: Botnets consist of compromised devices used for large-scale coordinated attacks.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-  {
-    "question": "True or False: The GDPR requires organizations to notify affected individuals within 72 hours of a data breach.",
-    "options": [ "True", "False" ],
-    "answer": "True",
-    "difficulty": "Hard",
-    "category": "Cybersecurity"
-  },
-
-  {
-    "question": "An attacker exploits an unpatched vulnerability in your organization’s web server, causing unauthorized data access. What is the best immediate response?",
+    "question": "A vendor leaves a hidden access mechanism bypassing normal authorization. Why is this a security concern?",
     "options": [
-      "Apply the patch immediately",
-      "Isolate the server from the network",
-      "Notify affected users",
-      "Backup all data on the server"
+      "It bypasses expected access controls and oversight",
+      "It automatically provides secure recovery",
+      "It must be safe because the vendor created it",
+      "It cannot be used by an external actor"
     ],
-    "answer": "Isolate the server from the network",
+    "answer": "It bypasses expected access controls and oversight",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A backdoor provides an alternative access path that bypasses normal controls; intentional origin does not make it safe."
   },
   {
-    "question": "Your organization is targeted by a spear phishing attack that successfully compromises an employee’s account. What is the best action to take to limit the damage?",
+    "question": "A social engineering message also delivers a malicious attachment. Which conclusion is correct?",
     "options": [
-      "Reset the compromised account's password",
-      "Monitor the account’s activity for unusual behavior",
-      "Disable the compromised account immediately",
-      "Send a warning email to all employees"
+      "Human manipulation and technical exploitation can coexist",
+      "Social engineering excludes technical payloads",
+      "The attachment makes the message non-phishing",
+      "Only the attachment's extension determines intent"
     ],
-    "answer": "Disable the compromised account immediately",
+    "answer": "Human manipulation and technical exploitation can coexist",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Attacks often combine manipulation and technical mechanisms; multiple controls may be necessary."
   },
   {
-    "question": "After a ransomware attack encrypts critical data, your team discovers that the backup system was also compromised. What should be the first step in recovery?",
+    "question": "A team uses the OWASP Top 10 to plan an application assessment. What limitation should they recognize?",
     "options": [
-      "Identify unaffected backups, if available",
-      "Negotiate with the attacker to reduce ransom",
-      "Disconnect all systems from the network",
-      "Reinstall the operating systems on all devices"
+      "It is an awareness baseline, not an exhaustive test plan",
+      "It certifies applications that pass all ten checks",
+      "It replaces organization-specific threat modelling",
+      "It guarantees coverage of every vulnerability"
     ],
-    "answer": "Disconnect all systems from the network",
+    "answer": "It is an awareness baseline, not an exhaustive test plan",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "The OWASP Top 10 highlights major risk categories; testing must also consider application context and additional requirements."
   },
   {
-    "question": "During a forensic investigation of a suspected insider threat, logs reveal multiple unauthorized access attempts outside working hours. What should the security team prioritize?",
+    "question": "A wireless client accepts a rogue access point with weak authentication. What control is most relevant for enterprise certificate-based Wi-Fi?",
     "options": [
-      "Analyze logs for patterns",
-      "Interview employees with access",
-      "Restrict access during non-working hours",
-      "Update access control policies"
+      "Validate the expected authentication server identity",
+      "Prefer the access point with the strongest signal",
+      "Use a hidden SSID and MAC address filtering",
+      "Restrict the client to a fixed wireless channel"
     ],
-    "answer": "Restrict access during non-working hours",
+    "answer": "Validate the expected authentication server identity",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Correct server certificate validation helps prevent enterprise authentication from being sent to an impersonating network."
   },
   {
-    "question": "Your team detects data exfiltration over a secure TLS connection. What is the most effective way to investigate this activity?",
+    "question": "True or False: TLS 1.3 removes static RSA key transport but can still use RSA signatures for authentication.",
     "options": [
-      "Capture and analyze traffic using deep packet inspection",
-      "Block all outbound TLS traffic temporarily",
-      "Inspect the server certificate used for the connection",
-      "Notify law enforcement immediately"
+      "True",
+      "False"
     ],
-    "answer": "Capture and analyze traffic using deep packet inspection",
+    "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "TLS 1.3 removed RSA key exchange; RSA signatures can still authenticate peers under supported signature schemes."
   },
   {
-    "question": "An organization uses outdated software that is critical to operations but no longer supported by the vendor. What is the best strategy to mitigate risks associated with this software?",
+    "question": "A targeted phish references non-public project details. What should the investigation assess?",
     "options": [
-      "Isolate the software in a segmented network",
-      "Replace the software with a supported alternative",
-      "Ensure frequent manual updates",
-      "Implement multi-factor authentication for all users"
+      "Whether information was exposed through another compromise",
+      "Whether all email from the company is malicious",
+      "Whether the attachment filename proves attribution",
+      "Whether password length determines targeting"
     ],
-    "answer": "Isolate the software in a segmented network",
+    "answer": "Whether information was exposed through another compromise",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Investigate the source of targeting details alongside the immediate phishing attempt."
   },
   {
-    "question": "A cybersecurity analyst identifies a brute force attack on administrator accounts. What is the best immediate action to prevent account compromise?",
+    "question": "A signed application from a trusted vendor behaves maliciously. Which conclusion is valid?",
     "options": [
-      "Enforce account lockout policies",
-      "Reset all administrator passwords",
-      "Block the attacker’s IP address",
-      "Monitor all login attempts"
+      "A valid signature does not guarantee benign behaviour",
+      "The signature must be cryptographically invalid",
+      "Code signing eliminates supply-chain attacks",
+      "The application must be safe if the certificate is current"
     ],
-    "answer": "Enforce account lockout policies",
+    "answer": "A valid signature does not guarantee benign behaviour",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Signatures attest to signing identity and integrity; malicious signed software remains possible."
   },
   {
-    "question": "During a penetration test, testers identify an exposed management interface on a critical system. What should be the first remediation step?",
+    "question": "True or False: Secure AES encryption can still fail to protect data if its key is exposed or its mode is misused.",
     "options": [
-      "Disable the management interface",
-      "Restrict access to the interface using an ACL",
-      "Encrypt all traffic to the interface",
-      "Notify system administrators"
+      "True",
+      "False"
     ],
-    "answer": "Restrict access to the interface using an ACL",
+    "answer": "True",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Cryptographic security also depends on correct modes, nonce management, implementation and protection of keys."
   },
   {
-    "question": "Your team discovers that an attacker used a compromised IoT device as a pivot point for lateral movement. What is the best way to secure the IoT environment?",
+    "question": "A botnet attack uses diverse source addresses. Why may blocking each IP individually be ineffective?",
     "options": [
-      "Apply firmware updates to all IoT devices",
-      "Isolate IoT devices into a separate VLAN",
-      "Disable unused ports on all devices",
-      "Enable two-factor authentication for IoT devices"
+      "Sources may be numerous and change during the attack",
+      "Every botnet uses a single fixed address",
+      "IP blocks necessarily decrypt traffic",
+      "All source addresses belong to one user"
     ],
-    "answer": "Isolate IoT devices into a separate VLAN",
+    "answer": "Sources may be numerous and change during the attack",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Distributed attacks can rotate sources and saturate upstream links; use proportionate upstream filtering and application controls."
   },
   {
-    "question": "A distributed denial-of-service (DDoS) attack targets your organization’s public-facing web server. What is the best way to mitigate the attack in real-time?",
+    "question": "Under UK GDPR, a personal data breach is likely to pose a high risk to affected individuals. When must the affected individuals be informed?",
     "options": [
-      "Enable rate limiting on the web server",
-      "Block all incoming traffic temporarily",
-      "Route traffic through a content delivery network (CDN)",
-      "Switch to a backup server"
+      "Without undue delay",
+      "Exactly 72 hours after awareness",
+      "Only after the ICO investigates",
+      "Only after the incident is resolved"
     ],
-    "answer": "Route traffic through a content delivery network (CDN)",
+    "answer": "Without undue delay",
     "difficulty": "Hard",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "The UK GDPR requires notifying affected individuals without undue delay when the breach is likely to pose a high risk. Separately, notifiable breaches must be reported to the ICO without undue delay and within 72 hours of awareness where feasible. Source: https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/"
+  },
+  {
+    "question": "A confirmed compromised web server still serves critical customers. Which response best balances containment and continuity?",
+    "options": [
+      "Coordinate isolation or restricted traffic with an approved recovery path",
+      "Continue all traffic until the next maintenance window",
+      "Delete the evidence and restart the service",
+      "Move the compromised image unchanged into production"
+    ],
+    "answer": "Coordinate isolation or restricted traffic with an approved recovery path",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Containment should limit harm while preserving evidence and managing dependencies; use authorized continuity and recovery plans."
+  },
+  {
+    "question": "A phishing compromise includes stolen refresh tokens and a registered attacker-controlled authenticator. What must account recovery cover?",
+    "options": [
+      "Revoke tokens and unauthorized authenticators; reset affected credentials",
+      "Reset only the password and leave all sessions active",
+      "Change only the account's display name",
+      "Disable notifications for new sign-ins"
+    ],
+    "answer": "Revoke tokens and unauthorized authenticators; reset affected credentials",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Account recovery should invalidate persistent authentication paths, restore trusted factors and investigate unauthorized activity."
+  },
+  {
+    "question": "Backup infrastructure is suspected compromised. What should be established before restoring critical data?",
+    "options": [
+      "A verified clean recovery point and protected recovery environment",
+      "The fastest writable backup regardless of origin",
+      "The newest snapshot regardless of compromise timing",
+      "The number of available production servers alone"
+    ],
+    "answer": "A verified clean recovery point and protected recovery environment",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Recovery must validate backup integrity, timing and isolation to avoid reintroducing compromise."
+  },
+  {
+    "question": "An insider investigation finds activity after hours by a user scheduled for night shifts. What is the next evidence-led step?",
+    "options": [
+      "Compare access with approved duties, schedule and data scope",
+      "Classify all after-hours access as unauthorized",
+      "Assume the activity is harmless because the user is employed",
+      "Restrict every worker to daytime access without review"
+    ],
+    "answer": "Compare access with approved duties, schedule and data scope",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Timing alone does not establish malicious intent. Investigate relevant authorization and context through approved procedures."
+  },
+  {
+    "question": "A confirmed data transfer uses encrypted TLS. Which evidence can help determine what was transferred without indiscriminate decryption?",
+    "options": [
+      "Correlate endpoint, application and data-access logs",
+      "Inspect only encrypted packets without session keys",
+      "Review only connection byte counts and port numbers",
+      "Review the TLS certificate chain without endpoint logs"
+    ],
+    "answer": "Correlate endpoint, application and data-access logs",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Encrypted traffic limits payload visibility; endpoint and application telemetry can provide content and identity context."
+  },
+  {
+    "question": "An unsupported critical application cannot yet be replaced. Which mitigation plan is strongest?",
+    "options": [
+      "Restrict exposure, monitor, document residual risk and plan migration",
+      "Trust it indefinitely because it is business-critical",
+      "Disable every security control for compatibility",
+      "Declare the system patched without evidence"
+    ],
+    "answer": "Restrict exposure, monitor, document residual risk and plan migration",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Legacy risk requires compensating controls, ownership and a plan to retire or replace the unsupported system."
+  },
+  {
+    "question": "An administrator login service suffers repeated guesses. Which response reduces risk without assuming broad lockouts are harmless?",
+    "options": [
+      "Rate-limit guesses, use strong MFA and investigate",
+      "Permanently lock all accounts after one failed attempt",
+      "Require frequent password changes without throttling",
+      "Allow unlimited retries from every internal IP address"
+    ],
+    "answer": "Rate-limit guesses, use strong MFA and investigate",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Throttling and strong authentication reduce guessing while avoiding easy lockout-based denial of service; tailor containment."
+  },
+  {
+    "question": "An administrative interface is publicly reachable despite a documented private-access requirement. Which immediate control directly addresses exposure?",
+    "options": [
+      "Restrict access to authorized management paths",
+      "Only increase the web session duration",
+      "Only rename the administrator account",
+      "Only encrypt backup archives"
+    ],
+    "answer": "Restrict access to authorized management paths",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Network access restrictions reduce reachability; validate authentication, patching and logging separately."
+  },
+  {
+    "question": "An IoT network is segmented, but its devices can initiate arbitrary connections to internal services. What should change?",
+    "options": [
+      "Apply explicit outbound access policies",
+      "Increase the number of VLANs without enforcement",
+      "Disable internal traffic logging",
+      "Assign all devices public IP addresses"
+    ],
+    "answer": "Apply explicit outbound access policies",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Segmentation needs enforced traffic rules to limit pivots from less trusted devices."
+  },
+  {
+    "question": "A public service is overwhelmed and the organization's internet connection is saturated. Which response addresses the bottleneck?",
+    "options": [
+      "Coordinate upstream DDoS mitigation with the provider",
+      "Install a larger local disk",
+      "Block traffic only after it traverses the saturated link",
+      "Change the application's login password"
+    ],
+    "answer": "Coordinate upstream DDoS mitigation with the provider",
+    "difficulty": "Hard",
+    "category": "Cybersecurity",
+    "explanation": "Upstream filtering or mitigation can relieve saturation before traffic reaches the constrained connection."
   }
 ]
-
-
