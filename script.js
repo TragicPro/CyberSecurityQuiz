@@ -1,4 +1,4 @@
-// Cybersecurity Quiz v1.8.0
+// Cybersecurity Quiz v1.8.1
 function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=false) {
     const byId=id=>doc.getElementById(id);
     const storageKey="quiz-learning-v2";
@@ -100,7 +100,7 @@ function quizApp(doc, store, get, clock, setTick, clearTick, random, testOnly=fa
         };
         const sources=manifest[cat]?.[diff];
         if(!sources)throw Error("Unknown question selection.");
-        const paths=sources.flatMap(([prefix,parts])=>Array.from({length:parts},(_,i)=>`./questions/${prefix}_${diff}_part_${i+1}.json?v=1.8.0`));
+        const paths=sources.flatMap(([prefix,parts])=>Array.from({length:parts},(_,i)=>`./questions/${prefix}_${diff}_part_${i+1}.json?v=1.8.1`));
         const chunks=await Promise.all(paths.map(async path=>{
             const response=await get(path);
             if(!response.ok)throw Error("Question download failed ("+response.status+"). Please try again.");

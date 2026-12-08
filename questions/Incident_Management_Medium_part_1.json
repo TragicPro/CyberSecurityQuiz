@@ -54,12 +54,12 @@
   {
     "question": "A service is unavailable. A workaround restores access, but the cause remains unknown. What should happen?",
     "options": [
-      "Record restoration and pursue cause via problem management as appropriate",
-      "Keep the incident open until every cause is known",
-      "Close all related problems automatically",
-      "Treat the workaround as proof of root cause"
+      "Record restoration and investigate through problem management",
+      "Keep the incident open until permanent prevention is implemented",
+      "Close the incident and discard the investigation evidence",
+      "Raise an emergency change before documenting restoration"
     ],
-    "answer": "Record restoration and pursue cause via problem management as appropriate",
+    "answer": "Record restoration and investigate through problem management",
     "difficulty": "Medium",
     "category": "Incident Management",
     "explanation": "Restoration and permanent cause investigation are distinct activities."
@@ -67,12 +67,12 @@
   {
     "question": "What should a BA establish before designing a replacement workflow?",
     "options": [
-      "Current process, stakeholder needs and constraints",
-      "The final screen layout",
-      "The final implementation date only",
-      "The completed UAT sign-off"
+      "Current workflow, needs and constraints",
+      "Final solution design and implementation schedule",
+      "Completed UAT results and release documentation",
+      "Vendor selection and proposed contract terms"
     ],
-    "answer": "Current process, stakeholder needs and constraints",
+    "answer": "Current workflow, needs and constraints",
     "difficulty": "Medium",
     "category": "Incident Management",
     "explanation": "Understanding the current state and needs reduces the risk of solving the wrong problem."
@@ -80,12 +80,12 @@
   {
     "question": "Which is the clearest acceptance criterion for a ticket form?",
     "options": [
-      "Submission is blocked when the mandatory impact field is empty",
-      "The form should look modern",
-      "The form should be user-friendly",
-      "The form should be improved"
+      "Block submission when mandatory impact is blank",
+      "Make the form easier to use than the old form",
+      "Provide a modern layout appropriate for all users",
+      "Reduce the perceived effort of completing the form"
     ],
-    "answer": "Submission is blocked when the mandatory impact field is empty",
+    "answer": "Block submission when mandatory impact is blank",
     "difficulty": "Medium",
     "category": "Incident Management",
     "explanation": "A measurable condition gives testers a clear pass or fail outcome."
@@ -106,12 +106,12 @@
   {
     "question": "In RACI, what does Accountable mean?",
     "options": [
-      "Owns the outcome and ultimate accountability",
-      "Performs every task personally",
-      "Receives updates only",
-      "Supplies advice only"
+      "Owns the outcome and final accountability",
+      "Performs the work assigned to the role",
+      "Provides expertise before the decision is made",
+      "Receives updates when decisions are made"
     ],
-    "answer": "Owns the outcome and ultimate accountability",
+    "answer": "Owns the outcome and final accountability",
     "difficulty": "Medium",
     "category": "Incident Management",
     "explanation": "Accountability is ownership of the outcome; responsibility is doing the work."
@@ -184,12 +184,12 @@
   {
     "question": "What is the purpose of a post-incident review?",
     "options": [
-      "Identify lessons, causes where known and improvement actions",
-      "Assign blame to the first responder",
-      "Replace all incident records",
-      "Change every SLA automatically"
+      "Identify lessons and actions for improvement",
+      "Approve every proposed change to the affected service",
+      "Assign personal fault before reviewing the evidence",
+      "Confirm financial liability for every related incident"
     ],
-    "answer": "Identify lessons, causes where known and improvement actions",
+    "answer": "Identify lessons and actions for improvement",
     "difficulty": "Medium",
     "category": "Incident Management",
     "explanation": "A review learns from the event and assigns follow-up actions."

@@ -1,74 +1,81 @@
 [
   {
-    "question": "What is non-repudiation in cybersecurity?",
+    "question": "A signed purchase order is disputed by the purported signer. Which evidence most supports non-repudiation?",
     "options": [
-      "Ensuring only authorized users can access data",
-      "Proving an action cannot be denied",
-      "Ensuring data integrity during transmission"
+      "A verified signature and reliable identity evidence",
+      "An unkeyed checksum stored with the file",
+      "An encrypted copy without sender information",
+      "An anonymous timestamp alone"
     ],
-    "answer": "Proving an action cannot be denied",
+    "answer": "A verified signature and reliable identity evidence",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Non-repudiation depends on evidence linking an action to an identity, including trustworthy key management and records."
   },
   {
-    "question": "What is the role of integrity in cybersecurity?",
+    "question": "A database update must fail if the supplied record version is outdated. Which objective is supported?",
     "options": [
-      "Ensures data accuracy and reliability",
-      "Prevents unauthorized access",
-      "Maintains availability of systems",
-      "Detects malicious activity"
+      "Integrity",
+      "Confidentiality",
+      "Availability",
+      "Anonymity"
     ],
-    "answer": "Ensures data accuracy and reliability",
+    "answer": "Integrity",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Version checks help prevent unintended overwrites and preserve correctness of records."
   },
   {
-    "question": "Which security control type is a firewall?",
+    "question": "A policy requires a firewall, and the firewall automatically enforces traffic rules. How is the firewall itself classified by control implementation?",
     "options": [
-      "Technical",
-      "Administrative",
-      "Physical",
-      "Operational"
+      "Technical control",
+      "Administrative control",
+      "Physical control",
+      "Personnel control"
     ],
-    "answer": "Technical",
+    "answer": "Technical control",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Technical controls use technology to enforce policy; the written policy itself is administrative."
   },
   {
-    "question": "What does non-repudiation ensure in cybersecurity?",
+    "question": "Two users share a signing private key. Why is attribution weakened?",
     "options": [
-      "Actions cannot be denied by the entity performing them",
-      "Data remains confidential during transmission",
-      "The system remains available during attacks",
-      "Users are always authenticated"
+      "Either user could have generated the signature",
+      "A shared key cannot generate valid signatures",
+      "The signed document automatically becomes public",
+      "The hash algorithm ceases to function"
     ],
-    "answer": "Actions cannot be denied by the entity performing them",
+    "answer": "Either user could have generated the signature",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A signature cannot reliably distinguish individuals who share control of the same private signing key."
   },
   {
-    "question": "What is the primary purpose of a Public Key Infrastructure (PKI)?",
+    "question": "A company's private CA issues certificates for internal services. What must clients possess to trust those certificates?",
     "options": [
-      "To issue and manage digital certificates",
-      "To detect vulnerabilities",
-      "To encrypt data for secure storage",
-      "To block unauthorized traffic"
+      "An appropriate trusted CA certificate",
+      "Every service's private key",
+      "All users' account passwords",
+      "An identical server IP address"
     ],
-    "answer": "To issue and manage digital certificates",
+    "answer": "An appropriate trusted CA certificate",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Trust in internal certificates requires the relevant trust anchor and successful identity and validity checks."
   },
   {
-    "question": "What does the principle of least privilege ensure?",
+    "question": "A contractor requires access for one week. Which additional control limits access after the engagement?",
     "options": [
-      "Users have only the permissions necessary to do their job",
-      "Users can access all company resources",
-      "All users have administrative privileges",
-      "No users are allowed on the network without encryption"
+      "An account or entitlement expiration date",
+      "A shared service account",
+      "A permanent privileged role",
+      "A longer authentication session"
     ],
-    "answer": "Users have only the permissions necessary to do their job",
+    "answer": "An account or entitlement expiration date",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Time-bounded entitlements help ensure that temporary access does not continue indefinitely."
   },
   {
     "question": "Two employees have the same job title but handle records in different regions. Which access model can evaluate their region and resource attributes?",
@@ -84,244 +91,264 @@
     "explanation": "ABAC evaluates attributes of the subject, resource, action and environment, allowing more granular policy decisions."
   },
   {
-    "question": "What is the difference between IDS and IPS?",
+    "question": "An IDS and IPS use the same detection signature. Which deployment difference matters most?",
     "options": [
-      "IDS detects intrusions; IPS prevents intrusions",
-      "IDS encrypts data; IPS decrypts data",
-      "IDS manages firewalls; IPS monitors traffic",
-      "IDS ensures availability; IPS ensures integrity"
+      "An inline IPS can block matching traffic",
+      "An IDS automatically encrypts matching packets",
+      "An IPS cannot generate detection alerts",
+      "An IDS must be installed on every endpoint"
     ],
-    "answer": "IDS detects intrusions; IPS prevents intrusions",
+    "answer": "An inline IPS can block matching traffic",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An inline prevention system can intervene in traffic, while a passive detection system generally alerts."
   },
   {
-    "question": "What is the primary purpose of penetration testing?",
+    "question": "An assessor wants to establish whether security controls meet a documented standard without exploiting systems. Which activity is most suitable?",
     "options": [
-      "To identify vulnerabilities in a system",
-      "To encrypt sensitive data",
-      "To block unauthorized access",
-      "To prevent phishing attacks"
+      "A controls compliance assessment",
+      "An uncontrolled penetration test",
+      "A production stress attack",
+      "A forensic disk acquisition"
     ],
-    "answer": "To identify vulnerabilities in a system",
+    "answer": "A controls compliance assessment",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A compliance assessment evaluates evidence against defined requirements without requiring exploitation."
   },
   {
-    "question": "Which protocol is used to encrypt emails?",
+    "question": "A recipient wants to verify the sender and read an encrypted OpenPGP message. Which operations are needed?",
     "options": [
-      "PGP",
-      "SMTP",
-      "HTTP",
-      "IMAP"
+      "Verify the sender's signature and decrypt with the recipient's private key",
+      "Decrypt with the sender's public key and skip signature checks",
+      "Verify only an ordinary file checksum",
+      "Decrypt using the recipient's public key"
     ],
-    "answer": "PGP",
+    "answer": "Verify the sender's signature and decrypt with the recipient's private key",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "OpenPGP supports encryption to recipients and signatures by senders; they serve different purposes."
   },
   {
-    "question": "What type of malware replicates itself to spread to other systems?",
+    "question": "A rapidly spreading worm exploits the same exposed service on many hosts. Which immediate control can reduce further spread?",
     "options": [
-      "Worm",
-      "Trojan Horse",
-      "Ransomware",
-      "Spyware"
+      "Restrict the vulnerable service between hosts",
+      "Increase mail retention for every user",
+      "Disable backup verification",
+      "Extend workstation session duration"
     ],
-    "answer": "Worm",
+    "answer": "Restrict the vulnerable service between hosts",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Restricting connectivity to the exploited service can reduce propagation while remediation is coordinated."
   },
   {
-    "question": "What does an intrusion detection system (IDS) do?",
+    "question": "A sensor generates a large number of alerts for routine health checks. What should an analyst do?",
     "options": [
-      "Monitors network traffic for suspicious activity",
-      "Encrypts sensitive data for secure storage",
-      "Prevents unauthorized access to the network",
-      "Scans for open ports on a network"
+      "Tune detection using validated benign examples",
+      "Disable all detection rules permanently",
+      "Treat every health check as compromise",
+      "Ignore all future alerts from that service"
     ],
-    "answer": "Monitors network traffic for suspicious activity",
+    "answer": "Tune detection using validated benign examples",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Detection tuning reduces false positives while retaining coverage; changes should be tested and documented."
   },
   {
-    "question": "What is the primary function of a digital signature?",
+    "question": "A signed message verifies correctly against a public key. What additional evidence is needed to trust the claimed sender?",
     "options": [
-      "To verify the authenticity and integrity of data",
-      "To encrypt data for secure storage",
-      "To block unauthorized users",
-      "To manage user permissions"
+      "A trustworthy association between key and sender",
+      "An identical file size on both devices",
+      "A matching password complexity policy",
+      "An unencrypted copy on a public website"
     ],
-    "answer": "To verify the authenticity and integrity of data",
+    "answer": "A trustworthy association between key and sender",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Signature verification proves consistency with a key; identity depends on trustworthy key association and control."
   },
   {
-    "question": "What is the purpose of a Security Information and Event Management (SIEM) system?",
+    "question": "A SIEM ingests the same source through two collectors and doubles event counts. Which correction is appropriate?",
     "options": [
-      "To collect and analyze security data from multiple sources",
-      "To encrypt network traffic",
-      "To monitor user activity on the network",
-      "To test system vulnerabilities"
+      "Identify and deduplicate repeated events",
+      "Discard every event from both collectors",
+      "Increase the alarm threshold without checking",
+      "Treat the duplicate count as two attacks"
     ],
-    "answer": "To collect and analyze security data from multiple sources",
+    "answer": "Identify and deduplicate repeated events",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Duplicate ingestion can distort metrics and alerts. Validate event identity and collector configuration."
   },
   {
-    "question": "What does a certificate authority (CA) do?",
+    "question": "A certificate's private key is suspected stolen but the certificate has not expired. What action is appropriate?",
     "options": [
-      "Issues and verifies digital certificates",
-      "Encrypts sensitive data",
-      "Monitors network traffic for threats",
-      "Manages user accounts"
+      "Revoke and replace the affected certificate and key",
+      "Wait for expiry without investigating",
+      "Publish the private key for verification",
+      "Extend the certificate's validity"
     ],
-    "answer": "Issues and verifies digital certificates",
+    "answer": "Revoke and replace the affected certificate and key",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Revocation and replacement limit trust in compromised key material; investigate impact and ensure revocation information is distributed."
   },
   {
-    "question": "What is ransomware?",
+    "question": "A victim restores files after ransomware but the initial access path remains open. Which risk persists?",
     "options": [
-      "Malware that encrypts files and demands payment for decryption",
-      "A virus that replicates itself across a network",
-      "A Trojan horse disguised as legitimate software",
-      "Malware that spies on user activity"
+      "Reinfection through the same weakness",
+      "Automatic invalidation of every backup",
+      "Permanent loss of the original DNS zone",
+      "Guaranteed recovery of stolen information"
     ],
-    "answer": "Malware that encrypts files and demands payment for decryption",
+    "answer": "Reinfection through the same weakness",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Recovery should address initial access and persistence to reduce reinfection risk."
   },
   {
-    "question": "What is the purpose of an access control list (ACL)?",
+    "question": "A network rule permits any destination from an administrative workstation. Which review best assesses the rule?",
     "options": [
-      "To define rules for network traffic",
-      "To detect intrusions on the network",
-      "To encrypt sensitive data",
-      "To authenticate users"
+      "Compare allowed flows against approved administrative needs",
+      "Check only the rule's creation date",
+      "Replace all IP addresses with wildcard values",
+      "Disable the rule's logging without review"
     ],
-    "answer": "To define rules for network traffic",
+    "answer": "Compare allowed flows against approved administrative needs",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Access rules should be justified against required flows and restricted to appropriate destinations and services."
   },
   {
-    "question": "What is the difference between hashing and encryption?",
+    "question": "A password verifier and an encrypted recovery file have different purposes. Which design matches them?",
     "options": [
-      "Hashing ensures integrity; encryption ensures confidentiality",
-      "Hashing is reversible; encryption is not",
-      "Hashing encrypts data; encryption decrypts data",
-      "Hashing ensures availability; encryption ensures integrity"
+      "Adaptive password hashing and authenticated file encryption",
+      "File encryption for both using a public key stored beside them",
+      "Ordinary checksums for both",
+      "Reversible encoding for both"
     ],
-    "answer": "Hashing ensures integrity; encryption ensures confidentiality",
+    "answer": "Adaptive password hashing and authenticated file encryption",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Password verification should not require reversible password storage; recovery files need confidentiality and integrity."
   },
   {
-    "question": "What is the primary objective of a business impact analysis (BIA)?",
+    "question": "A business impact analysis finds the order system depends on identity and DNS. Why record these dependencies?",
     "options": [
-      "To identify critical business functions and their dependencies",
-      "To monitor network traffic for threats",
-      "To detect malware on endpoints",
-      "To enforce access control policies"
+      "To sequence recovery of supporting services",
+      "To eliminate the need for recovery testing",
+      "To assign all systems the same recovery target",
+      "To replace the incident response plan"
     ],
-    "answer": "To identify critical business functions and their dependencies",
+    "answer": "To sequence recovery of supporting services",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Critical business functions depend on supporting services; recovery sequencing should account for those dependencies."
   },
   {
-    "question": "Which type of attack exploits vulnerabilities in web applications to inject malicious code?",
+    "question": "A web application treats user-supplied text as part of a database query. Which defence most directly addresses the vulnerability?",
     "options": [
-      "Cross-Site Scripting (XSS)",
-      "SQL Injection",
-      "Man-in-the-Middle",
-      "Brute Force Attack"
+      "Parameterized queries",
+      "Output compression",
+      "Longer DNS time to live",
+      "A shorter password expiration period"
     ],
-    "answer": "Cross-Site Scripting (XSS)",
+    "answer": "Parameterized queries",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Parameterized queries separate data from SQL syntax and reduce injection risk."
   },
   {
-    "question": "What does a security token provide in authentication systems?",
+    "question": "A one-time code remains accepted after successful use. Which control property has failed?",
     "options": [
-      "A one-time password or cryptographic code",
-      "Encryption of all transmitted data",
-      "Biometric scanning capabilities",
-      "Permanent access to all resources"
+      "Replay resistance",
+      "Data availability",
+      "Key escrow",
+      "Network redundancy"
     ],
-    "answer": "A one-time password or cryptographic code",
+    "answer": "Replay resistance",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A one-time code should not be reusable after acceptance; replay protection prevents repeated authentication using captured values."
   },
   {
-    "question": "What is the purpose of a digital certificate in a Public Key Infrastructure (PKI)?",
+    "question": "A certificate's public key is rotated but clients still pin the old key. What is the operational risk?",
     "options": [
-      "To verify the authenticity of a public key",
-      "To encrypt data for secure storage",
-      "To block unauthorized users",
-      "To monitor access logs"
+      "Legitimate connections may be rejected",
+      "All connections become unencrypted automatically",
+      "The old private key is recreated",
+      "DNS stops assigning client addresses"
     ],
-    "answer": "To verify the authenticity of a public key",
+    "answer": "Legitimate connections may be rejected",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Pinning restricts accepted key material; rotations need coordinated pin updates and fallback planning."
   },
   {
-    "question": "What is the primary purpose of a network access control (NAC) solution?",
+    "question": "A guest device joins a corporate network but fails its endpoint compliance check. What should NAC do under a quarantine policy?",
     "options": [
-      "To enforce security policies before granting access to network resources",
-      "To encrypt network traffic",
-      "To detect vulnerabilities in connected devices",
-      "To block unauthorized email traffic"
+      "Assign restricted remediation access",
+      "Grant normal production access",
+      "Disable checks for every device",
+      "Provide domain administrator privileges"
     ],
-    "answer": "To enforce security policies before granting access to network resources",
+    "answer": "Assign restricted remediation access",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Network access control can enforce posture policies and direct noncompliant devices to restricted remediation networks."
   },
   {
-    "question": "What does the term 'sandboxing' refer to in cybersecurity?",
+    "question": "An application runs in a container but mounts a sensitive host directory with write access. Why does this matter?",
     "options": [
-      "Isolating a program or process to prevent it from affecting the rest of the system",
-      "Encrypting sensitive data for secure storage",
-      "Blocking malicious network traffic",
-      "Monitoring user activities in real-time"
+      "The container can affect host data through the mount",
+      "Containers automatically encrypt mounted files",
+      "The mount guarantees process isolation",
+      "The host becomes a separate physical server"
     ],
-    "answer": "Isolating a program or process to prevent it from affecting the rest of the system",
+    "answer": "The container can affect host data through the mount",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Isolation boundaries are weakened by permissions to host resources; limit mounts and privileges."
   },
   {
-    "question": "Which attack manipulates DNS queries to redirect users to malicious websites?",
+    "question": "A DNS response directs users to an unexpected address, but the official authoritative record is unchanged. Which action helps investigate?",
     "options": [
-      "DNS Spoofing",
-      "Man-in-the-Middle",
-      "SQL Injection",
-      "Rainbow Table Attack"
+      "Compare resolver responses with trusted authoritative data",
+      "Renew every workstation's DHCP lease blindly",
+      "Disable all TLS verification",
+      "Assume the website has moved permanently"
     ],
-    "answer": "DNS Spoofing",
+    "answer": "Compare resolver responses with trusted authoritative data",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Comparing trustworthy resolution sources and checking resolver configuration helps investigate poisoning or misdirection."
   },
   {
-    "question": "What is a cold site in disaster recovery planning?",
+    "question": "A cold recovery site requires equipment installation before systems can be restored. Which planning concern follows?",
     "options": [
-      "A backup location with basic facilities but no equipment",
-      "A fully equipped backup location",
-      "An online-only backup solution",
-      "A secure data storage facility"
+      "Longer setup and recovery time",
+      "Immediate recovery without staff",
+      "No need for data backups",
+      "Guaranteed zero data loss"
     ],
-    "answer": "A backup location with basic facilities but no equipment",
+    "answer": "Longer setup and recovery time",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Cold sites provide basic facilities but require substantial setup, affecting achievable recovery time."
   },
   {
-    "question": "Which encryption algorithm is considered suitable for securing sensitive government information?",
+    "question": "A policy requires AES encryption for stored files. Which additional choice is important?",
     "options": [
-      "Advanced Encryption Standard (AES)",
-      "Data Encryption Standard (DES)",
-      "Triple DES (3DES)",
-      "Rivest Cipher 4 (RC4)"
+      "An approved mode and protected keys",
+      "A shorter filename for encrypted files",
+      "A public list of all encryption keys",
+      "Disabling integrity protection"
     ],
-    "answer": "Advanced Encryption Standard (AES)",
+    "answer": "An approved mode and protected keys",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Algorithm choice alone is insufficient; appropriate mode, nonce handling and key management are essential."
   },
   {
     "question": "A vulnerability scanner reports a critical finding on a server. What should the analyst do before arranging remediation?",
@@ -350,64 +377,69 @@
     "explanation": "Consistent time references and synchronized clocks support accurate ordering and correlation."
   },
   {
-    "question": "Which protocol is used to securely transfer files over the internet?",
+    "question": "A file transfer uses SSH authentication and its encrypted channel. Which protocol is being used when the application speaks the SSH file transfer protocol?",
     "options": [
-      "Secure File Transfer Protocol (SFTP)",
-      "File Transfer Protocol (FTP)",
-      "Hypertext Transfer Protocol (HTTP)",
-      "Internet Message Access Protocol (IMAP)"
+      "SFTP",
+      "FTPS",
+      "TFTP",
+      "SMB"
     ],
-    "answer": "Secure File Transfer Protocol (SFTP)",
+    "answer": "SFTP",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "SFTP operates over SSH; FTPS is FTP protected by TLS."
   },
   {
-    "question": "What does the acronym AAA stand for in cybersecurity?",
+    "question": "An administrator signs in, receives permissions and has commands recorded. Which AAA component records the commands?",
     "options": [
-      "Authentication, Authorization, Accounting",
-      "Access, Authorization, Accountability",
-      "Assessment, Authorization, Application",
-      "Authentication, Analysis, Access"
+      "Accounting",
+      "Authentication",
+      "Authorization",
+      "Attestation"
     ],
-    "answer": "Authentication, Authorization, Accounting",
+    "answer": "Accounting",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Accounting records activity for accountability, auditing and investigation."
   },
   {
-    "question": "Which type of attack exploits an unpatched software vulnerability?",
+    "question": "A critical vulnerability was publicly disclosed six months ago and a patch exists. Why should it not automatically be called zero-day?",
     "options": [
-      "Zero-Day Attack",
-      "Brute Force Attack",
-      "Man-in-the-Middle Attack",
-      "DNS Spoofing"
+      "A known, patched vulnerability is not necessarily zero-day",
+      "Every unpatched device creates a new zero-day",
+      "The flaw is zero-day until all users patch",
+      "Any critical severity makes it zero-day"
     ],
-    "answer": "Zero-Day Attack",
+    "answer": "A known, patched vulnerability is not necessarily zero-day",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A zero-day concerns a previously unknown flaw or one without an available fix at discovery; delayed patching does not by itself make a vulnerability zero-day."
   },
   {
-    "question": "What is the role of a certificate authority (CA)?",
+    "question": "A new intermediate CA certificate is omitted from a server's TLS chain. What may happen?",
     "options": [
-      "To issue and manage digital certificates",
-      "To detect and block malware",
-      "To encrypt transmitted data",
-      "To manage user permissions"
+      "Clients fail to build a trusted certificate chain",
+      "Clients automatically learn the server's private key",
+      "The certificate's hostname changes",
+      "The server's IP address becomes private"
     ],
-    "answer": "To issue and manage digital certificates",
+    "answer": "Clients fail to build a trusted certificate chain",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Clients may need intermediate certificates to construct a valid chain to a trusted root."
   },
   {
-    "question": "What is the main purpose of a disaster recovery plan (DRP)?",
+    "question": "A recovery plan lists a backup but omits application configuration and dependencies. What gap should be addressed?",
     "options": [
-      "To restore business operations after a major disruption",
-      "To encrypt sensitive data during storage",
-      "To identify risks in the network infrastructure",
-      "To prevent unauthorized access to systems"
+      "End-to-end recovery procedures",
+      "Password complexity rules",
+      "Public DNS naming conventions",
+      "Physical visitor badge colours"
     ],
-    "answer": "To restore business operations after a major disruption",
+    "answer": "End-to-end recovery procedures",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Restoration must cover the complete service, including configuration, dependencies, credentials and validation."
   },
   {
     "question": "A supplier has access to customer records. Which document should define its permitted handling and security responsibilities?",
@@ -423,87 +455,94 @@
     "explanation": "A suitable processing agreement defines responsibilities and permitted data handling; exact legal requirements depend on jurisdiction."
   },
   {
-    "question": "Which type of backup strategy involves backing up only data that has changed since the last backup?",
+    "question": "A full backup is made Sunday, then daily incremental backups. What is required to restore Wednesday's state?",
     "options": [
-      "Incremental Backup",
-      "Full Backup",
-      "Differential Backup",
-      "Snapshot Backup"
+      "Sunday's full plus Monday–Wednesday increments",
+      "Sunday's full plus Wednesday's increment only",
+      "Monday–Wednesday increments without the full backup",
+      "Sunday's full plus Monday and Tuesday increments"
     ],
-    "answer": "Incremental Backup",
+    "answer": "Sunday's full plus Monday–Wednesday increments",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A traditional incremental chain requires the base full backup and subsequent increments needed for the requested recovery point."
   },
   {
-    "question": "Which type of social engineering attack involves impersonating a trusted entity over the phone?",
+    "question": "A voice caller claims to be a vendor and asks for a confidential access code. What is the best way to verify the request?",
     "options": [
-      "Vishing",
-      "Phishing",
-      "Spear Phishing",
-      "Whaling"
+      "Call the vendor using established contact details",
+      "Use the callback number given by the caller",
+      "Reveal half the code as a test",
+      "Trust the caller if they know the company name"
     ],
-    "answer": "Vishing",
+    "answer": "Call the vendor using established contact details",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Independent contact verification avoids relying on details supplied by a potentially fraudulent caller."
   },
   {
-    "question": "Which protocol is commonly used for secure remote administration of network devices?",
+    "question": "An SSH client warns that a known host's key has changed unexpectedly. What should the administrator do?",
     "options": [
-      "SSH",
-      "Telnet",
-      "HTTP",
-      "SNMP"
+      "Verify the new host key through a trusted channel",
+      "Accept it because SSH encrypts traffic",
+      "Remove all saved keys and proceed blindly",
+      "Send their private key to the server"
     ],
-    "answer": "SSH",
+    "answer": "Verify the new host key through a trusted channel",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "An unexpected host-key change can indicate legitimate rotation or impersonation; verify before connecting."
   },
   {
-    "question": "Which cryptographic algorithm is best suited for data integrity verification?",
+    "question": "A keyed message authentication code differs from an ordinary SHA-256 digest in which respect?",
     "options": [
-      "SHA-256",
-      "AES",
-      "RSA",
-      "Diffie-Hellman"
+      "It requires a secret key to generate and verify",
+      "It automatically encrypts the message",
+      "It is guaranteed never to collide",
+      "It identifies the human author without key management"
     ],
-    "answer": "SHA-256",
+    "answer": "It requires a secret key to generate and verify",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "A MAC uses a secret key to authenticate message integrity; an ordinary digest alone has no secret."
   },
   {
-    "question": "What is a zero-trust security model designed to do?",
+    "question": "A remote user changes to a high-risk device mid-session. Which approach reflects continuous access evaluation?",
     "options": [
-      "Assume no user or device is trusted by default",
-      "Encrypt data stored in the cloud",
-      "Block all outbound traffic on a network",
-      "Allow only administrators access to sensitive data"
+      "Reassess access when relevant risk signals change",
+      "Trust the session forever after initial login",
+      "Allow every device once its IP is known",
+      "Disable risk checks inside the office"
     ],
-    "answer": "Assume no user or device is trusted by default",
+    "answer": "Reassess access when relevant risk signals change",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Zero-trust access decisions can be reassessed when relevant identity, device or session risk changes."
   },
   {
-    "question": "Which protocol resolves IP addresses to MAC addresses?",
+    "question": "A switch sees a sudden change in the MAC address associated with a critical IPv4 gateway. What should be investigated?",
     "options": [
-      "Address Resolution Protocol (ARP)",
-      "Domain Name System (DNS)",
-      "Dynamic Host Configuration Protocol (DHCP)",
-      "Internet Control Message Protocol (ICMP)"
+      "Possible ARP spoofing or legitimate network change",
+      "A new password hashing algorithm",
+      "A failed mail relay certificate alone",
+      "A normal file backup completion"
     ],
-    "answer": "Address Resolution Protocol (ARP)",
+    "answer": "Possible ARP spoofing or legitimate network change",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Unexpected ARP mappings can indicate spoofing or a legitimate failover; compare with known infrastructure and investigate."
   },
   {
-    "question": "What does the term 'non-repudiation' ensure in cybersecurity?",
+    "question": "An audit log is stored only on the system whose administrator is being audited. What change improves independent evidence?",
     "options": [
-      "Proof that an action or transaction cannot be denied",
-      "That only authorized users can access sensitive data",
-      "That encrypted data cannot be decrypted by attackers",
-      "That all network activity is logged"
+      "Forward logs to separately controlled storage",
+      "Allow that administrator to edit all logs",
+      "Reduce logs to a weekly screenshot",
+      "Disable timestamps to preserve privacy"
     ],
-    "answer": "Proof that an action or transaction cannot be denied",
+    "answer": "Forward logs to separately controlled storage",
     "difficulty": "Medium",
-    "category": "SecurityPlus"
+    "category": "SecurityPlus",
+    "explanation": "Independent log storage limits the ability of a subject to alter evidence of their own actions."
   }
 ]

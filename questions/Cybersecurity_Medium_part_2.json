@@ -1,471 +1,509 @@
 [
   {
-    "question": "What is a cyber kill chain?",
+    "question": "A threat model maps an intrusion from initial access through actions on objectives. What is the benefit of mapping those stages?",
     "options": [
-      "A framework outlining the stages of a cyberattack",
-      "A tool used to encrypt sensitive files",
-      "A method for monitoring employee activity",
-      "A protocol for securing network traffic"
+      "Identify opportunities to disrupt the intrusion",
+      "Predict an attacker's exact identity",
+      "Guarantee every stage will be observed",
+      "Replace all incident response procedures"
     ],
-    "answer": "A framework outlining the stages of a cyberattack",
+    "answer": "Identify opportunities to disrupt the intrusion",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Attack-stage frameworks help defenders identify detection and prevention opportunities, but real intrusions need not follow a linear sequence."
   },
   {
-    "question": "What is advanced persistent threat (APT)?",
+    "question": "A highly targeted intrusion remains undetected for months and repeatedly adapts to defensive changes. Which characteristic suggests an APT?",
     "options": [
-      "A prolonged and targeted cyberattack by skilled adversaries",
-      "A method for encrypting data in transit",
-      "A type of antivirus software",
-      "A firewall rule for blocking threats"
+      "Persistent, objective-driven activity",
+      "A single accidental outage",
+      "An isolated commodity scan",
+      "A one-time phishing report"
     ],
-    "answer": "A prolonged and targeted cyberattack by skilled adversaries",
+    "answer": "Persistent, objective-driven activity",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Advanced persistent threats typically pursue sustained objectives and adapt their methods over time."
   },
   {
-    "question": "What is the difference between symmetric and asymmetric encryption?",
+    "question": "An encrypted message must be readable by only the recipient. Which key is used to encrypt a secret for that recipient in public-key encryption?",
     "options": [
-      "Symmetric uses one key for encryption and decryption; asymmetric uses two keys",
-      "Symmetric is faster but less secure than asymmetric encryption",
-      "Asymmetric encryption does not require a key",
-      "Symmetric encryption cannot be used for file storage"
+      "Recipient's public key",
+      "Recipient's private key",
+      "Sender's public key",
+      "Sender's private key"
     ],
-    "answer": "Symmetric uses one key for encryption and decryption; asymmetric uses two keys",
+    "answer": "Recipient's public key",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Public-key encryption uses the recipient's public key to protect information recoverable with the corresponding private key."
   },
   {
-    "question": "What is the purpose of a penetration test?",
+    "question": "A test report lists a vulnerability but provides no supporting evidence. What should the reviewer request?",
     "options": [
-      "To simulate a cyberattack and identify vulnerabilities",
-      "To encrypt sensitive data on devices",
-      "To monitor user activity on the network",
-      "To replace outdated security protocols"
+      "Reproducible evidence within the agreed scope",
+      "A higher risk rating without investigation",
+      "A different testing vendor immediately",
+      "A list of unrelated security controls"
     ],
-    "answer": "To simulate a cyberattack and identify vulnerabilities",
+    "answer": "Reproducible evidence within the agreed scope",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Evidence and scope allow findings to be independently evaluated and remediation to be prioritized."
   },
   {
-    "question": "What is the primary goal of incident response?",
+    "question": "A compromised workstation has been isolated. Which action should precede returning it to normal use?",
     "options": [
-      "To minimize damage and recover quickly from cybersecurity incidents",
-      "To identify vulnerabilities in the network",
-      "To encrypt sensitive emails",
-      "To enhance the speed of file transfers"
+      "Verify eradication and recovery criteria",
+      "Immediately reconnect all shares",
+      "Delete the incident record",
+      "Restore access without validation"
     ],
-    "answer": "To minimize damage and recover quickly from cybersecurity incidents",
+    "answer": "Verify eradication and recovery criteria",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Containment limits harm; eradication and validated recovery are needed before normal operation resumes."
   },
   {
-    "question": "What is the significance of multi-factor authentication (MFA)?",
+    "question": "An organization replaces SMS codes with origin-bound hardware keys. What attack becomes harder?",
     "options": [
-      "It strengthens security by requiring multiple forms of verification",
-      "It replaces the need for passwords entirely",
-      "It is a method for encrypting sensitive files",
-      "It scans networks for unauthorized access"
+      "Credential phishing through fake login pages",
+      "Physical theft of an unlocked laptop",
+      "Unpatched server exploitation",
+      "Volumetric network flooding"
     ],
-    "answer": "It strengthens security by requiring multiple forms of verification",
+    "answer": "Credential phishing through fake login pages",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "FIDO-style authentication binds credentials to the legitimate origin, reducing phishing and relay risks."
   },
   {
-    "question": "What is the function of a network intrusion detection system (NIDS)?",
+    "question": "A NIDS sees encrypted TLS packets but has no decryption capability. What can it still examine?",
     "options": [
-      "To monitor and analyze network traffic for suspicious activity",
-      "To encrypt all data transmitted over a network",
-      "To store sensitive user information securely",
-      "To optimize the performance of network devices"
+      "Traffic metadata and flow patterns",
+      "Every encrypted application field",
+      "The server's private signing key",
+      "All users' stored passwords"
     ],
-    "answer": "To monitor and analyze network traffic for suspicious activity",
+    "answer": "Traffic metadata and flow patterns",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Network sensors can examine visible headers, timing and traffic patterns even when payload content is encrypted."
   },
   {
-    "question": "What is the purpose of DNSSEC?",
+    "question": "A resolver validates a signed DNS record. Which protection does DNSSEC provide?",
     "options": [
-      "To add security to DNS by verifying the authenticity of responses",
-      "To encrypt email communications",
-      "To monitor network traffic in real-time",
-      "To create secure backups for sensitive files"
+      "Authenticity and integrity of DNS data",
+      "Encryption of all DNS queries",
+      "Anonymity of the requesting client",
+      "Availability of every domain"
     ],
-    "answer": "To add security to DNS by verifying the authenticity of responses",
+    "answer": "Authenticity and integrity of DNS data",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "DNSSEC authenticates signed DNS data; confidentiality requires separate transport protections."
   },
   {
-    "question": "What are the benefits of role-based access control (RBAC)?",
+    "question": "An employee needs access to a finance application based on their job function. Which design avoids individual permission duplication?",
     "options": [
-      "Restricts access based on a user’s role, enhancing security",
-      "Encrypts sensitive user data automatically",
-      "Monitors user activity across all network devices",
-      "Creates firewalls to block unauthorized access"
+      "Assign the user to an approved finance role",
+      "Create an unrelated local administrator account",
+      "Copy every colleague's access",
+      "Assign unrestricted application permissions"
     ],
-    "answer": "Restricts access based on a user’s role, enhancing security",
+    "answer": "Assign the user to an approved finance role",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "RBAC groups permissions into roles and assigns users to authorized roles."
   },
   {
-    "question": "What is the purpose of a SIEM system?",
+    "question": "An alert involves a successful login followed by unusual file downloads. Why correlate the two log sources?",
     "options": [
-      "To collect, analyze, and manage security data from across an organization",
-      "To scan email attachments for malware",
-      "To encrypt sensitive data during storage",
-      "To create secure passwords for user accounts"
+      "Establish context across related activity",
+      "Prove the user is definitely malicious",
+      "Guarantee all copied data is recovered",
+      "Avoid checking source timestamps"
     ],
-    "answer": "To collect, analyze, and manage security data from across an organization",
+    "answer": "Establish context across related activity",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Correlation connects events across systems and supports investigation without itself establishing malicious intent."
   },
   {
-    "question": "What is the purpose of penetration testing?",
+    "question": "A security test will briefly disrupt a production service. What is needed before execution?",
     "options": [
-      "To encrypt sensitive data during transmission",
-      "To monitor network traffic for potential threats",
-      "To simulate attacks and identify vulnerabilities in a system",
-      "To back up critical files in case of failure"
+      "Explicit approval and agreed safeguards",
+      "A public announcement instead of approval",
+      "An anonymous test account only",
+      "An unreviewed automated scan"
     ],
-    "answer": "To simulate attacks and identify vulnerabilities in a system",
+    "answer": "Explicit approval and agreed safeguards",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Testing plans must account for authorization, operational impact, safeguards and communications."
   },
   {
     "question": "An application must encrypt a large archive and let only one recipient decrypt it. Which design is most appropriate?",
     "options": [
-      "Encrypt the archive symmetrically and protect its key with the recipient's public key",
-      "Encrypt the archive using the sender's private key",
-      "Hash the archive and send only its digest",
-      "Use a shared password published with the archive"
+      "Hybrid encryption using the recipient's public key",
+      "Encrypt the archive directly with the sender's private key",
+      "Use symmetric encryption with a publicly shared key",
+      "Send the archive with a digitally signed digest"
     ],
-    "answer": "Encrypt the archive symmetrically and protect its key with the recipient's public key",
+    "answer": "Hybrid encryption using the recipient's public key",
     "difficulty": "Medium",
     "category": "Cybersecurity",
     "explanation": "Hybrid encryption combines efficient symmetric encryption with public-key protection of the session key."
   },
   {
-    "question": "What is a zero-day exploit?",
+    "question": "An exploit targets a flaw before a vendor fix is available. Which distinction matters when assessing risk?",
     "options": [
-      "A phishing attack targeting specific individuals",
-      "An attack that exploits an unknown software vulnerability",
-      "A brute force attack used to crack passwords",
-      "A method for encrypting sensitive files before storage"
+      "A patch may not yet exist",
+      "Every exposed system is already compromised",
+      "The flaw cannot be mitigated",
+      "The attacker must be an insider"
     ],
-    "answer": "An attack that exploits an unknown software vulnerability",
+    "answer": "A patch may not yet exist",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A zero-day exploit may require compensating controls while a permanent fix is unavailable; exploitation must be investigated separately."
   },
   {
-    "question": "What is the principle of defense in depth?",
+    "question": "An application has input validation and a restrictive database account. Which layer limits damage if validation fails?",
     "options": [
-      "A technique to encrypt data at rest",
-      "A method to optimize network performance",
-      "A way to create backups for critical files",
-      "A strategy that uses multiple layers of security controls to protect systems"
+      "Database permission restrictions",
+      "The browser's font settings",
+      "The user's DNS suffix",
+      "The server's display configuration"
     ],
-    "answer": "A strategy that uses multiple layers of security controls to protect systems",
+    "answer": "Database permission restrictions",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Least-privilege database access limits what a compromised application can do even if its input validation fails."
   },
   {
-    "question": "What is role-based access control (RBAC)?",
+    "question": "A reviewer finds a role includes both read and delete rights although staff need only read. What should change?",
     "options": [
-      "A protocol for encrypting sensitive data",
-      "A security mechanism that restricts access based on a user’s role",
-      "A system for monitoring network activity",
-      "A method for detecting phishing attempts"
+      "Narrow the role's permission set",
+      "Add the same role to more users",
+      "Extend account session duration",
+      "Disable the application's audit trail"
     ],
-    "answer": "A security mechanism that restricts access based on a user’s role",
+    "answer": "Narrow the role's permission set",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Reviewing role definitions reduces unnecessary permissions for all users assigned to that role."
   },
   {
-    "question": "What is the difference between a virus and a worm?",
+    "question": "An infection spreads between hosts without attaching to an existing program. Which characteristic is relevant?",
     "options": [
-      "A virus requires user action to spread, while a worm spreads automatically",
-      "A worm encrypts files, while a virus deletes files",
-      "A virus targets only operating systems, while worms target browsers",
-      "Worms are always harmless, while viruses cause damage"
+      "Independent self-propagation",
+      "Mandatory user approval of each copy",
+      "Exclusive reliance on stolen credentials",
+      "Encryption of files as its sole purpose"
     ],
-    "answer": "A virus requires user action to spread, while a worm spreads automatically",
+    "answer": "Independent self-propagation",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Worms can self-propagate; viruses infect host code. Malware categories can overlap in real incidents."
   },
   {
-    "question": "What is the purpose of a data loss prevention (DLP) system?",
+    "question": "A DLP rule flags a customer spreadsheet sent to an unauthorized personal mailbox. Which evidence should be checked first?",
     "options": [
-      "To prevent sensitive data from being leaked or transmitted outside authorized channels",
-      "To optimize the performance of network devices",
-      "To encrypt files stored on a local drive",
-      "To monitor user activity across a network"
+      "Data classification and destination policy",
+      "The user's screen resolution",
+      "The local DHCP lease time",
+      "The sender's browser bookmarks"
     ],
-    "answer": "To prevent sensitive data from being leaked or transmitted outside authorized channels",
+    "answer": "Data classification and destination policy",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "DLP decisions depend on data sensitivity, destination and policy; review context before determining whether a violation occurred."
   },
   {
-    "question": "What is the purpose of a vulnerability assessment?",
+    "question": "A scan returns a long list of vulnerabilities. What makes the remediation order defensible?",
     "options": [
-      "To identify and evaluate potential security weaknesses in a system",
-      "To create backups for critical data",
-      "To encrypt all network traffic for secure communication",
-      "To monitor employee productivity"
+      "Prioritize by exposure, exploitation and business impact",
+      "Use alphabetical order of product names",
+      "Patch the smallest downloads first",
+      "Treat all findings as equally urgent"
     ],
-    "answer": "To identify and evaluate potential security weaknesses in a system",
+    "answer": "Prioritize by exposure, exploitation and business impact",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Risk-based vulnerability management considers technical severity, exploitation, exposure and asset context."
   },
   {
-    "question": "What is multi-factor authentication (MFA)?",
+    "question": "A cloud sign-in policy requires a compliant device as well as an authenticated identity. What is the purpose of the device requirement?",
     "options": [
-      "A security process requiring multiple methods of verification",
-      "A system for detecting phishing attempts",
-      "A tool for monitoring network traffic",
-      "A protocol for encrypting user credentials"
+      "Apply a contextual access condition",
+      "Replace identity verification entirely",
+      "Encrypt every stored user file",
+      "Prove the user's physical location exactly"
     ],
-    "answer": "A security process requiring multiple methods of verification",
+    "answer": "Apply a contextual access condition",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Conditional access can evaluate device compliance as well as identity, risk and other context."
   },
   {
-    "question": "What is the purpose of a risk assessment in cybersecurity?",
+    "question": "A risk has a 20% annual likelihood and an estimated £50,000 loss per event. Under a simple single-event model, what is the expected annual loss?",
     "options": [
-      "To identify, evaluate, and prioritize potential threats",
-      "To encrypt sensitive data",
-      "To monitor real-time user activity",
-      "To optimize network performance"
+      "£10,000",
+      "£2,500",
+      "£25,000",
+      "£50,000"
     ],
-    "answer": "To identify, evaluate, and prioritize potential threats",
+    "answer": "£10,000",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Multiplying the estimated probability by the loss gives 0.2 × £50,000 = £10,000; real risk estimates may need richer models."
   },
   {
-    "question": "What is spear phishing?",
+    "question": "A suspected phishing email refers to confidential internal project details. What should the security team investigate beyond the email?",
     "options": [
-      "A targeted phishing attack directed at a specific individual or organization",
-      "A malware that spreads through email attachments",
-      "A brute force attack on password-protected files",
-      "An attack aimed at network devices"
+      "Possible prior information exposure",
+      "Only the recipient's screen brightness",
+      "Whether DNS caching is enabled",
+      "Only the attachment's file size"
     ],
-    "answer": "A targeted phishing attack directed at a specific individual or organization",
+    "answer": "Possible prior information exposure",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Target-specific information may have come from public sources or previous compromise; investigate its source without assuming either."
   },
   {
-    "question": "What is the function of an Intrusion Detection System (IDS)?",
+    "question": "An IDS alerts on a malicious connection but does not interrupt it. Which capability would be needed for automatic inline blocking?",
     "options": [
-      "To monitor and alert on potential malicious activity",
-      "To block unauthorized access",
-      "To encrypt sensitive data",
-      "To backup critical files"
+      "Intrusion prevention",
+      "Log archiving",
+      "Passive packet capture",
+      "Asset inventory"
     ],
-    "answer": "To monitor and alert on potential malicious activity",
+    "answer": "Intrusion prevention",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An IPS can enforce a blocking decision inline; a traditional IDS primarily detects and alerts."
   },
   {
-    "question": "What does the principle of least privilege aim to achieve?",
+    "question": "A service account must write application logs but never read customer records. What policy follows least privilege?",
     "options": [
-      "Limiting access rights to only what is necessary",
-      "Encrypting sensitive communications",
-      "Preventing malware infections",
-      "Maximizing user access for efficiency"
+      "Grant only log-write access",
+      "Grant full database ownership",
+      "Allow all read and write operations",
+      "Use a shared administrator identity"
     ],
-    "answer": "Limiting access rights to only what is necessary",
+    "answer": "Grant only log-write access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Grant only the actions and resources needed for the account's function."
   },
   {
-    "question": "What is the primary goal of encryption?",
+    "question": "A file contains personal data and must be sent to a supplier. Which action protects confidentiality during transfer?",
     "options": [
-      "To protect data confidentiality",
-      "To increase network speed",
-      "To monitor user activity",
-      "To reduce storage space"
+      "Use an approved authenticated encrypted channel",
+      "Send a public link and delete it later",
+      "Attach an ordinary checksum",
+      "Rename the file to hide its contents"
     ],
-    "answer": "To protect data confidentiality",
+    "answer": "Use an approved authenticated encrypted channel",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "An authenticated encrypted channel protects data in transit; destination authorization and handling are separate requirements."
   },
   {
-    "question": "What is a malware dropper?",
+    "question": "A malicious installer creates another payload after execution. What role does the installer play?",
     "options": [
-      "A tool used to install malware on a target system",
-      "A method to encrypt malicious files",
-      "A device to monitor traffic logs",
-      "A security feature to prevent attacks"
+      "Dropper",
+      "Root certificate",
+      "DNS resolver",
+      "Packet filter"
     ],
-    "answer": "A tool used to install malware on a target system",
+    "answer": "Dropper",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A dropper delivers or installs another malicious component; it may be part of a larger infection chain."
   },
   {
-    "question": "What is the main purpose of access control lists (ACLs)?",
+    "question": "A network ACL has a broad permit before a narrower deny. On a first-match firewall, what could happen?",
     "options": [
-      "To define permissions for users and systems",
-      "To encrypt user data",
-      "To monitor network speed",
-      "To block phishing emails"
+      "The broad rule permits traffic intended to be denied",
+      "The later deny always takes precedence",
+      "The ACL automatically detects the conflict",
+      "Both rules are evaluated as a digital signature"
     ],
-    "answer": "To define permissions for users and systems",
+    "answer": "The broad rule permits traffic intended to be denied",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "First-match rules are evaluated in order, so a broad earlier permit can shadow a later deny."
   },
   {
-    "question": "What is the purpose of a vulnerability patch?",
+    "question": "A security update is applied but the vulnerable process remains running with its old code. What should the technician verify?",
     "options": [
-      "To fix a security flaw in software or hardware",
-      "To encrypt sensitive information",
-      "To create a secure backup",
-      "To monitor network bandwidth"
+      "Whether the updated component was restarted or reloaded",
+      "Whether the user changed their browser theme",
+      "Whether the device's hostname was shortened",
+      "Whether backup compression was disabled"
     ],
-    "answer": "To fix a security flaw in software or hardware",
+    "answer": "Whether the updated component was restarted or reloaded",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Some patches require a restart or reload before the corrected code is active; verify the effective version."
   },
   {
-    "question": "What is a session hijacking attack?",
+    "question": "An attacker obtains a valid authenticated session token. Which action directly invalidates that token where supported?",
     "options": [
-      "An attack that takes over a valid session between a user and a server",
-      "A phishing attempt targeting multiple users",
-      "A malware that infects system files",
-      "A brute force attack on encrypted data"
+      "Revoke the session server-side",
+      "Change the user's display name",
+      "Clear an unrelated DNS record",
+      "Rotate the workstation's MAC address"
     ],
-    "answer": "An attack that takes over a valid session between a user and a server",
+    "answer": "Revoke the session server-side",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Server-side revocation prevents continued use of the stolen token; password changes alone may not invalidate sessions."
   },
   {
-    "question": "What is the purpose of a sandbox environment?",
+    "question": "A sandbox is allowed to access production credentials and networks. What is its principal weakness?",
     "options": [
-      "To isolate and safely test applications or code",
-      "To encrypt sensitive documents",
-      "To block unauthorized network traffic",
-      "To create user authentication protocols"
+      "The isolation boundary permits sensitive access",
+      "The analysis system has too much disk space",
+      "The sandbox records too much metadata",
+      "The software has a short execution timeout"
     ],
-    "answer": "To isolate and safely test applications or code",
+    "answer": "The isolation boundary permits sensitive access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Sandbox security relies on limiting access to sensitive resources; dangerous permissions undermine containment."
   },
   {
-    "question": "What is a honeypot in cybersecurity?",
+    "question": "A decoy credential is used even though no legitimate system should reference it. What is the strongest interpretation?",
     "options": [
-      "A decoy system designed to attract and analyze attackers",
-      "A tool for encrypting sensitive data",
-      "A firewall configuration for blocking threats",
-      "A type of ransomware"
+      "A high-value signal requiring investigation",
+      "Proof of the attacker's legal identity",
+      "Proof every system is compromised",
+      "A normal password expiry event"
     ],
-    "answer": "A decoy system designed to attract and analyze attackers",
+    "answer": "A high-value signal requiring investigation",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Canary credentials are designed to produce a signal when accessed; investigate the activity and its context."
   },
   {
-    "question": "What does the term 'data at rest' mean?",
+    "question": "A stolen powered-off laptop contains encrypted storage. Which additional condition is important for confidentiality?",
     "options": [
-      "Data stored on physical or digital media",
-      "Data being transmitted over a network",
-      "Data being processed in memory",
-      "Data stored in the cloud"
+      "The decryption key is protected from the thief",
+      "The laptop has a high-resolution display",
+      "The DNS cache has expired",
+      "The device uses a static IP address"
     ],
-    "answer": "Data stored on physical or digital media",
+    "answer": "The decryption key is protected from the thief",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Encryption at rest depends on protection of the key, particularly while the device is powered off or locked."
   },
   {
-    "question": "What is the goal of cyber forensics?",
+    "question": "An investigator copies a drive for evidence analysis. Why record the original and copy hashes?",
     "options": [
-      "To collect and analyze digital evidence",
-      "To encrypt sensitive files",
-      "To monitor user activity",
-      "To improve system speed"
+      "Demonstrate integrity of the acquired evidence",
+      "Encrypt the drive automatically",
+      "Identify the attacker from the hash",
+      "Guarantee the evidence will be admissible"
     ],
-    "answer": "To collect and analyze digital evidence",
+    "answer": "Demonstrate integrity of the acquired evidence",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Matching hashes support integrity verification; chain of custody and proper procedure remain important."
   },
   {
-    "question": "What is the purpose of a disaster recovery plan (DRP)?",
+    "question": "A recovery plan has a four-hour RTO and a one-hour RPO. Which outcome breaches only the RPO?",
     "options": [
-      "To restore operations after a major disruption",
-      "To encrypt user data during transmission",
-      "To block phishing emails",
-      "To monitor real-time network activity"
+      "Restore in three hours with two hours of lost data",
+      "Restore in five hours with 30 minutes of lost data",
+      "Restore in five hours with two hours of lost data",
+      "Restore in two hours with 30 minutes of lost data"
     ],
-    "answer": "To restore operations after a major disruption",
+    "answer": "Restore in three hours with two hours of lost data",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "RTO is the restoration time objective; RPO is the acceptable data loss window. Only the first scenario exceeds RPO without exceeding RTO."
   },
   {
-    "question": "What is the purpose of file integrity monitoring?",
+    "question": "A monitored configuration file changes outside an approved change window. Which control detects this?",
     "options": [
-      "To detect unauthorized changes to files",
-      "To encrypt sensitive files",
-      "To monitor bandwidth usage",
-      "To create data backups"
+      "File integrity monitoring",
+      "Password spraying protection",
+      "DHCP snooping",
+      "Backup compression"
     ],
-    "answer": "To detect unauthorized changes to files",
+    "answer": "File integrity monitoring",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "File integrity monitoring compares file state or hashes against expected baselines and flags changes for review."
   },
   {
-    "question": "What is an insider threat?",
+    "question": "An authorized employee accesses records unrelated to their job. What should the investigation consider?",
     "options": [
-      "A security risk originating from within the organization",
-      "A malware attack targeting internal systems",
-      "A brute force attack on user credentials",
-      "An encrypted message sent to employees"
+      "Potential insider misuse of legitimate access",
+      "Only attacks from external IP addresses",
+      "Only faults in encryption algorithms",
+      "A guaranteed compromise of every account"
     ],
-    "answer": "A security risk originating from within the organization",
+    "answer": "Potential insider misuse of legitimate access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Insider risk can involve misuse or accidental exposure through legitimate access; investigate evidence and authorization."
   },
   {
-    "question": "What does endpoint security focus on?",
+    "question": "EDR isolates an endpoint but the business needs to recover a critical file. What should happen?",
     "options": [
-      "Securing individual devices connected to the network",
-      "Encrypting all network traffic",
-      "Monitoring real-time bandwidth usage",
-      "Blocking unauthorized external access"
+      "Coordinate an approved controlled recovery",
+      "Reconnect it to every production share",
+      "Disable EDR across the company",
+      "Copy the whole disk to a public service"
     ],
-    "answer": "Securing individual devices connected to the network",
+    "answer": "Coordinate an approved controlled recovery",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Recovery must respect containment and evidence preservation, using approved isolated procedures."
   },
   {
-    "question": "What is the purpose of secure boot?",
+    "question": "Secure Boot rejects a modified unsigned bootloader. Which check caused the rejection?",
     "options": [
-      "To prevent unauthorized operating systems or applications from loading",
-      "To encrypt sensitive documents",
-      "To monitor network performance",
-      "To isolate infected devices"
+      "Boot component signature verification",
+      "Network hostname resolution",
+      "User password complexity enforcement",
+      "A file backup integrity comparison"
     ],
-    "answer": "To prevent unauthorized operating systems or applications from loading",
+    "answer": "Boot component signature verification",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Secure Boot validates trusted signatures in the boot chain; it is not a general application allowlist."
   },
   {
-    "question": "What is the goal of cyber threat intelligence?",
+    "question": "A threat feed lists an indicator last observed three years ago. What should an analyst assess before blocking it?",
     "options": [
-      "To anticipate and respond to potential cyber threats",
-      "To encrypt all transmitted data",
-      "To monitor network bandwidth",
-      "To scan for vulnerabilities"
+      "Current relevance, confidence and potential impact",
+      "Only the indicator's character count",
+      "Whether the feed has a colourful dashboard",
+      "Only the number of past alerts"
     ],
-    "answer": "To anticipate and respond to potential cyber threats",
+    "answer": "Current relevance, confidence and potential impact",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Threat intelligence should be assessed for confidence, recency, relevance and operational impact."
   },
   {
-    "question": "What is the purpose of a Certificate Authority (CA)?",
+    "question": "A certificate authority is compromised. Which response addresses trust in affected certificates?",
     "options": [
-      "To issue and manage digital certificates",
-      "To encrypt network traffic",
-      "To monitor real-time activity logs",
-      "To detect phishing attempts"
+      "Revoke affected certificates and replace trust material",
+      "Change the website's visual appearance",
+      "Delete ordinary access logs",
+      "Extend every certificate validity period"
     ],
-    "answer": "To issue and manage digital certificates",
+    "answer": "Revoke affected certificates and replace trust material",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "CA compromise can undermine trust; coordinated revocation, reissuance and trust-store changes may be needed."
   }
 ]

@@ -1,459 +1,497 @@
 [
   {
-    "question": "What is a supply chain attack?",
+    "question": "A trusted supplier's signed update contains malicious code. What does this demonstrate?",
     "options": [
-      "An attack targeting vulnerabilities in third-party suppliers or vendors",
-      "A phishing email sent to multiple employees",
-      "A brute force attack on system passwords",
-      "A denial-of-service attack against network infrastructure"
+      "A software supply-chain compromise",
+      "A password-only brute-force attack",
+      "A DHCP address conflict",
+      "A routine certificate expiry"
     ],
-    "answer": "An attack targeting vulnerabilities in third-party suppliers or vendors",
+    "answer": "A software supply-chain compromise",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Supply-chain attacks exploit trusted dependencies, suppliers or build/distribution processes. A valid signature does not guarantee benign content."
   },
   {
-    "question": "What is the purpose of threat intelligence?",
+    "question": "A threat intelligence report identifies techniques relevant to your environment. What is the most useful next step?",
     "options": [
-      "To gather and analyze information on potential cyber threats",
-      "To encrypt sensitive files for secure storage",
-      "To monitor internal employee activities",
-      "To optimize network bandwidth usage"
+      "Map techniques to detection and control gaps",
+      "Block every address mentioned without review",
+      "Publish internal logs to the feed",
+      "Replace all existing risk assessments"
     ],
-    "answer": "To gather and analyze information on potential cyber threats",
+    "answer": "Map techniques to detection and control gaps",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Intelligence becomes actionable when connected to relevant assets, threats and defensive capabilities."
   },
   {
-    "question": "What is lateral movement in a cyberattack?",
+    "question": "An attacker moves from a compromised desktop to an internal file server. Which observation indicates lateral movement?",
     "options": [
-      "The process of moving deeper into a network after initial access",
-      "A phishing attempt targeting multiple users",
-      "A DDoS attack on external systems",
-      "A brute force attack on network devices"
+      "Access to a second system using the foothold",
+      "Repeated failed access to the original login only",
+      "A scheduled operating system reboot",
+      "A routine change of public DNS records"
     ],
-    "answer": "The process of moving deeper into a network after initial access",
+    "answer": "Access to a second system using the foothold",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Lateral movement means expanding access from one compromised system or identity to other resources."
   },
   {
-    "question": "What is the primary goal of cyber risk management?",
+    "question": "A risk owner decides a remaining risk is tolerable after review. Which treatment is this?",
     "options": [
-      "To identify, assess, and mitigate risks to an organization’s digital assets",
-      "To monitor internet traffic for malicious activity",
-      "To optimize the performance of antivirus software",
-      "To automate the patching of vulnerabilities"
+      "Risk acceptance",
+      "Risk avoidance",
+      "Risk transfer",
+      "Risk elimination"
     ],
-    "answer": "To identify, assess, and mitigate risks to an organization’s digital assets",
+    "answer": "Risk acceptance",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Acceptance is an informed decision to retain a risk within agreed tolerance; document ownership and review."
   },
   {
-    "question": "What is the purpose of endpoint detection and response (EDR) systems?",
+    "question": "EDR shows a suspicious command launched by a document viewer. Which evidence helps establish the execution chain?",
     "options": [
-      "To monitor and analyze endpoint activity for signs of malicious behavior",
-      "To create secure backups for endpoint devices",
-      "To encrypt data stored on endpoints",
-      "To increase the speed of network communication"
+      "Parent-child process relationships",
+      "The document's page count",
+      "The workstation's IP lease expiry",
+      "The application's window size"
     ],
-    "answer": "To monitor and analyze endpoint activity for signs of malicious behavior",
+    "answer": "Parent-child process relationships",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Process ancestry connects execution events and helps identify unusual parent-child relationships."
   },
   {
-    "question": "What is a watering hole attack?",
+    "question": "An industry group website is compromised to target its regular visitors. Why is it a watering-hole attack?",
     "options": [
-      "An attack that compromises a frequently visited website to target its users",
-      "A brute force attack against user accounts",
-      "A phishing scam aimed at executives",
-      "A DDoS attack on critical infrastructure"
+      "Victims are reached through a trusted common destination",
+      "All victims are sent individual password guesses",
+      "Only an internal database is targeted",
+      "Every visitor must install a new browser"
     ],
-    "answer": "An attack that compromises a frequently visited website to target its users",
+    "answer": "Victims are reached through a trusted common destination",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Watering-hole attacks compromise sites frequented by intended targets, exploiting their ordinary browsing habits."
   },
   {
-    "question": "What is a man-in-the-middle (MITM) attack?",
+    "question": "A user ignores a TLS warning and enters credentials. Which risk increases?",
     "options": [
-      "An attack where a third party intercepts and manipulates communication between two entities",
-      "A type of malware that encrypts user files for ransom",
-      "An insider threat attempting to access sensitive data",
-      "A phishing email designed to steal credentials"
+      "Interception by an impersonating intermediary",
+      "Automatic encryption of local backups",
+      "Guaranteed loss of all DNS records",
+      "A change to the user's local MAC address"
     ],
-    "answer": "An attack where a third party intercepts and manipulates communication between two entities",
+    "answer": "Interception by an impersonating intermediary",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Ignoring identity warnings can allow an intermediary to impersonate the destination and intercept sensitive traffic."
   },
   {
-    "question": "What is the purpose of security orchestration, automation, and response (SOAR)?",
+    "question": "A SOC repeatedly enriches alerts with the same lookup data. Which capability can automate that workflow?",
     "options": [
-      "To automate and streamline security operations workflows",
-      "To encrypt sensitive data during transmission",
-      "To monitor real-time traffic for anomalies",
-      "To perform vulnerability assessments on endpoints"
+      "SOAR playbooks",
+      "Static IP routing",
+      "Full-disk encryption",
+      "Manual certificate signing"
     ],
-    "answer": "To automate and streamline security operations workflows",
+    "answer": "SOAR playbooks",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "SOAR coordinates and automates approved security workflows, including enrichment and response steps."
   },
   {
-    "question": "What is the difference between black-box and white-box penetration testing?",
+    "question": "A tester receives architecture diagrams and test credentials before an assessment. Which testing approach is most consistent?",
     "options": [
-      "Black-box tests simulate external attacks without prior knowledge; white-box tests have full knowledge of the system",
-      "White-box tests involve phishing attempts, while black-box tests do not",
-      "Black-box tests are faster but less effective than white-box tests",
-      "White-box testing requires no tools, while black-box testing uses automated tools"
+      "White-box testing",
+      "Black-box testing",
+      "Blind physical inspection",
+      "Unscoped external scanning"
     ],
-    "answer": "Black-box tests simulate external attacks without prior knowledge; white-box tests have full knowledge of the system",
+    "answer": "White-box testing",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "White-box testing gives the tester substantial internal knowledge; black-box testing starts with little or no internal information."
   },
   {
-    "question": "What is the purpose of a security baseline?",
+    "question": "A new server differs from the approved hardened build. What should be compared to identify configuration drift?",
     "options": [
-      "To establish minimum security standards for systems and processes",
-      "To monitor network traffic for unauthorized access",
-      "To detect and remove malware from endpoints",
-      "To encrypt sensitive data stored in databases"
+      "Current settings against the security baseline",
+      "Its storage size against the oldest server",
+      "Its hostname against a random naming pattern",
+      "Its purchase date against the budget"
     ],
-    "answer": "To establish minimum security standards for systems and processes",
+    "answer": "Current settings against the security baseline",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A security baseline defines approved configurations and provides a reference for detecting drift."
   },
   {
-    "question": "What is the purpose of a shadow IT policy?",
+    "question": "An employee uses an unapproved cloud collaboration tool for business files. Which response addresses the underlying risk sustainably?",
     "options": [
-      "To manage and monitor unauthorized IT resources within an organization",
-      "To create backups for critical systems",
-      "To encrypt sensitive communications",
-      "To establish physical security measures"
+      "Assess business need and provide an approved alternative",
+      "Disable all cloud services permanently",
+      "Ignore it because the service is popular",
+      "Require users to share a common cloud password"
     ],
-    "answer": "To manage and monitor unauthorized IT resources within an organization",
+    "answer": "Assess business need and provide an approved alternative",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Shadow IT often reflects unmet needs; evaluate risks and enable approved, controlled alternatives."
   },
   {
-    "question": "What is data sanitization?",
+    "question": "A retired SSD stored sensitive data. Which approach should be selected based on media type and required assurance?",
     "options": [
-      "A process to permanently erase or modify sensitive information to prevent recovery",
-      "A method for encrypting data during transmission",
-      "A strategy for improving database performance",
-      "A way to back up sensitive files"
+      "An approved sanitization method for that device",
+      "Deleting its visible folders only",
+      "Renaming its partitions",
+      "Removing its network address"
     ],
-    "answer": "A process to permanently erase or modify sensitive information to prevent recovery",
+    "answer": "An approved sanitization method for that device",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Sanitization methods must suit the media and sensitivity; ordinary file deletion does not reliably remove recoverable data."
   },
   {
-    "question": "What is a cross-site scripting (XSS) attack?",
+    "question": "A website displays untrusted input in a page as executable script. Which control directly addresses this issue?",
     "options": [
-      "An attack that injects malicious scripts into trusted websites",
-      "A brute force attack targeting user passwords",
-      "A phishing scam targeting executives",
-      "A malware designed to encrypt sensitive files"
+      "Context-appropriate output encoding",
+      "Increasing password rotation frequency",
+      "Disabling file backups",
+      "Changing the server's DHCP lease"
     ],
-    "answer": "An attack that injects malicious scripts into trusted websites",
+    "answer": "Context-appropriate output encoding",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Output encoding helps prevent untrusted data from being interpreted as executable code in the relevant browser context."
   },
   {
-    "question": "What is a rogue access point?",
+    "question": "A wireless survey finds an unauthorized access point connected to the corporate LAN. What should happen first?",
     "options": [
-      "An unauthorized wireless access point installed to intercept network traffic",
-      "A legitimate access point with encryption enabled",
-      "A backup device for critical network operations",
-      "A firewall feature for filtering traffic"
+      "Verify and contain it through approved procedures",
+      "Assume it is an authorized guest network",
+      "Connect personal devices to investigate",
+      "Publish its credentials to employees"
     ],
-    "answer": "An unauthorized wireless access point installed to intercept network traffic",
+    "answer": "Verify and contain it through approved procedures",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A rogue access point creates unauthorized connectivity; verify ownership and follow approved containment processes."
   },
   {
-    "question": "What is the importance of a business continuity plan (BCP)?",
+    "question": "A flood closes the main office but essential operations must continue. Which plan focuses on maintaining those business functions?",
     "options": [
-      "To ensure operations can continue during and after a disruption",
-      "To detect phishing emails in real-time",
-      "To create strong passwords for employees",
-      "To encrypt communications between devices"
+      "Business continuity plan",
+      "Certificate renewal schedule",
+      "Vulnerability scan report",
+      "Network address inventory"
     ],
-    "answer": "To ensure operations can continue during and after a disruption",
+    "answer": "Business continuity plan",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Business continuity planning supports essential business functions during disruptions; disaster recovery focuses on restoring technology."
   },
   {
-    "question": "What is cryptojacking?",
+    "question": "A server's CPU is persistently high and unexplained processes perform mining calculations. Which concern fits?",
     "options": [
-      "Unauthorized use of a device’s resources to mine cryptocurrency",
-      "An attack that encrypts files and demands ransom",
-      "A phishing scheme targeting financial data",
-      "A process for securely erasing sensitive data"
+      "Cryptojacking",
+      "Data masking",
+      "Certificate pinning",
+      "Password rotation"
     ],
-    "answer": "Unauthorized use of a device’s resources to mine cryptocurrency",
+    "answer": "Cryptojacking",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Cryptojacking is unauthorized resource consumption for cryptocurrency mining."
   },
   {
-    "question": "What is the purpose of a security token?",
+    "question": "A hardware authenticator is lost. What action reduces the risk of its future use?",
     "options": [
-      "To authenticate users and grant secure access to systems",
-      "To store encrypted backup data",
-      "To monitor user activity in real-time",
-      "To enhance the performance of firewalls"
+      "Revoke its registration and arrange secure recovery",
+      "Reset only the password while leaving the key registered",
+      "Keep the key registered until its scheduled expiry",
+      "Suspend the recovery method but retain the lost key"
     ],
-    "answer": "To authenticate users and grant secure access to systems",
+    "answer": "Revoke its registration and arrange secure recovery",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Revoking the registered authenticator prevents further use for that identity, subject to the authentication system."
   },
   {
-    "question": "What is the difference between a hot site and a cold site?",
+    "question": "A recovery facility has power, connectivity and preconfigured systems but requires current data restoration. Which site category is most consistent?",
     "options": [
-      "Hot sites are fully operational backup facilities; cold sites require setup and resources",
-      "Cold sites are more expensive than hot sites",
-      "Hot sites are used for physical security, while cold sites are for network security",
-      "Cold sites offer real-time data synchronization, while hot sites do not"
+      "Warm site",
+      "Cold site",
+      "Fully active production site",
+      "Unprepared office"
     ],
-    "answer": "Hot sites are fully operational backup facilities; cold sites require setup and resources",
+    "answer": "Warm site",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "A warm site is partially ready and may need configuration or data restoration; definitions vary by recovery plan."
   },
   {
-    "question": "What is privilege escalation?",
+    "question": "A standard user exploits a flawed local service to gain administrator rights. Which event occurred?",
     "options": [
-      "An attack that exploits system flaws to gain higher access levels",
-      "A method for encrypting sensitive data",
-      "A technique to create backups for critical files",
-      "A process for optimizing network bandwidth"
+      "Vertical privilege escalation",
+      "Horizontal access between equal roles",
+      "Ordinary credential renewal",
+      "Network route convergence"
     ],
-    "answer": "An attack that exploits system flaws to gain higher access levels",
+    "answer": "Vertical privilege escalation",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Vertical privilege escalation obtains higher privileges than previously authorized."
   },
   {
-    "question": "What is the purpose of an air-gapped system?",
+    "question": "An isolated industrial network accepts maintenance updates through removable media. What residual risk must be managed?",
     "options": [
-      "To isolate critical systems from external networks for maximum security",
-      "To encrypt communications between devices",
-      "To monitor real-time user activity",
-      "To enhance network bandwidth utilization"
+      "Malicious or compromised transfer media",
+      "Internet routing from every public host",
+      "Public DNS cache expiry alone",
+      "Automatic removal of all insider risks"
     ],
-    "answer": "To isolate critical systems from external networks for maximum security",
+    "answer": "Malicious or compromised transfer media",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Air gaps reduce network exposure, but transfer paths and insiders remain potential sources of compromise."
   },
   {
-    "question": "What is the primary function of a content filtering system?",
+    "question": "A web filter blocks a legitimate domain required for a business task. What is the appropriate response?",
     "options": [
-      "To block access to inappropriate or malicious websites",
-      "To encrypt network traffic",
-      "To monitor employee activity",
-      "To create secure backups"
+      "Review an exception through approved policy",
+      "Disable filtering for all users",
+      "Give the requester firewall administrator rights",
+      "Ignore the business impact indefinitely"
     ],
-    "answer": "To block access to inappropriate or malicious websites",
+    "answer": "Review an exception through approved policy",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Exceptions should be justified, risk assessed and scoped to the necessary access."
   },
   {
-    "question": "What does a penetration testing report typically include?",
+    "question": "A penetration test identifies ten findings with different business impacts. Which report section best supports management decisions?",
     "options": [
-      "Findings of vulnerabilities and recommendations for mitigation",
-      "Encrypted sensitive data",
-      "Employee performance metrics",
-      "Network traffic logs"
+      "Ranked findings, impacts and treatments",
+      "Complete raw test output ordered by execution time",
+      "Findings ranked only by their discovery dates",
+      "An inventory of assessed systems without risk ratings"
     ],
-    "answer": "Findings of vulnerabilities and recommendations for mitigation",
+    "answer": "Ranked findings, impacts and treatments",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Management needs risk context and actionable recommendations, supported by technical evidence."
   },
   {
-    "question": "What is the goal of data encryption?",
+    "question": "An application stores its encryption key beside the encrypted database with the same access rights. What weakness remains?",
     "options": [
-      "To protect data confidentiality by converting it into an unreadable format",
-      "To delete unnecessary files from a system",
-      "To monitor traffic between devices",
-      "To enhance system performance"
+      "A compromise may expose both ciphertext and key",
+      "The database cannot be encrypted at all",
+      "The ciphertext will become larger than the disk",
+      "The key becomes a digital certificate automatically"
     ],
-    "answer": "To protect data confidentiality by converting it into an unreadable format",
+    "answer": "A compromise may expose both ciphertext and key",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Key separation and protection are crucial; storing accessible keys with data reduces the protection against a common compromise."
   },
   {
-    "question": "What is the primary purpose of multifactor authentication (MFA)?",
+    "question": "A user approves a sign-in request they did not initiate after repeated prompts. What attack technique is suggested?",
     "options": [
-      "To add multiple layers of verification to secure user access",
-      "To encrypt sensitive information",
-      "To block phishing attacks",
-      "To monitor network traffic"
+      "MFA fatigue",
+      "DNS cache poisoning",
+      "Hash collision search",
+      "Physical shoulder surfing"
     ],
-    "answer": "To add multiple layers of verification to secure user access",
+    "answer": "MFA fatigue",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "MFA fatigue uses repeated or deceptive prompts to pressure a user into approving an unauthorized authentication."
   },
   {
-    "question": "What is a buffer overflow attack?",
+    "question": "A program writes more input into a fixed-size buffer than the buffer can hold. Which defect is involved?",
     "options": [
-      "An attack that exploits memory handling vulnerabilities to execute malicious code",
-      "A phishing attempt targeting large organizations",
-      "A ransomware attack encrypting files on a network",
-      "A brute force attack on user passwords"
+      "Out-of-bounds memory write",
+      "Insufficient network bandwidth",
+      "Weak certificate trust chain",
+      "Expired password policy"
     ],
-    "answer": "An attack that exploits memory handling vulnerabilities to execute malicious code",
+    "answer": "Out-of-bounds memory write",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Buffer overflows write beyond allocated bounds and may corrupt memory or affect execution."
   },
   {
-    "question": "What is the function of a security information and event management (SIEM) system?",
+    "question": "An event log source stops sending records to the SIEM. What should the SOC verify before relying on reports?",
     "options": [
-      "To collect and analyze security-related data from across the organization",
-      "To monitor bandwidth usage",
-      "To encrypt email communications",
-      "To optimize database performance"
+      "Log ingestion health and coverage",
+      "The colour of the report header",
+      "The size of the user profile icon",
+      "The number of archived training documents"
     ],
-    "answer": "To collect and analyze security-related data from across the organization",
+    "answer": "Log ingestion health and coverage",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Missing telemetry creates detection blind spots; monitor source availability, ingestion and parsing."
   },
   {
-    "question": "What is the purpose of a security operations center (SOC)?",
+    "question": "An analyst receives a high-severity alert involving a critical service. What should triage determine first?",
     "options": [
-      "To monitor, detect, and respond to cybersecurity threats",
-      "To encrypt sensitive data for compliance",
-      "To manage employee authentication protocols",
-      "To optimize network speed"
+      "Credibility, affected assets and potential impact",
+      "Which employee has the longest job title",
+      "Whether every alert can be closed in one minute",
+      "The exact attacker's name without investigation"
     ],
-    "answer": "To monitor, detect, and respond to cybersecurity threats",
+    "answer": "Credibility, affected assets and potential impact",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Triage establishes evidence, scope and priority so the response is proportionate."
   },
   {
-    "question": "What is the difference between white-hat and black-hat hackers?",
+    "question": "A contractor discovers a flaw while conducting authorized testing. Which action demonstrates ethical practice?",
     "options": [
-      "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
-      "Black-hat hackers protect systems; white-hat hackers exploit vulnerabilities",
-      "White-hat hackers use brute force methods; black-hat hackers avoid detection",
-      "Black-hat hackers encrypt sensitive data; white-hat hackers monitor traffic"
+      "Report it through the agreed disclosure process",
+      "Publish sensitive details before notifying the owner",
+      "Continue into unrelated systems without approval",
+      "Retain customer data for personal research"
     ],
-    "answer": "White-hat hackers work ethically to improve security; black-hat hackers exploit vulnerabilities maliciously",
+    "answer": "Report it through the agreed disclosure process",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Ethical testing respects authorization, scope, confidentiality and responsible reporting."
   },
   {
-    "question": "What is the primary purpose of cybersecurity awareness training?",
+    "question": "A training exercise shows many staff reported a suspicious email correctly but some opened the attachment. Which follow-up is useful?",
     "options": [
-      "To educate employees on recognizing and mitigating cyber threats",
-      "To encrypt company data",
-      "To monitor internal network activity",
-      "To enhance software performance"
+      "Target training at the observed behaviour gap",
+      "Repeat the same training without measuring outcomes",
+      "Measure only the number of slides delivered",
+      "Remove all reporting channels"
     ],
-    "answer": "To educate employees on recognizing and mitigating cyber threats",
+    "answer": "Target training at the observed behaviour gap",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Training effectiveness should be evaluated against actual desired behaviours and improved using evidence."
   },
   {
-    "question": "What is the role of a disaster recovery site?",
+    "question": "A recovery site is available but no one has tested the restore workflow. Which activity reduces uncertainty?",
     "options": [
-      "To provide an alternative location for operations during an outage",
-      "To encrypt all backup data",
-      "To block unauthorized access",
-      "To monitor employee activities remotely"
+      "Conduct a planned recovery exercise",
+      "Increase the site's advertising budget",
+      "Change the recovery site's name",
+      "Assume availability guarantees recoverability"
     ],
-    "answer": "To provide an alternative location for operations during an outage",
+    "answer": "Conduct a planned recovery exercise",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Recovery exercises validate dependencies, procedures, data availability and actual recovery time."
   },
   {
-    "question": "What is the importance of maintaining software updates?",
+    "question": "A patch cannot be installed immediately because a critical service has a compatibility issue. What should the owner arrange?",
     "options": [
-      "To patch vulnerabilities and enhance security",
-      "To delete unnecessary files",
-      "To optimize user experience",
-      "To improve data redundancy"
+      "Document risk, compensating controls and a patch plan",
+      "Mark the vulnerability permanently resolved",
+      "Disable all vulnerability scanning",
+      "Apply an untested patch without approval"
     ],
-    "answer": "To patch vulnerabilities and enhance security",
+    "answer": "Document risk, compensating controls and a patch plan",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Deferred remediation needs documented risk, interim safeguards, ownership and a planned resolution."
   },
   {
-    "question": "What is an advanced persistent threat (APT)?",
+    "question": "An intrusion repeatedly returns after individual malware files are removed. What should responders investigate?",
     "options": [
-      "A sophisticated and prolonged cyberattack targeting specific entities",
-      "A tool for encrypting user data",
-      "A firewall rule for blocking phishing emails",
-      "A malware that spreads through USB devices"
+      "Persistence and initial access",
+      "Only the most recent malicious process",
+      "Only the files identified by the latest scan",
+      "Only the affected user's current permissions"
     ],
-    "answer": "A sophisticated and prolonged cyberattack targeting specific entities",
+    "answer": "Persistence and initial access",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Effective eradication requires identifying persistence and access routes, not simply removing individual symptoms."
   },
   {
-    "question": "What is the function of a data loss prevention (DLP) solution?",
+    "question": "A DLP system matches a document by sensitivity label rather than its filename. What advantage does that provide?",
     "options": [
-      "To monitor and prevent unauthorized data transfers",
-      "To encrypt stored files",
-      "To optimize system resources",
-      "To monitor real-time employee activity"
+      "Policy follows classification instead of a mutable name",
+      "It guarantees every unlabeled file is harmless",
+      "It removes the need for access control",
+      "It makes all data publicly searchable"
     ],
-    "answer": "To monitor and prevent unauthorized data transfers",
+    "answer": "Policy follows classification instead of a mutable name",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Classification-aware controls can enforce policy independent of filenames, while still depending on correct labelling and coverage."
   },
   {
-    "question": "What is an example of a man-in-the-middle (MITM) attack?",
+    "question": "A client validates a server certificate but uses no encryption for a separate application connection. Which conclusion is correct?",
     "options": [
-      "Intercepting and altering communication between two parties",
-      "Sending bulk phishing emails",
-      "Executing a brute force attack on login credentials",
-      "Launching a denial-of-service (DoS) attack"
+      "Protection applies only to the secured connection",
+      "Every connection to the host is now encrypted",
+      "The separate application becomes authenticated automatically",
+      "The server no longer requires firewall rules"
     ],
-    "answer": "Intercepting and altering communication between two parties",
+    "answer": "Protection applies only to the secured connection",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Transport protection is connection-specific; authenticating one connection does not secure unrelated traffic."
   },
   {
-    "question": "What is the purpose of an email gateway in cybersecurity?",
+    "question": "An email gateway checks SPF, DKIM and DMARC. Which risk does this primarily help reduce?",
     "options": [
-      "To filter and block malicious emails",
-      "To monitor network speed",
-      "To encrypt messages in real-time",
-      "To manage user authentication"
+      "Unauthorized use of a protected sending domain",
+      "All messages containing malicious attachments",
+      "Every email from a lookalike domain",
+      "All compromise of legitimate mail accounts"
     ],
-    "answer": "To filter and block malicious emails",
+    "answer": "Unauthorized use of a protected sending domain",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "These mechanisms help authenticate domains and enforce alignment policy; other email threats remain."
   },
   {
-    "question": "What does the term 'ransomware' refer to?",
+    "question": "A ransomware incident also includes confirmed data theft. Why is restoring backups insufficient on its own?",
     "options": [
-      "Malware that encrypts files and demands payment for decryption",
-      "A phishing attack targeting employees",
-      "A method of brute force login attempts",
-      "A tool for secure data backups"
+      "The confidentiality breach still requires response",
+      "Restoration cannot recover any encrypted file",
+      "The data theft is automatically reversed",
+      "All regulatory duties end at restoration"
     ],
-    "answer": "Malware that encrypts files and demands payment for decryption",
+    "answer": "The confidentiality breach still requires response",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Restoring availability does not undo unauthorized disclosure; investigate, assess notification obligations and address the breach."
   },
   {
-    "question": "What is the purpose of security patches in software?",
+    "question": "A patch deployment is marked successful, but affected hosts remain vulnerable. What evidence is needed?",
     "options": [
-      "To fix security vulnerabilities and improve system protection",
-      "To monitor real-time employee activities",
-      "To encrypt files during data transfers",
-      "To increase internet speed"
+      "Post-deployment verification of effective versions",
+      "Only the deployment ticket's completion status",
+      "A screenshot of the patch vendor's logo",
+      "A count of emails sent to users"
     ],
-    "answer": "To fix security vulnerabilities and improve system protection",
+    "answer": "Post-deployment verification of effective versions",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Deployment success is not proof of effective remediation; verify actual installed and active fixes."
   },
   {
-    "question": "What is a distributed denial-of-service (DDoS) attack?",
+    "question": "An application experiences a sharp traffic increase after a product launch. What distinguishes a capacity event from an attack?",
     "options": [
-      "An attack that overwhelms a system with traffic to disrupt its services",
-      "An attempt to steal login credentials",
-      "A malware that spreads through email attachments",
-      "A phishing email targeting a specific individual"
+      "Correlate legitimate demand with traffic characteristics",
+      "Assume every traffic increase is a DDoS",
+      "Block all customers in the busiest region",
+      "Determine intent from bandwidth alone"
     ],
-    "answer": "An attack that overwhelms a system with traffic to disrupt its services",
+    "answer": "Correlate legitimate demand with traffic characteristics",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Demand and attack traffic can overlap; correlate context and technical indicators before classifying."
   },
   {
     "question": "A laptop sees a wireless network with the corporate SSID but an unfamiliar authentication certificate. What should the user do?",
@@ -469,15 +507,16 @@
     "explanation": "An unexpected certificate may indicate impersonation. Verify the approved network configuration before connecting."
   },
   {
-    "question": "What is the function of a threat hunting team?",
+    "question": "A hunting hypothesis is that stolen service credentials are used outside normal patterns. Which evidence should be queried?",
     "options": [
-      "To proactively search for hidden threats within a system",
-      "To monitor employee internet usage",
-      "To optimize network performance",
-      "To enforce compliance regulations"
+      "Service-account sign-in and resource logs",
+      "Endpoint patch-compliance and inventory reports",
+      "Public web server availability and uptime logs",
+      "VPN appliance configuration-change records"
     ],
-    "answer": "To proactively search for hidden threats within a system",
+    "answer": "Service-account sign-in and resource logs",
     "difficulty": "Medium",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "explanation": "Hypothesis-driven hunting selects telemetry capable of supporting or refuting the suspected behaviour."
   }
 ]
